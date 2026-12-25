@@ -1,0 +1,83 @@
+{
+ "source": "ZMOV/VF018.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF018_01",
+   "movie": 18,
+   "start": 0.0,
+   "end": 1.96,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "お姉ちゃん、助けてー!",
+   "en": "Sis, help meee!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF018_02",
+   "movie": 18,
+   "start": 2.6,
+   "end": 5.47,
+   "speaker": "Yukina",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "やっぱり、私がいないとお話になりませんわね。",
+   "en": "It seems you are quite hopeless without me.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF018_03",
+   "movie": 18,
+   "start": 5.68,
+   "end": 8.52,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "雪菜、なんであんたがレグルスに乗ってんのよ。",
+   "en": "Yukina!? What are you doing in a Regulus?",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF018_04",
+   "movie": 18,
+   "start": 8.72,
+   "end": 13.88,
+   "speaker": "Yukina",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "もともとレグルスはグラスターズが作ったもの。でも、あなたが乗るんじゃ可哀想だわ。",
+   "en": "Grastars built Regulus in the first place.{clr}The poor thing, having to put up with you.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF018_05",
+   "movie": 18,
+   "start": 13.88,
+   "end": 16.21,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "あんたに言われたくないわよ。",
+   "en": "I don't need to hear that from you!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF018_06",
+   "movie": 18,
+   "start": 16.94,
+   "end": 20.67,
+   "speaker": "Yukina",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "この戦いで、あなたと私、どちらが上かはっきりさせてあげる。",
+   "en": "In this battle I shall settle which of us is the better.",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

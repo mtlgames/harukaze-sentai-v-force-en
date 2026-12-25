@@ -121,7 +121,7 @@ def load_script_entries(script_dir: Path) -> list[dict]:
     for p in sorted(script_dir.rglob("*.json")):
         doc = json.loads(p.read_text(encoding="utf-8"))
         for e in doc["entries"]:
-            if e.get("status") == "data" or e["box"] == "fmv_sub":  # subtitles have no game box; batches.py gates them
+            if e.get("status") == "data" or e["box"].startswith("fmv_"):  # subtitles have no game box; batches.py gates them
                 continue
             out.append(e)
     return out

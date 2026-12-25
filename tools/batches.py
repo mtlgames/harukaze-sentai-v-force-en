@@ -170,7 +170,7 @@ def width(line, entry):
 @functools.cache
 def boxes():
     """{group: (px per line, max lines)} from the measured docs/boxes.tsv, plus the movie subtitles."""
-    out = {"fmv_sub": (288, 2)}  # title-safe width; drawn by the phase-7 overlay, so not one of the game's own boxes
+    out = {"fmv_sub": (288, 2), "fmv_credit": (288, 5)}  # title-safe width, subtitles below and credits above; drawn by the phase-7 overlay, so not one of the game's own boxes
     for row in (Path(__file__).resolve().parents[1] / "docs/boxes.tsv").read_text(encoding="utf-8").splitlines():
         if row and not row.startswith("#"):
             group, wrap, px, _, note = row.split("\t")

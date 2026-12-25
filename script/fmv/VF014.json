@@ -1,0 +1,83 @@
+{
+ "source": "ZMOV/VF014.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF014_01",
+   "movie": 14,
+   "start": 2.32,
+   "end": 6.96,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "燃料がギリギリだったわ。ほとんど大気圏突破で使い切っちゃってたから。",
+   "en": "My fuel was cutting it so close!{clr}I burned nearly all of it getting out of the atmosphere.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF014_02",
+   "movie": 14,
+   "start": 6.96,
+   "end": 9.43,
+   "speaker": "Mizuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "お前は無駄な動きが多すぎるからな。",
+   "en": "'Cause you waste way too much motion.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF014_03",
+   "movie": 14,
+   "start": 9.68,
+   "end": 14.75,
+   "speaker": "Mizuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "俺みたいに、相手の攻撃読み切って、最小限の動きで回避しないとさ。",
+   "en": "You gotta do it like me. Read their attacks{nl}and dodge with the least effort.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF014_04",
+   "movie": 14,
+   "start": 15.34,
+   "end": 20.07,
+   "speaker": "Kagetsu",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "あんたも人のこと言えないっしょ?機体がさっきから調子悪いみたいよ。",
+   "en": "You're hardly one to talk. Your craft's{nl}been acting up for a while now.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF014_05",
+   "movie": 14,
+   "start": 20.14,
+   "end": 23.47,
+   "speaker": "Mizuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "何発かくらっちゃって、もうエアーが抜ける抜ける。",
+   "en": "Took a few hits. Now the air's leaking like crazy.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF014_06",
+   "movie": 14,
+   "start": 25.92,
+   "end": 29.39,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "じゃないよ、美月ちゃん。ここは地球じゃないんだよ!",
+   "en": "\"Leaking\"!? Mizuki-chan, we're not on Earth anymore!",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

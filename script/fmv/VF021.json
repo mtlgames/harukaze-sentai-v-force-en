@@ -1,0 +1,18 @@
+{
+ "source": "ZMOV/VF021.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF021_01",
+   "movie": 21,
+   "start": 0.74,
+   "end": 6.27,
+   "speaker": "Dain",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "今のは単なる前哨戦だ。今度は本気で叩き潰してくれる。楽しみに待っていろ!",
+   "en": "That was a mere warm-up.{clr}Next time I shall crush you in{nl}earnest. Look forward to it!",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

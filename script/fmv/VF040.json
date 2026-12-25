@@ -1,0 +1,70 @@
+{
+ "source": "ZMOV/VF040.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF040_01",
+   "movie": 40,
+   "start": 1.7,
+   "end": 4.36,
+   "speaker": "Operator",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "後方より、急速に接近する艦隊があります。",
+   "en": "A fleet is closing in fast from behind!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF040_02",
+   "movie": 40,
+   "start": 5.56,
+   "end": 7.76,
+   "speaker": "Operator",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "識別信号ブルー、味方です。",
+   "en": "ID signal blue. They're friendly!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF040_03",
+   "movie": 40,
+   "start": 11.38,
+   "end": 14.25,
+   "speaker": "Getsuei",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "これより、ZAX艦隊の援護をする。",
+   "en": "We will now give the ZAX fleet our support!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF040_04",
+   "movie": 40,
+   "start": 14.52,
+   "end": 17.28,
+   "speaker": "Officer",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "あれが、Vフォース旗艦、ゼニウスか。",
+   "en": "So that's the Zenius, flagship of V-Force...",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF040_05",
+   "movie": 40,
+   "start": 17.28,
+   "end": 21.68,
+   "speaker": "Murao",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "金星文明の科学力が可能にした超戦艦だそうだ。",
+   "en": "A super battleship, made possible by the science of{nl}ancient Venus, they say.",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

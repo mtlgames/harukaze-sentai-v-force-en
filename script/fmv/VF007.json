@@ -1,0 +1,44 @@
+{
+ "source": "ZMOV/VF007.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF007_01",
+   "movie": 7,
+   "start": 5.42,
+   "end": 8.38,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "スゴイ!スゴイ!パワーが段違い!",
+   "en": "Wow! Wow! The power's on a whole other level!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF007_02",
+   "movie": 7,
+   "start": 8.38,
+   "end": 11.32,
+   "speaker": "Mizuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "なんてったって、この加速がシビアなこと!",
+   "en": "Yeah, and man, that acceleration doesn't mess around!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF007_03",
+   "movie": 7,
+   "start": 11.32,
+   "end": 15.58,
+   "speaker": "Kagetsu",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "二人とも、私語を慎みなさい。今は操縦に集中してね。",
+   "en": "Mind the chatter, you two.{nl}Concentrate on flying for now.",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

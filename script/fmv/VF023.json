@@ -1,0 +1,109 @@
+{
+ "source": "ZMOV/VF023.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF023_01",
+   "movie": 23,
+   "start": 2.36,
+   "end": 9.09,
+   "speaker": "Hizaki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "こちら、VRS第4航空師団長の日咲だ。そこのデルタライバーのパイロット、聞こえるか?",
+   "en": "This is Hizaki, commander of the VRS 4th Air Division.{clr}You there, on the Delta Libers. Do you read me?",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF023_02",
+   "movie": 23,
+   "start": 10.48,
+   "end": 12.9,
+   "speaker": "Yukina",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "気安く呼ばないでくださる?",
+   "en": "Kindly do not address me so casually.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF023_03",
+   "movie": 23,
+   "start": 12.9,
+   "end": 20.72,
+   "speaker": "Hizaki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "可愛げがないな。捜索願いが出ていた葵奈月と織田雪菜だな。お前ら、邪魔だから引っ込んでろ。",
+   "en": "Well, aren't you a charmer.{clr}You're Natsuki Aoi and Yukina Oda, the{nl}two missing girls, right?{clr}You're in the way. Stay back.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF023_04",
+   "movie": 23,
+   "start": 20.72,
+   "end": 22.12,
+   "speaker": "Yukina",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "なっ、何ですって!?",
+   "en": "Wh-What did you say!?",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF023_05",
+   "movie": 23,
+   "start": 22.86,
+   "end": 28.66,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "ちょっとあんた、日咲とか言ったわね。女だと思ったら大間違いよ!",
+   "en": "Hey, Hizaki or whatever your name is!{clr}Think you can brush us off 'cause{nl}we're girls? Think again!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF023_06",
+   "movie": 23,
+   "start": 29.14,
+   "end": 30.7,
+   "speaker": "Hizaki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "一応、注意したからな。",
+   "en": "Well, I did warn you.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF023_07",
+   "movie": 23,
+   "start": 30.7,
+   "end": 32.8,
+   "speaker": "Hizaki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "戦線から早めに離脱しろよ。",
+   "en": "Get clear of the front as soon as you can.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF023_08",
+   "movie": 23,
+   "start": 32.8,
+   "end": 35.98,
+   "speaker": "Hizaki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "姉さんがVRSで心配してたぞ。",
+   "en": "Your sisters are at VRS, worried sick.",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

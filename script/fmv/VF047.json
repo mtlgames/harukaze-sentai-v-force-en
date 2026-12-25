@@ -1,0 +1,31 @@
+{
+ "source": "ZMOV/VF047.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF047_01",
+   "movie": 47,
+   "start": 9.78,
+   "end": 11.0,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "イクトー!",
+   "en": "Ikutooo!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF047_02",
+   "movie": 47,
+   "start": 30.76,
+   "end": 35.26,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "こいつ!それでも、私と同じ血が流れているのか!",
+   "en": "You monster! And you call yourself my own blood!?",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

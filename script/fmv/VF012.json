@@ -1,0 +1,57 @@
+{
+ "source": "ZMOV/VF012.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF012_01",
+   "movie": 12,
+   "start": 0.0,
+   "end": 1.8,
+   "speaker": "Yukina",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "生きてる?奈月。",
+   "en": "Are you alive, Natsuki?",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF012_02",
+   "movie": 12,
+   "start": 1.8,
+   "end": 12.8,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "地上戦なんて初めてだから戸惑っちゃったけど、なんとかね。こんなところまで侵入してくるなんて、金星での状況はかなり悪いわね。",
+   "en": "Never fought on the ground before, so{nl}I got flustered, but yeah.{clr}If they've pushed in this far, things on{nl}Venus must be really bad.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF012_03",
+   "movie": 12,
+   "start": 13.64,
+   "end": 16.76,
+   "speaker": "Yukina",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "私は、どうも本気で攻撃していない気がしますが。",
+   "en": "Somehow, I do not feel that they{nl}are attacking in earnest.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF012_04",
+   "movie": 12,
+   "start": 16.76,
+   "end": 25.69,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "そうね。いつも単発的な攻撃だし、強力な大型火器だってあるみたいだものね。でも、そのうちきっと大きな動きがあるはずよ。",
+   "en": "Yeah. They only ever strike in ones and twos,{clr}and I hear they've got big, powerful weapons.{clr}I bet they'll make a major move before long.",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

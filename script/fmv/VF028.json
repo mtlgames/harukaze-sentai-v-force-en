@@ -1,0 +1,18 @@
+{
+ "source": "ZMOV/VF028.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF028_01",
+   "movie": 28,
+   "start": 0.4,
+   "end": 4.33,
+   "speaker": "Raiser",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "いくら不意を突かれたといっても、ここまでやられるとは……。",
+   "en": "They caught us off guard, but... to{nl}be beaten this badly...",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "source": "ZMOV/VF008.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF008_01",
+   "movie": 8,
+   "start": 2.38,
+   "end": 5.62,
+   "speaker": "Kagetsu",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "こちらシーガルリーダー。作戦終了。帰投します。",
+   "en": "This is Seagull Leader. Mission{nl}complete. Returning to base.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF008_02",
+   "movie": 8,
+   "start": 5.62,
+   "end": 6.1,
+   "speaker": "Operator",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "了解。",
+   "en": "Roger.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF008_03",
+   "movie": 8,
+   "start": 6.28,
+   "end": 9.32,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "へへー。あたしにかかれば、ちょろいもんね。",
+   "en": "Heheh! Easy as pie, when it's me!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF008_04",
+   "movie": 8,
+   "start": 10.12,
+   "end": 14.44,
+   "speaker": "Mizuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "おいおい。散々追いかけられたあげく、泣きついたのは誰だよ。",
+   "en": "Hey, hey. Who was it that got chased all{nl}over and came crying to us?",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF008_05",
+   "movie": 8,
+   "start": 14.44,
+   "end": 16.17,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "結果が良ければいいの。",
+   "en": "All's well that ends well.",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

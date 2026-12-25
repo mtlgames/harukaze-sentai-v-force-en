@@ -1,0 +1,57 @@
+{
+ "source": "ZMOV/VF024.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF024_01",
+   "movie": 24,
+   "start": 2.2,
+   "end": 6.7,
+   "speaker": "Hizaki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "こりゃ、かなり苦戦してるな。よし、敵の地上兵器を引き離すぞ。",
+   "en": "They're having a rough time. All right, let's{nl}draw off those ground units.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF024_02",
+   "movie": 24,
+   "start": 6.7,
+   "end": 10.2,
+   "speaker": "Hizaki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "迷子の子猫ちゃんたちを援護する。",
+   "en": "We're covering a couple of lost little kittens.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF024_03",
+   "movie": 24,
+   "start": 10.3,
+   "end": 14.5,
+   "speaker": "Hizaki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "基地にいるお姉さんたちにポイント稼ぐぞ。気合い入れていけよ!",
+   "en": "Good way to score points with their big{nl}sisters. So look sharp, boys!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF024_04",
+   "movie": 24,
+   "start": 14.5,
+   "end": 18.3,
+   "speaker": "Ashikawa",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "ああ、お姉ちゃん目当ての逆玉援軍か。",
+   "en": "I get it. We're the \"marry into money\" relief force.",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "source": "ZMOV/VF044.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF044_01",
+   "movie": 44,
+   "start": 0.0,
+   "end": 4.76,
+   "speaker": "Kagetsu",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "こちらシーガルリーダー01。イクトのレーダー反応ロスト。サポート願います。",
+   "en": "This is Seagull Leader 01. We've lost Ikuto{nl}on radar. Requesting support.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF044_02",
+   "movie": 44,
+   "start": 4.76,
+   "end": 9.76,
+   "speaker": "Itabashi",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "シーガルリーダー、こちらランドホース。サポート不能。こちらでもロストした。",
+   "en": "Seagull Leader, this is Land Horse. Can't help you.{clr}We've lost him here too!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF044_03",
+   "movie": 44,
+   "start": 10.22,
+   "end": 13.42,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "一体どういうこと?まさか、落とされたんじゃ!",
+   "en": "What's going on!? He wasn't shot down, was he!?",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF044_04",
+   "movie": 44,
+   "start": 14.1,
+   "end": 20.2,
+   "speaker": "Moralei",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "私が生きているだけで、貴様らに勝利などありえぬ。",
+   "en": "As long as I live, there can be no victory for you.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF044_05",
+   "movie": 44,
+   "start": 21.04,
+   "end": 26.82,
+   "speaker": "Moralei",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "先の大戦より今まで生きながらえ、そして再び戻ってきたこの私の苦しみが、",
+   "en": "I have lived on since the last war, and I have returned.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF044_06",
+   "movie": 44,
+   "start": 26.82,
+   "end": 31.14,
+   "speaker": "Moralei",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "地球人やガイチに理解できるはずもない。",
+   "en": "How could the people of Earth, or Gaichi,{nl}understand my suffering?",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "source": "ZMOV/VF030.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF030_01",
+   "movie": 30,
+   "start": 3.42,
+   "end": 8.92,
+   "speaker": "Gaichi",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "ギモス殿の気持ちに応えてやろう。ジャライア全艦出撃!ギモス艦隊を援護する!",
+   "en": "Let us answer Gimos-dono's resolve.{clr}Jalaia, all ships, launch! Cover Gimos's fleet!",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

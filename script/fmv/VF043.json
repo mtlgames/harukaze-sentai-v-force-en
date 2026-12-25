@@ -1,0 +1,18 @@
+{
+ "source": "ZMOV/VF043.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF043_01",
+   "movie": 43,
+   "start": 0.88,
+   "end": 8.0,
+   "speaker": "Moralei",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "小賢しい奴らめ。先の大戦で立ちはだかったエルドラルの亡霊が、またここで邪魔しようと。",
+   "en": "Impudent wretches. The ghosts of El Doral{nl}barred my way in the last war,{clr}and now they would hinder me here again?",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

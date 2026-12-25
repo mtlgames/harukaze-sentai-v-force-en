@@ -1,0 +1,31 @@
+{
+ "source": "ZMOV/VF035.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF035_01",
+   "movie": 35,
+   "start": 4.54,
+   "end": 10.34,
+   "speaker": "Gerune",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "私は、勝ち目のない戦いはしないたちでね。悪いけど、抜けさせてもらうよ。",
+   "en": "I don't fight battles I can't win.{clr}Sorry, but I'm bowing out of this one.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF035_02",
+   "movie": 35,
+   "start": 11.6,
+   "end": 14.07,
+   "speaker": "Gerune",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "ガイチの奴が寝返るとは。",
+   "en": "So that brat Gaichi switched sides...",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

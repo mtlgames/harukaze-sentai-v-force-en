@@ -1,0 +1,31 @@
+{
+ "source": "ZMOV/VF048.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF048_01",
+   "movie": 48,
+   "start": 0.0,
+   "end": 1.8,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "なんてしつこい奴なの!",
+   "en": "He just won't quit!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF048_02",
+   "movie": 48,
+   "start": 7.18,
+   "end": 17.74,
+   "speaker": "Gaichi",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "父上、あなたはまだ、あの星にこだわっているのですか?過去はどうあれ、我々は同胞ではないのですか?我が軍は、何のために彼らと戦わなければならなかったのですか?",
+   "en": "Father, are you still so bound to that planet?{clr}Whatever the past may hold, are we not one people?{clr}For what did our armies have to fight them?",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

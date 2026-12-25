@@ -1,0 +1,83 @@
+{
+ "source": "ZMOV/VF046.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF046_01",
+   "movie": 46,
+   "start": 2.0,
+   "end": 4.9,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "なんで雪菜の(お兄さんと)戦わなきゃいけないのよ!",
+   "en": "Why do we have to fight Yukina's brother!?",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF046_02",
+   "movie": 46,
+   "start": 5.0,
+   "end": 9.5,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "これじゃあ、雪菜が可哀想だよ!",
+   "en": "It's too cruel to Yukina!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF046_03",
+   "movie": 46,
+   "start": 12.5,
+   "end": 18.3,
+   "speaker": "Ikuto",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "奈月!僕を攻撃して!このままでは、君たちを傷つけてしまう!",
+   "en": "Natsuki! Attack me! If this goes on, I'll{nl}end up hurting all of you!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF046_04",
+   "movie": 46,
+   "start": 18.5,
+   "end": 22.2,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "そんなこと言ったって、できるわけないじゃない!",
+   "en": "You can say that, but there's no way I could!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF046_05",
+   "movie": 46,
+   "start": 22.8,
+   "end": 26.2,
+   "speaker": "Yukina",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "いつもいつも甘いわね!私なら攻撃するわ!",
+   "en": "You are always, always so soft! I would attack him!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF046_06",
+   "movie": 46,
+   "start": 26.3,
+   "end": 28.8,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "雪菜!雪菜!",
+   "en": "Yukina! Yukina!",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

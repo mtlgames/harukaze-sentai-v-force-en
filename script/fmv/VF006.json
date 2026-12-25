@@ -1,0 +1,70 @@
+{
+ "source": "ZMOV/VF006.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF006_01",
+   "movie": 6,
+   "start": 2.64,
+   "end": 10.26,
+   "speaker": "Sasaki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "先ほど敵部隊が地球に侵入し、現在エリア36にて第58飛行隊と交戦中という報告が届いた。",
+   "en": "Enemy troops have entered Earth's atmosphere.{clr}They are now in combat with the{nl}58th Squadron in Area 36.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF006_02",
+   "movie": 6,
+   "start": 10.7,
+   "end": 18.23,
+   "speaker": "Sasaki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "我が艦隊は訓練艦隊ではあるが、訓練生としてではなく、戦術士官としての自覚を持って臨んでほしい。",
+   "en": "Ours is a training fleet, but I want you{nl}to go in not as trainees,{clr}but fully aware that you are tactical officers.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF006_03",
+   "movie": 6,
+   "start": 21.94,
+   "end": 25.54,
+   "speaker": "Sasaki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "君たちは一番足の速いレグルスでの出撃となる。",
+   "en": "You will sortie in Regulus, the fastest craft we have.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF006_04",
+   "movie": 6,
+   "start": 25.6,
+   "end": 28.32,
+   "speaker": "Sasaki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "試作機なので、取り扱いには十分注意してくれ。",
+   "en": "It is a prototype, so handle it with great care.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF006_05",
+   "movie": 6,
+   "start": 28.32,
+   "end": 29.12,
+   "speaker": "Sasaki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "以上だ!",
+   "en": "That is all!",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

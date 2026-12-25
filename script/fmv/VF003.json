@@ -1,0 +1,96 @@
+{
+ "source": "ZMOV/VF003.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF003_01",
+   "movie": 3,
+   "start": 5.5,
+   "end": 11.42,
+   "speaker": "Operator",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "こちらトータス。識別信号レッド、クロー急速接近中。兵器システムロック解除を許可します。",
+   "en": "This is Tortoise. ID signal red, Crows closing in fast.{clr}You are cleared to unlock weapon systems.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF003_02",
+   "movie": 3,
+   "start": 11.42,
+   "end": 13.24,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "シーガル205、了解!",
+   "en": "Seagull 205, roger!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF003_03",
+   "movie": 3,
+   "start": 14.12,
+   "end": 17.92,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "最近よく降りてくるけど、防衛ラインは大丈夫なの?",
+   "en": "They sure drop in a lot lately. Is{nl}the defense line okay?",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF003_04",
+   "movie": 3,
+   "start": 18.52,
+   "end": 22.02,
+   "speaker": "Officer",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "バスクキール帝国軍、第三次防衛ラインを突破。",
+   "en": "Baskiel Empire forces have broken{nl}through the third defense line.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF003_05",
+   "movie": 3,
+   "start": 22.02,
+   "end": 28.42,
+   "speaker": "Officer",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "強襲揚陸艦より降下部隊を射出。現在、付近を航行中の訓練艦隊と接触。",
+   "en": "Assault landing ships have released drop troops.{clr}They have run into the training fleet sailing nearby.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF003_06",
+   "movie": 3,
+   "start": 28.42,
+   "end": 29.95,
+   "speaker": "Commander",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "とうとう来たか。",
+   "en": "So it has come at last.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF003_07",
+   "movie": 3,
+   "start": 30.06,
+   "end": 32.84,
+   "speaker": "Commander",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "これより戦略コード6408に切り替える。",
+   "en": "We now switch to strategic code 6408.",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "source": "ZMOV/VF004.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF004_01",
+   "movie": 4,
+   "start": 0.7,
+   "end": 3.43,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "ちょっと!私ひとりじゃ防ぎきれないよ!",
+   "en": "Hey! I can't hold them all off by myself!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF004_02",
+   "movie": 4,
+   "start": 3.64,
+   "end": 7.72,
+   "speaker": "Eriko",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "今、そちらに雪菜の隊が向かってるわ。それまで頑張って。",
+   "en": "Yukina's squad is on its way to you.{nl}Hang in there till then!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF004_03",
+   "movie": 4,
+   "start": 8.0,
+   "end": 10.2,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "よりにもよって雪菜なの?",
+   "en": "Yukina!? Of all people?",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF004_04",
+   "movie": 4,
+   "start": 11.0,
+   "end": 13.0,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "足手まといにならなきゃいいけど!",
+   "en": "She'd better not slow me down!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF004_05",
+   "movie": 4,
+   "start": 13.46,
+   "end": 16.62,
+   "speaker": "Yukina",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "ちょっと、あなた。何いい加減なこと言ってんのよ。",
+   "en": "You there! What nonsense are you spouting?",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF004_06",
+   "movie": 4,
+   "start": 17.2,
+   "end": 18.92,
+   "speaker": "Yukina",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "助けてあげないわよ。",
+   "en": "I shall not save you, then.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF004_07",
+   "movie": 4,
+   "start": 18.92,
+   "end": 19.65,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "ふんだ!",
+   "en": "Hmph! Fine!",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

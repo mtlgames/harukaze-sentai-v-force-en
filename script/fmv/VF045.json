@@ -1,0 +1,122 @@
+{
+ "source": "ZMOV/VF045.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF045_01",
+   "movie": 45,
+   "start": 0.0,
+   "end": 4.47,
+   "speaker": "Operator",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "ゼニウスより入電!HN-01の識別信号をキャッチ!こ、これは!",
+   "en": "Message from the Zenius! They have HN-01's ID signal!{clr}Th-This is...!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF045_02",
+   "movie": 45,
+   "start": 4.56,
+   "end": 6.46,
+   "speaker": "Murao",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "なんだ、どうした?早く報告してみろ!",
+   "en": "What is it? Report, quickly!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF045_03",
+   "movie": 45,
+   "start": 7.46,
+   "end": 10.04,
+   "speaker": "Operator",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "我が艦隊を攻撃しているとのことです!",
+   "en": "They say it's attacking our own fleet!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF045_04",
+   "movie": 45,
+   "start": 10.64,
+   "end": 11.1,
+   "speaker": "Murao",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "なんだと!",
+   "en": "What!?",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF045_05",
+   "movie": 45,
+   "start": 14.26,
+   "end": 20.96,
+   "speaker": "Getsuei",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "イクト……しかも、イクトと同じポイントで、モラレイの反応が……まさか!",
+   "en": "Ikuto... And at the very same point,{nl}a reading from Moralei...{clr}It can't be!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF045_06",
+   "movie": 45,
+   "start": 21.58,
+   "end": 27.0,
+   "speaker": "Getsuei",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "華月!イクトの体内からモラレイの反応がある!奴はイクトの体内にいる!",
+   "en": "Kagetsu! We read Moralei inside Ikuto!{nl}He is within Ikuto's body!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF045_07",
+   "movie": 45,
+   "start": 27.74,
+   "end": 30.82,
+   "speaker": "Mizuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "なんだって!?それじゃ、どうすればいいんだよ!",
+   "en": "What!? Then what the heck are we supposed to do?",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF045_08",
+   "movie": 45,
+   "start": 30.82,
+   "end": 33.35,
+   "speaker": "Getsuei",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "イクトを攻撃するしかないだろう!",
+   "en": "We have no choice but to attack Ikuto.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF045_09",
+   "movie": 45,
+   "start": 33.54,
+   "end": 36.34,
+   "speaker": "Getsuei",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "モラレイを中から出すことは不可能だ!",
+   "en": "There is no way to get Moralei out of him.",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

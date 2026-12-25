@@ -1,0 +1,31 @@
+{
+ "source": "ZMOV/VF038.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF038_01",
+   "movie": 38,
+   "start": 9.46,
+   "end": 19.19,
+   "speaker": "Gabe",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "エルドラルの王子イクトの脳が使用され、我がバスクキールの前身ゴアデルを打ち破った、究極の全環境型至高生体兵器、HN-01。",
+   "en": "HN-01, made with the brain of Prince Ikuto of El Doral.{clr}The ultimate all-environment bioweapon{clr}that defeated Goa Del, the forerunner of our Baskiel.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF038_02",
+   "movie": 38,
+   "start": 19.82,
+   "end": 27.06,
+   "speaker": "Gabe",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "あれがまだ稼働状態にあるとは誤算だった。なぜ、あのHN-01が敵の手にあるのだ?",
+   "en": "That it still runs is a miscalculation.{clr}Why is HN-01 in the enemy's hands?",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

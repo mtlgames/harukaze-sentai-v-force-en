@@ -1,0 +1,18 @@
+{
+ "source": "ZMOV/VF010.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF010_01",
+   "movie": 10,
+   "start": 3.2,
+   "end": 7.54,
+   "speaker": "Stella",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "まったくやってられないよ。だんだん奴らも戦い慣れしてきやがった。",
+   "en": "This is a joke. They're getting used{nl}to fighting us, bit by bit!",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

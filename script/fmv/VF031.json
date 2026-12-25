@@ -1,0 +1,44 @@
+{
+ "source": "ZMOV/VF031.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF031_01",
+   "movie": 31,
+   "start": 5.06,
+   "end": 6.13,
+   "speaker": "Natsuki",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "このままじゃ!",
+   "en": "At this rate...!",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF031_02",
+   "movie": 31,
+   "start": 14.08,
+   "end": 17.01,
+   "speaker": "Teeny",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "これがガイチ様の言っていた遺跡か。",
+   "en": "So these are the ruins Gaichi-sama spoke of.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF031_03",
+   "movie": 31,
+   "start": 30.0,
+   "end": 31.66,
+   "speaker": "Teeny",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "なんだ、これは!?",
+   "en": "What is that!?",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}

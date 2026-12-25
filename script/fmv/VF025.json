@@ -1,0 +1,96 @@
+{
+ "source": "ZMOV/VF025.STR (heard, and read off the screen)",
+ "entries": [
+  {
+   "id": "VF025_01",
+   "movie": 25,
+   "start": 1.94,
+   "end": 4.8,
+   "speaker": "Gaichi",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "リダイア少尉、ティーニー少佐につないでくれ。",
+   "en": "Lieutenant Lydia, put me through to Major Teeny.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF025_02",
+   "movie": 25,
+   "start": 4.8,
+   "end": 5.58,
+   "speaker": "Lydia",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "了解しました。",
+   "en": "Yes, sir.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF025_03",
+   "movie": 25,
+   "start": 6.62,
+   "end": 9.29,
+   "speaker": "Teeny",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "はい、ティーニーです。閣下、何か?",
+   "en": "Teeny here. What is it, Your Excellency?",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF025_04",
+   "movie": 25,
+   "start": 9.52,
+   "end": 14.28,
+   "speaker": "Gaichi",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "少佐、面倒だが、我々がさっきいた地点に調査隊を派遣してくれ。",
+   "en": "Major, I hate to trouble you, but send a survey team{nl}to where we just were.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF025_05",
+   "movie": 25,
+   "start": 14.28,
+   "end": 15.12,
+   "speaker": "Teeny",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "了解しました。",
+   "en": "Yes, sir.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF025_06",
+   "movie": 25,
+   "start": 17.04,
+   "end": 20.0,
+   "speaker": "Gaichi",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "今回のこの出兵は、根が深いかもしれん。",
+   "en": "This campaign may have deeper roots than we know.",
+   "status": "done",
+   "notes": ""
+  },
+  {
+   "id": "VF025_07",
+   "movie": 25,
+   "start": 20.0,
+   "end": 28.32,
+   "speaker": "Gaichi",
+   "box": "fmv_sub",
+   "max": 0,
+   "jp": "この星最後の女王フレイアにそっくりの王女が、冷凍睡眠装置の中で生きていると、母上から聞いたことがあったが……。",
+   "en": "I once heard this from my mother:{clr}a princess, the image of Freya,{nl}this planet's last queen,{clr}lives on in a cold sleep capsule. And now...",
+   "status": "done",
+   "notes": ""
+  }
+ ]
+}
