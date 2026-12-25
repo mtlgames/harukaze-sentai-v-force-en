@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started. Last build: unmodified copies of the discs (2026-12-25).
+- **Phase:** 4. Extract, not started. Last build: byte-identical unpack/repack of all 3 discs (2026-12-25).
 - **Done:**
   - Phase 0, setup: emulator, BIOS, disc tools fetched; self-check and smoke pass; guard and pre-commit hooks work.
   - Phase 1, research and recon: full RE documented in [docs/re/README.md](re/README.md) (`discs-and-memory.md`,
@@ -19,7 +19,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/debug/save.py` + `tools/debug/save_layout.md` + `tools/debug/make_base_save.lua`: full PS1 `.mcd` (`BISLPS-00578V-FORCE`) save editor with verified `sum16` checksums (`0x8002CB30`/`0x8002CF60`) and PS1 directory frame XORs; auto-captures game-written `work/saves/base.mcd` if absent; 3 edited cases (`case_stage01`, `case_stage04_max`, `case_all9slots`) pass `scene_states.py regen --sav-cases`.
     - `tools/debug/viewer.py` + `tools/debug/string_viewer.lua`: injects any `TALK.BPE` string ID (read directly from the `.cue`/`.bin` ISO9660) into offset `0x3000` of the live `0x4000`-byte TAK buffer in RAM, renders through `0x8001C23C` in either the portrait dialogue box or wide glossary box at full unthrottled speed (no `--debugger`), logs `TEXT <hex_id>` for `textcover.py`, and generates contact sheets.
     - Unit tests in `tests/test_debug.py` (7/7 tests pass in `tools/check.py`).
-- **Next:** Phase 3, identity build. Implement `dumpsxiso` unpack + `mkpsxiso` repack (plus `.BPE` unpack/repack) with no edits and verify byte-identical disc images against all 3 original discs as a test in `tests/`.
+  - Phase 3, identity build: full `dumpsxiso` unpack -> hardlinked staging -> `mkpsxiso` repack pipeline and `.BPE`/`.PAC` codec (`13/13` tests pass in `tools/check.py`, smoke passes):
+    - `tools/disc.py` + `build.py`: replaced placeholder copy with real `dumpsxiso`/`mkpsxiso` unpack/stage/repack (`--lang`, `--disc`, `--out`, `--fresh`, `--identity`), enforcing relative `source="tree"` in `layout.xml`, `.rom_sha1` unpack caching, and copy-on-write hardlink staging via `write_staged_file()`.
+    - `tools/bpe.py`: Philip Gage `"BPEver@\0"` compressor/decompressor (verifying magic, rotated header checksum, sizes, and the PS1 decoder's 64-byte stack limit) plus `.BPE`/`.PAC` archive packer supporting both 4-byte alignment and `WALL2.BPE`'s `0x800` sector alignment, `patch_bpe_archive()`, and fixed load-cap checks (`ARCHIVE_LIMITS`).
+    - `tests/test_identity.py`: builds all 3 discs fresh in a temp dir under `work/`, verifies byte-identical SHA-1s matching `rom.sha1` (`cddeecf1...`, `b77926cf...`, `09e65bd0...`), proves staged patches land in rebuilt `.bin` without mutating the unpack, proves byte-identical container roundtrip on all 7 `.BPE` archives + `ETC/EFFECT.PAC`, and verifies BPE decompression/recompression roundtrip (all 207/207 BPE + 16/16 PAC entries also verified via `tools/bpe.py verify`).
+- **Next:** Phase 4, extract. Extract all text from `SLPS_005.78`, `TALK/TALK.BPE` (25 `"TAK\0"` scripts), `ETC/MACH.BIN`, `ETC/PILOT.BIN`, and `ETC/WEAPON.BIN` to `script/` using `tbl/`, with exact `encode(decode())` roundtrip and full range-coverage tests.
 - **Not checked:** dump hashes against Redump (no entry found); "Ving Best" re-release (SLPS-02340..02342) and Saturn version are out of scope.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.
