@@ -23,6 +23,7 @@ if str(ROOT / "tools") not in sys.path:
 import bpe
 import disc as disc_io
 import font as font_mod
+import gfx
 import romdiff
 import tak as tak_mod
 import tbl as tbl_mod
@@ -497,6 +498,13 @@ def patch_tree(
         talk_bpe_size = len(new_talk_bpe)
     else:
         talk_bpe_size = len(orig_talk_bpe)
+
+    # 6. Redrawn graphics text (the marker build keeps the Japanese: it shows what is not a string)
+    if not marker:
+        for rel_path, data in gfx.build(tree)[0].items():
+            if len(data) > (tree / rel_path).stat().st_size:
+                raise ValueError(f"{rel_path}: {len(data)} B is larger than the original the game's buffer was sized for")
+            disc_io.write_staged_file(stage_dir, rel_path, data)
 
     return {
         "exe_written": exe_written,

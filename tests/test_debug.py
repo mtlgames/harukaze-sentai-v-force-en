@@ -69,7 +69,7 @@ class TestStringViewer(unittest.TestCase):
         if not cue.exists():
             self.skipTest("build/vforce_en_disc1.cue not built")
         bpe = viewer_mod.read_iso_file_from_cue(cue, "TALK/TALK.BPE")
-        self.assertEqual(len(bpe), 86500)
+        self.assertGreater(len(bpe), 50000)  # its size follows the English text
         tak0 = viewer_mod.load_tak(0, cue, None, None)
         self.assertEqual(tak0[:4], b"TAK\x00")
         rows = viewer_mod.parse_tak_strings(tak0)

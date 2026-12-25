@@ -218,7 +218,8 @@ class ExtractRoundtripAndCoverageTests(unittest.TestCase):
 
     def test_committed_script_matches_fresh_extraction_and_refuses_clobber(self):
         fresh = extract.extract_all(self.tree, self.table)
-        committed_files = sorted(p.relative_to(self.script_dir) for p in self.script_dir.rglob("*.json"))
+        committed_files = sorted(p.relative_to(self.script_dir) for p in self.script_dir.rglob("*.json")
+                                 if p.name != "fmv.json")  # movie subtitles: heard, not extracted
         self.assertEqual(committed_files, sorted(fresh.keys()))
         for rel, want_doc in fresh.items():
             have_doc = json.loads((self.script_dir / rel).read_text(encoding="utf-8"))
