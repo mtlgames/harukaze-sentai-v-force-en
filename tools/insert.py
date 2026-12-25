@@ -22,6 +22,7 @@ if str(ROOT / "tools") not in sys.path:
 
 import bpe
 import disc as disc_io
+import fmv_subs
 import font as font_mod
 import gfx
 import romdiff
@@ -31,6 +32,7 @@ import tbl as tbl_mod
 EXE_BASE = 0x80010000
 EXE_HDR = 0x800
 FONT8_RAM_BASE = 0x801E0000
+FMV_SUBS_PTR_OFF = 0x2FFC  # 0x801E2FFC: u32 RAM pointer to compiled SUBS table
 RELOC_STR_BASE = 0x801E3000
 RELOC_STR_LIMIT = 0x801F8000  # 84 KB max payload (leaves >30 KB stack guard below 0x801FF4B8)
 TALK_BPE_EXPANDED_LIMIT = 0x20000
@@ -429,13 +431,24 @@ def patch_tree(
             newline="\n",
         )
 
-    # Finalize extended ETC/FONT8.DAT (pad to 2048-byte sector boundary for CdRead)
+    # Finalize extended ETC/FONT8.DAT: relocated EXE strings + compiled FMV subtitle table (padded to 0x800)
     font8_buf.extend(reloc_pool)
+    fmv_sub_stats = {"movies": 0, "cards": 0, "lines": 0, "bytes": 0}
+    if not marker and (sdir / "fmv").is_dir():
+        while len(font8_buf) & 3:
+            font8_buf.append(0)
+        fmv_ram_addr = FONT8_RAM_BASE + len(font8_buf)
+        fmv_blob, fmv_sub_stats = fmv_subs.pack_table(sdir / "fmv")
+        struct.pack_into("<I", font8_buf, FMV_SUBS_PTR_OFF, fmv_ram_addr)
+        font8_buf.extend(fmv_blob)
+    else:
+        struct.pack_into("<I", font8_buf, FMV_SUBS_PTR_OFF, 0)
+
     pad = (-len(font8_buf)) % 0x800
     if pad:
         font8_buf.extend(b"\x00" * pad)
     if FONT8_RAM_BASE + len(font8_buf) > RELOC_STR_LIMIT:
-        raise ValueError(f"extended FONT8.DAT size 0x{len(font8_buf):X} exceeds free RAM limit")
+        raise ValueError(f"extended FONT8.DAT size 0x{len(font8_buf):X} exceeds free RAM limit 0x{RELOC_STR_LIMIT:08X}")
 
     disc_io.write_staged_file(stage_dir, exe_name, bytes(exe_buf))
     disc_io.write_staged_file(stage_dir, "ETC/FONT8.DAT", bytes(font8_buf))
@@ -515,4 +528,7 @@ def patch_tree(
         "tak_written": tak_written,
         "tak_scripts_rebuilt": len(replacements),
         "talk_bpe_size": talk_bpe_size,
+        "fmv_movies": fmv_sub_stats["movies"],
+        "fmv_cards": fmv_sub_stats["cards"],
+        "fmv_bytes": fmv_sub_stats["bytes"],
     }

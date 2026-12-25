@@ -19,7 +19,9 @@ VWF12_GLYPHS   equ (0x801E0900)
 VWF8_WIDTHS    equ (0x801E1100)
 VWF8_GLYPHS    equ (0x801E1200)
 CODE_BASE      equ (0x801E1600)
-CODE_LIMIT     equ (0x801E3000)
+CODE_LIMIT     equ (0x801E2FE0)  ; 0x801E2FE0..0x801E2FFF reserved for FMV state & table ptr
+FMV_MOVIE_ID   equ (0x801E2FE0)  ; u32: 1..70 when playing \ZMOV\VFnnn.STR, else 0
+FMV_SUBS_PTR   equ (0x801E2FFC)  ; u32: RAM address of packed SUBS table (0 = disabled)
 
 ; Native game functions & globals (verified against SLPS_005.78 / .79 / .80)
 FN_FONT_PTR    equ (0x8001AB20)  ; get_glyph_bitmap(code, size) -> 1bpp ptr
@@ -27,11 +29,16 @@ FN_RING_ALLOC  equ (0x8001AEA4)  ; ring_alloc(ring, bytes) -> ptr
 FN_FILL_UNALN  equ (0x8001B078)  ; fill_rect_unaligned(surf, x, y, w, h, color)
 FN_FILL_ALN    equ (0x8001B428)  ; fill_rect_aligned(surf, x, y, w, h, color)
 FN_DRAW_SPACE  equ (0x8001C0D0)  ; draw_space(win, w, h)
+FN_VSYNC_WAIT  equ (0x800212B0)  ; wait_vsync(n)
+FN_STR_INIT    equ (0x8002288C)  ; MDEC display/slice setup(param)
 FN_STRCPY      equ (0x800520A4)  ; strcpy(dst, src)
 FN_CD_LOAD     equ (0x800191B0)  ; cd_load(path, dst, max_size)
 FN_DRAWSYNC    equ (0x8003AD1C)  ; DrawSync(mode)
 FN_LOADIMAGE   equ (0x8003AF44)  ; LoadImage(&rect, buf)
 FN_STOREIMAGE  equ (0x8003AFA8)  ; StoreImage(&rect, buf)
+MDEC_RECT0     equ (0x800687CC)  ; RECT[0] (8B), RECT[1] at +8 (VRAM halfword coords)
+MDEC_RECTID    equ (0x800687DC)  ; u32 rectid (0 or 1; finished buffer is rectid ^ 1)
+MDEC_IS24BIT   equ (0x800687EC)  ; u32 is24bit (1 for VF*.STR)
 GPU_RING       equ (0x8007F760)  ; 0x80080000 - 0x8A0
 
 ; ============================================================================
@@ -617,8 +624,472 @@ _vwf_advance:
     jr      $ra
     addiu   $sp, $sp, 0x58
 
+; ----------------------------------------------------------------------------
+; 4. fmv_sub_init_hook: parse movie ID from "\ZMOV\VFnnn.STR;1" at 0x80022FD0
+;    Input: $a0 = MDEC param struct (filename at 0x00($a0)). Tail-jumps to FN_STR_INIT.
+; ----------------------------------------------------------------------------
+fmv_sub_init_hook:
+    move    $t0, $zero            ; default movie_id = 0 (BTL.STR / non-VF)
+    lbu     $t1, 0($a0)
+    lbu     $t2, 6($a0)
+    lbu     $t3, 7($a0)
+    ori     $v0, $zero, 0x5C      ; '\'
+    bne     $t1, $v0, _fmv_init_store
+    ori     $v0, $zero, 0x56      ; 'V'
+    bne     $t2, $v0, _fmv_init_store
+    ori     $v0, $zero, 0x46      ; 'F'
+    bne     $t3, $v0, _fmv_init_store
+    nop
+    lbu     $t1, 8($a0)
+    lbu     $t2, 9($a0)
+    lbu     $t3, 10($a0)
+    addiu   $t1, $t1, -0x30       ; d0
+    sltiu   $v0, $t1, 10
+    beqz    $v0, _fmv_init_store
+    addiu   $t2, $t2, -0x30       ; d1
+    sltiu   $v0, $t2, 10
+    beqz    $v0, _fmv_init_store
+    addiu   $t3, $t3, -0x30       ; d2
+    sltiu   $v0, $t3, 10
+    beqz    $v0, _fmv_init_store
+    nop
+    ; movie_id = ((d0 * 10) + d1) * 10 + d2
+    sll     $v0, $t1, 3
+    sll     $v1, $t1, 1
+    addu    $v0, $v0, $v1
+    addu    $v0, $v0, $t2
+    sll     $v1, $v0, 3
+    sll     $v0, $v0, 1
+    addu    $v0, $v0, $v1
+    addu    $t0, $v0, $t3
+_fmv_init_store:
+    lui     $t4, hi(FMV_MOVIE_ID)
+    sw      $t0, lo(FMV_MOVIE_ID)($t4)
+    j       FN_STR_INIT
+    nop
+
+; ----------------------------------------------------------------------------
+; 5. fmv_sub_frame_hook: composite active English subtitles onto finished 24-bit
+;    MDEC VRAM backbuffer before VSync(4) + PutDispEnv. Hooked at 0x800232D4.
+; ----------------------------------------------------------------------------
+fmv_sub_frame_hook:
+    lui     $t0, hi(FMV_MOVIE_ID)
+    lw      $t1, lo(FMV_MOVIE_ID)($t0)
+    lw      $t2, lo(FMV_SUBS_PTR)($t0)
+    lui     $t3, hi(MDEC_IS24BIT)
+    beqz    $t1, _fmv_skip
+    lw      $t4, lo(MDEC_IS24BIT)($t3)
+    beqz    $t2, _fmv_skip
+    sltiu   $v0, $t1, 71
+    beqz    $t4, _fmv_skip
+    nop
+    beqz    $v0, _fmv_skip
+    sll     $v1, $t1, 2
+    addu    $v1, $t2, $v1
+    lw      $t3, 8($v1)           ; movie_off[movie_id]
+    nop
+    beqz    $t3, _fmv_skip
+    nop
+
+    ; Compute displayed 1-based STR frame number
+    lw      $t4, 0x344($gp)       ; frameCount fetched by strNext
+    lw      $t5, 0x340($gp)       ; end-of-stream flag
+    nop
+    bnez    $t5, _fmv_f_ready
+    sltiu   $v0, $t4, 2
+    bnez    $v0, _fmv_f_ready
+    nop
+    addiu   $t4, $t4, -1          ; strNext is 1 frame ahead of finished VRAM buffer
+_fmv_f_ready:
+
+    addiu   $sp, $sp, -0x38
+    sw      $s0, 0x10($sp)
+    sw      $s1, 0x14($sp)
+    sw      $s2, 0x18($sp)
+    sw      $s3, 0x1C($sp)
+    sw      $s4, 0x20($sp)
+    sw      $s5, 0x24($sp)
+    sw      $ra, 0x28($sp)
+
+    move    $s0, $t2              ; $s0 = SUBS table base
+    addu    $s1, $t2, $t3         ; $s1 = current card ptr
+    move    $s2, $t4              ; $s2 = disp_frame
+
+    ; Get finished backbuffer VRAM origin from MDEC_RECT[rectid ^ 1]
+    lui     $v0, hi(MDEC_RECTID)
+    lw      $v0, lo(MDEC_RECTID)($v0)
+    lui     $v1, hi(MDEC_RECT0)
+    addiu   $v1, $v1, lo(MDEC_RECT0)
+    xori    $v0, $v0, 1
+    sll     $v0, $v0, 3
+    addu    $v1, $v1, $v0
+    lhu     $s3, 0($v1)           ; $s3 = vram_x0 (halfwords)
+    lhu     $s4, 2($v1)           ; $s4 = vram_y0 (lines)
+    move    $s5, $zero            ; $s5 = drew_any flag
+
+_fmv_card_loop:
+    lhu     $t0, 0($s1)           ; start_frame
+    lhu     $t1, 2($s1)           ; end_frame
+    ori     $v0, $zero, 0xFFFF
+    beq     $t0, $v0, _fmv_cards_done
+    nop
+    ; Cards are sorted by start_frame: stop once disp_frame < start_frame
+    sltu    $v0, $s2, $t0
+    bnez    $v0, _fmv_cards_done
+    nop
+    ; Active if disp_frame < end_frame
+    sltu    $v0, $s2, $t1
+    beqz    $v0, _fmv_card_next
+    nop
+    lw      $a0, 4($s1)           ; lines_off
+    ori     $s5, $zero, 1
+    addu    $a0, $s0, $a0
+    move    $a1, $s3
+    jal     _fmv_draw_card
+    move    $a2, $s4
+_fmv_card_next:
+    j       _fmv_card_loop
+    addiu   $s1, $s1, 8
+
+_fmv_cards_done:
+    beqz    $s5, _fmv_epilogue
+    nop
+    jal     FN_DRAWSYNC
+    move    $a0, $zero
+_fmv_epilogue:
+    lw      $ra, 0x28($sp)
+    lw      $s5, 0x24($sp)
+    lw      $s4, 0x20($sp)
+    lw      $s3, 0x1C($sp)
+    lw      $s2, 0x18($sp)
+    lw      $s1, 0x14($sp)
+    lw      $s0, 0x10($sp)
+    addiu   $sp, $sp, 0x38
+_fmv_skip:
+    j       FN_VSYNC_WAIT
+    ori     $a0, $zero, 4
+
+; ----------------------------------------------------------------------------
+; _fmv_draw_card($a0=line_block_ptr, $a1=vram_x0, $a2=vram_y0)
+; ----------------------------------------------------------------------------
+_fmv_draw_card:
+    addiu   $sp, $sp, -0x28
+    sw      $s0, 0x10($sp)
+    sw      $s1, 0x14($sp)
+    sw      $s2, 0x18($sp)
+    sw      $s3, 0x1C($sp)
+    sw      $ra, 0x20($sp)
+
+    lbu     $s0, 0($a0)           ; nlines
+    addiu   $s1, $a0, 1           ; line_rec ptr
+    move    $s2, $a1              ; vram_x0
+    move    $s3, $a2              ; vram_y0
+_fmv_dc_loop:
+    beqz    $s0, _fmv_dc_done
+    nop
+    move    $a0, $s1
+    move    $a1, $s2
+    jal     _fmv_draw_line
+    move    $a2, $s3
+    move    $s1, $v0
+    j       _fmv_dc_loop
+    addiu   $s0, $s0, -1
+_fmv_dc_done:
+    lw      $ra, 0x20($sp)
+    lw      $s3, 0x1C($sp)
+    lw      $s2, 0x18($sp)
+    lw      $s1, 0x14($sp)
+    lw      $s0, 0x10($sp)
+    jr      $ra
+    addiu   $sp, $sp, 0x28
+
+; ----------------------------------------------------------------------------
+; _fmv_draw_line($a0=line_rec, $a1=vram_x0, $a2=vram_y0) -> $v0=next_line_rec
+; Renders one centered subtitle/credit line into the 24-bit RGB888 VRAM strip
+; with a rounded 2px dark outline + (+2,+2) shadow and crisp white foreground.
+; Stack (-0x60):
+;   0x10..0x17: RECT (x, y, w, h)
+;   0x18: text_dx
+;   0x1C: text_len
+;   0x20: strip_w_px
+;   0x24: stride (bytes per row = strip_w_half * 6)
+;   0x28: next_line_rec
+;   0x2C: text_ptr
+;   0x30..0x54: saved $s0..$s7, $fp, $ra
+; ----------------------------------------------------------------------------
+_fmv_draw_line:
+    addiu   $sp, $sp, -0x60
+    sw      $s0, 0x30($sp)
+    sw      $s1, 0x34($sp)
+    sw      $s2, 0x38($sp)
+    sw      $s3, 0x3C($sp)
+    sw      $s4, 0x40($sp)
+    sw      $s5, 0x44($sp)
+    sw      $s6, 0x48($sp)
+    sw      $s7, 0x4C($sp)
+    sw      $fp, 0x50($sp)
+    sw      $ra, 0x54($sp)
+
+    lbu     $t0, 0($a0)           ; strip_x_half
+    lbu     $t1, 1($a0)           ; strip_y
+    lbu     $t2, 2($a0)           ; strip_w_half
+    lbu     $t3, 3($a0)           ; text_dx
+    lbu     $t4, 4($a0)           ; text_len
+    addiu   $t5, $a0, 5           ; text_ptr
+    sw      $t3, 0x18($sp)
+    sw      $t4, 0x1C($sp)
+    sw      $t5, 0x2C($sp)
+    addu    $t6, $t5, $t4         ; next_line_rec
+    sw      $t6, 0x28($sp)
+    beqz    $t4, _fmv_dl_ret
+    nop
+
+    ; Build 24-bit VRAM RECT: 2px = 3 halfwords
+    sll     $v0, $t0, 1
+    addu    $v0, $v0, $t0         ; strip_x_half * 3
+    addu    $v0, $v0, $a1         ; rect.x
+    addu    $v1, $t1, $a2         ; rect.y
+    sh      $v0, 0x10($sp)
+    sh      $v1, 0x12($sp)
+
+    sll     $v0, $t2, 1           ; strip_w_px = strip_w_half * 2
+    sw      $v0, 0x20($sp)
+    addu    $v1, $v0, $t2         ; strip_w_hw = strip_w_half * 3
+    sh      $v1, 0x14($sp)
+    ori     $t6, $zero, 14        ; rect.h = 14 rows
+    sh      $t6, 0x16($sp)
+
+    sll     $s4, $v1, 1           ; $s4 = stride = strip_w_hw * 2 (bytes/row)
+    sw      $s4, 0x24($sp)
+
+    ; Allocate stride * 14 bytes from 64KB GPU_RING
+    multu   $s4, $t6
+    lui     $a0, (GPU_RING >> 16)
+    ori     $a0, $a0, (GPU_RING & 0xFFFF)
+    mflo    $a1
+    jal     FN_RING_ALLOC
+    nop
+    beqz    $v0, _fmv_dl_ret
+    move    $s3, $v0              ; $s3 = buf (RGB888 strip)
+
+    ; Read existing 14-row strip from VRAM backbuffer
+    addiu   $a0, $sp, 0x10
+    jal     FN_STOREIMAGE
+    move    $a1, $s3
+    jal     FN_DRAWSYNC
+    move    $a0, $zero
+
+    ; ---- Pass 1: Rounded 2px dark outline + (+2,+2) drop shadow across entire line ----
+    lw      $s0, 0x2C($sp)        ; $s0 = text_ptr
+    lw      $s1, 0x1C($sp)        ; $s1 = remaining chars
+    lw      $s2, 0x18($sp)        ; $s2 = cur_x
+    lw      $s5, 0x20($sp)        ; $s5 = strip_w_px
+    lui     $s6, hi(VWF12_WIDTHS)
+    addiu   $s6, $s6, lo(VWF12_WIDTHS)
+    lui     $s7, hi(VWF12_GLYPHS)
+    addiu   $s7, $s7, lo(VWF12_GLYPHS)
+
+_fmv_p1_char:
+    beqz    $s1, _fmv_p2_start
+    nop
+    lbu     $t0, 0($s0)           ; ch
+    addiu   $s0, $s0, 1
+    addu    $v0, $s6, $t0
+    lbu     $fp, 0($v0)           ; $fp = adv
+    ori     $v1, $zero, 0x20
+    beq     $t0, $v1, _fmv_p1_next_char
+    addiu   $s1, $s1, -1
+
+    sll     $v0, $t0, 4
+    addu    $a3, $s7, $v0         ; $a3 = gptr (12 rows)
+    move    $a0, $zero            ; $a0 = oy (0..13)
+    move    $a1, $s3              ; $a1 = row_ptr = buf + oy * stride
+
+_fmv_p1_row:
+    ; Load b_m2..b_p2 shifted left 2 (col 0 at bit 9, col 7 at bit 2)
+    addiu   $v0, $a0, -3
+    sltiu   $v1, $v0, 12
+    beqz    $v1, _fmv_bm2_z
+    move    $t0, $zero
+    addu    $v0, $a3, $v0
+    lbu     $t0, 0($v0)
+    nop
+    sll     $t0, $t0, 2
+_fmv_bm2_z:
+    addiu   $v0, $a0, -2
+    sltiu   $v1, $v0, 12
+    beqz    $v1, _fmv_bm1_z
+    move    $t1, $zero
+    addu    $v0, $a3, $v0
+    lbu     $t1, 0($v0)
+    nop
+    sll     $t1, $t1, 2
+_fmv_bm1_z:
+    addiu   $v0, $a0, -1
+    sltiu   $v1, $v0, 12
+    beqz    $v1, _fmv_b0_z
+    move    $t2, $zero
+    addu    $v0, $a3, $v0
+    lbu     $t2, 0($v0)
+    nop
+    sll     $t2, $t2, 2
+_fmv_b0_z:
+    sltiu   $v1, $a0, 12
+    beqz    $v1, _fmv_bp1_z
+    move    $t3, $zero
+    addu    $v0, $a3, $a0
+    lbu     $t3, 0($v0)
+    nop
+    sll     $t3, $t3, 2
+_fmv_bp1_z:
+    addiu   $v0, $a0, 1
+    sltiu   $v1, $v0, 12
+    beqz    $v1, _fmv_bp2_z
+    move    $t4, $zero
+    addu    $v0, $a3, $v0
+    lbu     $t4, 0($v0)
+    nop
+    sll     $t4, $t4, 2
+_fmv_bp2_z:
+    ; Rounded 2px outline mask + (+2,+2) drop shadow in $t7 (12 bits: 0x800..0x001)
+    or      $t5, $t1, $t2
+    or      $t5, $t5, $t3         ; m1 = b_m1 | b_0 | b_p1
+    or      $t6, $t0, $t4         ; m2 = b_m2 | b_p2
+    sll     $v0, $t5, 2
+    sll     $v1, $t5, 1
+    or      $t7, $v0, $v1
+    or      $t7, $t7, $t5
+    srl     $v0, $t5, 1
+    srl     $v1, $t5, 2
+    or      $t7, $t7, $v0
+    or      $t7, $t7, $v1
+    sll     $v0, $t6, 1
+    srl     $v1, $t6, 1
+    or      $t7, $t7, $v0
+    or      $t7, $t7, $t6
+    or      $t7, $t7, $v1
+    srl     $v0, $t0, 2           ; (+2,+2) drop shadow
+    or      $t7, $t7, $v0
+    andi    $t7, $t7, 0x0FFF
+    beqz    $t7, _fmv_p1_next_row
+    nop
+
+    addiu   $t8, $s2, -2          ; px = cur_x - 2
+    sll     $v0, $t8, 1
+    addu    $v0, $v0, $t8         ; px * 3
+    addu    $a2, $a1, $v0         ; dst = row_ptr + px * 3
+    ori     $t9, $zero, 12        ; outline R=G=12, B=16
+    ori     $t6, $zero, 16
+_fmv_p1_bit:
+    andi    $v0, $t7, 0x0800
+    beqz    $v0, _fmv_p1_next_bit
+    sltu    $v1, $t8, $s5         ; bounds guard: 0 <= px < strip_w_px
+    beqz    $v1, _fmv_p1_next_bit
+    nop
+    sb      $t9, 0($a2)
+    sb      $t9, 1($a2)
+    sb      $t6, 2($a2)
+_fmv_p1_next_bit:
+    sll     $t7, $t7, 1
+    andi    $t7, $t7, 0x0FFF
+    addiu   $t8, $t8, 1
+    bnez    $t7, _fmv_p1_bit
+    addiu   $a2, $a2, 3
+
+_fmv_p1_next_row:
+    addiu   $a0, $a0, 1
+    sltiu   $v0, $a0, 14
+    bnez    $v0, _fmv_p1_row
+    addu    $a1, $a1, $s4
+
+_fmv_p1_next_char:
+    j       _fmv_p1_char
+    addu    $s2, $s2, $fp
+
+    ; ---- Pass 2: Crisp white foreground RGB(248, 248, 248) across entire line ----
+_fmv_p2_start:
+    lw      $s0, 0x2C($sp)        ; $s0 = text_ptr
+    lw      $s1, 0x1C($sp)        ; $s1 = remaining chars
+    lw      $s2, 0x18($sp)        ; $s2 = cur_x
+    ori     $t9, $zero, 248       ; white R=G=B=248
+
+_fmv_p2_char:
+    beqz    $s1, _fmv_dl_upload
+    nop
+    lbu     $t0, 0($s0)           ; ch
+    addiu   $s0, $s0, 1
+    addu    $v0, $s6, $t0
+    lbu     $fp, 0($v0)           ; $fp = adv
+    ori     $v1, $zero, 0x20
+    beq     $t0, $v1, _fmv_p2_next_char
+    addiu   $s1, $s1, -1
+
+    sll     $v0, $t0, 4
+    addu    $a3, $s7, $v0         ; $a3 = gptr
+    ori     $a0, $zero, 1         ; glyph row r = 1..10 (strip row oy = r + 1 = 2..11)
+    addu    $a1, $s3, $s4
+    addu    $a1, $a1, $s4         ; $a1 = buf + 2 * stride (row oy = 2)
+
+_fmv_p2_row:
+    addu    $v0, $a3, $a0
+    lbu     $t7, 0($v0)
+    nop
+    beqz    $t7, _fmv_p2_next_row
+    nop
+    move    $t8, $s2              ; px = cur_x
+    sll     $v0, $t8, 1
+    addu    $v0, $v0, $t8         ; px * 3
+    addu    $a2, $a1, $v0         ; dst = row_ptr + px * 3
+_fmv_p2_bit:
+    andi    $v0, $t7, 0x80
+    beqz    $v0, _fmv_p2_next_bit
+    sltu    $v1, $t8, $s5
+    beqz    $v1, _fmv_p2_next_bit
+    nop
+    sb      $t9, 0($a2)
+    sb      $t9, 1($a2)
+    sb      $t9, 2($a2)
+_fmv_p2_next_bit:
+    sll     $t7, $t7, 1
+    andi    $t7, $t7, 0xFF
+    addiu   $t8, $t8, 1
+    bnez    $t7, _fmv_p2_bit
+    addiu   $a2, $a2, 3
+
+_fmv_p2_next_row:
+    addiu   $a0, $a0, 1
+    sltiu   $v0, $a0, 11          ; rows 1..10
+    bnez    $v0, _fmv_p2_row
+    addu    $a1, $a1, $s4
+
+_fmv_p2_next_char:
+    j       _fmv_p2_char
+    addu    $s2, $s2, $fp
+
+_fmv_dl_upload:
+    addiu   $a0, $sp, 0x10
+    jal     FN_LOADIMAGE
+    move    $a1, $s3
+    jal     FN_DRAWSYNC
+    move    $a0, $zero
+
+_fmv_dl_ret:
+    lw      $v0, 0x28($sp)        ; return next_line_rec
+    lw      $ra, 0x54($sp)
+    lw      $fp, 0x50($sp)
+    lw      $s7, 0x4C($sp)
+    lw      $s6, 0x48($sp)
+    lw      $s5, 0x44($sp)
+    lw      $s4, 0x40($sp)
+    lw      $s3, 0x3C($sp)
+    lw      $s2, 0x38($sp)
+    lw      $s1, 0x34($sp)
+    lw      $s0, 0x30($sp)
+    jr      $ra
+    addiu   $sp, $sp, 0x60
+
 .if . > CODE_LIMIT
-    .error "VWF engine code exceeded CODE_LIMIT (0x801E3000)"
+    .error "Engine code exceeded CODE_LIMIT (0x801E2FE0)"
 .endif
 .close
 
@@ -705,5 +1176,15 @@ _vwf_advance:
 ; TAK win[6] unit select (0x80053B14): x 200 -> 176, w 96 -> 120 px ("Kagetsu Reliable View" is 114 px)
 .org 0x80053B14
     .dh     176, 72, 120
+
+; --- Hook 10: Battle preview "vs Vulcan/Missile/Beam" spacing (x 0x68 -> 0x6C, 4px gap) ---
+.org 0x8002AE5C
+    ori     $a1, $zero, 0x6C
+
+; --- Hook 11: Runtime FMV subtitle overlay (init at 0x80022FD0, frame composite at 0x800232D4) ---
+.org 0x80022FD0
+    jal     fmv_sub_init_hook
+.org 0x800232D4
+    jal     fmv_sub_frame_hook
 
 .close

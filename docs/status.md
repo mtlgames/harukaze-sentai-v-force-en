@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check, not started. Last build: English script and graphics on all 3 discs (2026-12-25); movies still play without subtitles.
+- **Phase:** 8. QA in the emulator, not started. Last build: full English script, graphics, and runtime FMV subtitle overlay on all 3 discs (2026-12-25); cold-boot smoke passes on Discs 1–3.
 - **Done:**
   - Phase 0, setup: emulator, BIOS, disc tools fetched; self-check and smoke pass; guard and pre-commit hooks work.
   - Phase 1, research and recon: full RE documented in [docs/re/README.md](re/README.md) (`discs-and-memory.md`,
@@ -40,7 +40,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Which movie plays where: TAK opcode `0x2B`, first argument = movie number; order per stage in `docs/synopsis.md` (`scripts:` lines).
     - Graphics: `tools/gfx.py` + `gfx/labels.tsv` redraw G01–G29 and are part of the build; `tests/test_gfx.py` checks every row.
     - Reviews: 16 chapters, accuracy and story pass, by `claude:claude-opus-5-6:high`; story verdicts in `work/qa/story/verdicts/`. After any script edit: `batches.py chapters`, `qa_gate.py init`, re-review what `todo` lists.
-- **Next:** Phase 7, insert, fit, check: the runtime subtitle overlay for the movies (hooks `0x80022BDC`/`0x800232D4`, `docs/re/movies.md`) reading `script/fmv/`; one-command check; settle `docs/polish.md`.
+  - Phase 7, insert, fit, check: runtime FMV subtitle overlay, polish list settled, full 3-disc build and one-command check green (`python -X utf8 tools/check.py` exits 0):
+    - `tools/fmv_subs.py` + `asm/vforce_en.asm` + `tools/insert.py`: compiles all 57 voiced/credited movies (`script/fmv/VF*.json`, 761 entries -> 873 timed cards -> 1,146 lines, 52,523 B) into a resident `"SUBS"` table inside extended `ETC/FONT8.DAT` (`67,584 B` total, loaded at boot to `0x801E0000`, pointer at `0x801E2FFC`, ~28 KB headroom below `0x801F8000`, survives disc swaps). Two 4-byte hooks (`0x80022FD0` movie-ID init, `0x800232D4` pre-VSync backbuffer composite) render rounded 2px-outlined white `VWF12` subtitles and simultaneous top credits onto 24-bit MDEC VRAM frames via `StoreImage`/`LoadImage` without modifying any `.STR` file. Verified in-game on `VF064` (JIT + `--debugger` R3000 interpreter) and `VF070` (simultaneous top credits + bottom 2-line `{clr}` lyrics).
+    - `docs/polish.md`: all items settled (`0` unticked) — shifted battle preview weapon-type sprite (`0x8002AE5C`: `0x68 -> 0x6C`, verified `"vs Vulcan"` spacing in `map_combat_preview`); waived `VF022_36` after inspecting `VF022.STR` frames.
+    - `tests/test_insert.py` + `tests/test_fmv.py` wired into `tools/check.py`: verifies full English insert table counts, `romdiff.py` allowed-ranges + write-log on `SLPS_005.78`, archive/RAM caps, all 5 redrawn graphics archives re-imported, `jp_left.py` (`0` unintended Japanese across EXE text ranges, relocated pool, fixed tables, and all 25 decompressed `TAK` scripts), `fmv_subs` pack/unpack roundtrip, `batches.py lint` (2,547 entries, 0 problems), and `qa_gate.py check` with `--polish docs/polish.md`.
+    - Built all 3 discs (`build/vforce_en_disc{1,2,3}.bin` + `.cue`); cold-boot smoke passes on Discs 1, 2, and 3.
+- **Next:** Phase 8, QA in the emulator: cold-boot tours of all scenes (dialogue box crops at `--zoom 2`, graphics-text zoomed shots, choice/centred `inkbox.py`, stress saves, FMV subtitle shots), `textcover.py`, and independent visual-QA verdicts (`claude:claude-opus-5-6:high` via `vqa.py`/`qa_gate.py`).
 - **Not checked:** the English text screen by screen in the emulator (phase 8); dump hashes against Redump (no entry found); "Ving Best" re-release (SLPS-02340..02342) and Saturn version are out of scope.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing that stops work. Would help:
