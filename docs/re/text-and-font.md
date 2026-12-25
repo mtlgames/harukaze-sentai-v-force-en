@@ -89,3 +89,14 @@ Every non-empty entry in `TALK.BPE` is a `"TAK\0"` bytecode file:
 | `ETC/WEAPON.BIN` | 3,196 B | 34 B × 94 (93 active; rec 0 dummy `'_'`) | `rec[0x00..0x11]` (18 B, NUL-padded) | **Half-width katakana (JIS X 0201) + ASCII** (except rec 90 & 93: Shift-JIS `時空砲`) |
 
 **Note:** Never zero past byte `0x11` in any record — bytes `0x12+` hold unit/pilot/weapon stats and flags. All three files contain 0 unexplained text outside `rec[0x00..0x11]`, and no text exists in `MAP/*.QMP`, `BGM/*.PAC`, or `ZMOV/*.BIN`.
+
+## 4. Phase 5 English Engine & Buffer Findings (verified: disassembly + `watch.lua` + `--debugger` boot)
+
+- **Verified free high RAM:** `watch.lua --var SPAN=1` after boot (`FROM=500`) proved zero writes across `0x801D8000..0x801FAFFF`. Region 2 is expanded from `272 KB` to `336 KB` (`WALL.BPE` `0x30000`, `TALK.BPE` `0x20000`, `WEAPON.BPE` `0x4000`, ending Region 4 at `0x801D8AD0`). Extended `ETC/FONT8.DAT` loads directly to `0x801E0000` (exact ISO9660 size via `cd_load(..., -1)`) holding: patched 8×8 `FONT8.DAT` (`0x801E0000`), `vwf12` widths/bitmaps (`0x801E0800..0x801E10FF`), `vwf8` widths/bitmaps (`0x801E1100..0x801E15FF`), MIPS VWF engine code (`0x801E1600..0x801E2FFF`), and relocated EXE string pool (`0x801E3000..0x801F7FFF`).
+- **Comma pause remap:** In jump table `0x80010618`, `,` (`0x2C`) now routes to `0x8001C600` (normal glyph) and `|` (`0x7C`) routes to `0x8001C3D8` (30-frame `{pause}`).
+- **Inline fixed-length copies & `sprintf` stack buffers in EXE (enforced in `tools/insert.py`):**
+  - 11 inline `lwl`/`lwr` copies (`exe_800101BC` 14 B, `101E8` 30 B, `117F8` 24 B Shift-JIS PS1 save title, `11828` 14 B, `11838` 24 B, `11854` 28 B, `11874` 26 B, `11890` 42 B, `118BC` 24 B, `118F4` 14 B, `11904` 81 B) — kept in-place within `orig_len`.
+  - `exe_80011C88` (`0x8002F8EC`, originally 9-byte `lw/lw/lb` copy into 16-byte `0x68($sp)`): patched to `strcpy`, capped at 15 B.
+  - `exe_80011C94` (`0x8002F938`, `sprintf` into 80-byte `0x18($sp)..0x67($sp)`): capped at 60 B (leaving room for `%s` up to 15 B).
+- **Widened menus (`asm/vforce_en.asm`):** Unit Action (`0x8002F89C`: `40→64 px`), Map System (`0x8002FD74/7C`: `x 40→24`, `w 24→72 px`), Map Option list (`0x8002967C`: `80→104 px`), `win[6]` Unit Select (`0x80053B14`: `x 200→184`, `w 96→112 px`).
+

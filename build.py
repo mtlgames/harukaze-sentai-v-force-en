@@ -4,6 +4,7 @@ Refuses any dump that isn't pinned in rom.sha1.
 Usage:
     python -X utf8 build.py                         # build all 3 discs (en)
     python -X utf8 build.py --disc 1                # build disc 1 only
+    python -X utf8 build.py --disc 1 --marker       # build Phase 5 marker disc
     python -X utf8 build.py --identity --fresh      # force fresh unpack + unmodified repack
 """
 from __future__ import annotations
@@ -20,6 +21,7 @@ if str(ROOT / "tools") not in sys.path:
     sys.path.append(str(ROOT / "tools"))
 import check_rom
 import disc as disc_io
+import insert as insert_mod
 
 DISCS = (1, 2, 3)
 DEFAULT_LANG = "en"
@@ -79,22 +81,39 @@ def build(
     stage_root: Path | None = None,
     fresh: bool = False,
     identity: bool = False,
+    marker: bool = False,
+    overrides: dict[str, str] | None = None,
     patch_fn: Callable[[Path, int, str], None] | None = None,
 ) -> Path:
     """Unpack (cached unless fresh), stage via hardlinks, apply patches (unless identity), and repack with mkpsxiso."""
     unpack_dir = ensure_unpacked(disc, unpack_root=unpack_root, fresh=fresh)
     stage_base = Path(stage_root) if stage_root is not None else ROOT / "work" / "stage"
-    stage_dir = stage_base / f"{lang}_disc{disc}"
+    tag = f"{lang}_marker" if marker else lang
+    stage_dir = stage_base / f"{tag}_disc{disc}"
     layout_xml = disc_io.stage_tree(unpack_dir, stage_dir)
 
-    if not identity and patch_fn is not None:
-        patch_fn(stage_dir, disc, lang)
+    if not identity:
+        if patch_fn is not None:
+            patch_fn(stage_dir, disc, lang)
+        else:
+            writes_out = (Path(out_dir) if out_dir is not None else ROOT / "build") / f"writes_{tag}_disc{disc}.txt"
+            insert_mod.patch_tree(stage_dir, disc, lang, marker=marker, overrides=overrides, writes_out=writes_out)
 
-    out_bin = target(disc, lang=lang, out_dir=out_dir)
+    out_bin = target(disc, lang=tag, out_dir=out_dir)
     out_cue = out_bin.with_suffix(".cue")
     disc_io.pack_disc(layout_xml, out_bin, out_cue)
     shutil.rmtree(stage_dir, ignore_errors=True)
     return out_bin
+
+
+def _parse_overrides(items: list[str] | None) -> dict[str, str]:
+    out: dict[str, str] = {}
+    for item in items or []:
+        k, sep, v = item.partition("=")
+        if not sep:
+            raise ValueError(f"--override wants ID=TEXT, got {item!r}")
+        out[k.strip()] = v
+    return out
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -104,13 +123,25 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--out", type=Path, default=None, help="output directory (default: build/)")
     ap.add_argument("--fresh", action="store_true", help="re-unpack original discs with dumpsxiso before building")
     ap.add_argument("--identity", action="store_true", help="build unmodified identity images (skip patches)")
+    ap.add_argument("--marker", action="store_true", help="build Phase 5 marker image replacing all text with [id] markers")
+    ap.add_argument("--override", action="append", help="override one string ID=TEXT (repeatable; useful for torture/stress builds)")
     args = ap.parse_args(argv)
 
     check_rom.check()
+    overrides = _parse_overrides(args.override)
     (args.out or (ROOT / "build")).mkdir(parents=True, exist_ok=True)
     with ThreadPoolExecutor(max_workers=len(args.disc)) as pool:
         futs = [
-            pool.submit(build, d, lang=args.lang, out_dir=args.out, fresh=args.fresh, identity=args.identity)
+            pool.submit(
+                build,
+                d,
+                lang=args.lang,
+                out_dir=args.out,
+                fresh=args.fresh,
+                identity=args.identity,
+                marker=args.marker,
+                overrides=overrides or None,
+            )
             for d in args.disc
         ]
         for fut in futs:

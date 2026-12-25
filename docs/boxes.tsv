@@ -1,0 +1,52 @@
+# Harukaze Sentai V-Force (PS1) measured text box budgets (Phase 5 width gate)
+# Columns: group<TAB>wrap<TAB>line_max<TAB>shot<TAB>note
+# wrap=px: VWF pixel budget owned by tools/export_boxes.py (vwf12_width, or vwf8_width for weapon_name); line_max is measured pixels.
+# wrap=none: fixed Shift-JIS cell count (exe_save_title for PS1 BIOS Memory Card Manager).
+# Every group's shot was captured from a cold boot on the Phase 5 marker build (build/vforce_en_marker_disc1.cue).
+exe_action_menu	px	64	work/qa/marker_states/stage01_map.png	lines<=5; widened 40->64px (0x8002F89C); Move/Attack/Status/Option/Wait; exe_80011C94 sprintf<=60B
+exe_altitude	px	28	work/qa/marker_states/status_unit.png	lines<=1; Air/Land/Sea between move label and movement digit
+exe_battle_popup	px	64	work/qa/marker_states/map_combat_battle.png	lines<=2; 0x800371DC combat popup (CRITICAL!, DAMAGE 999, MISS!, LEVEL UP, EXP+99)
+exe_battle_prompt	px	192	work/qa/marker_states/stage_clear.png	lines<=3; 0x8002E61C/E6E4 stage clear, game over, suspend prompts (min of 192 & 288px); keep trailing {nl} before choices
+exe_bgm_list	px	288	work/qa/marker_states/options_bgm.png	lines<=1; 0x800282C4 10-row BGM Sound Test list
+exe_bio_list	px	288	work/qa/marker_states/options_bios_list.png	lines<=1; 0x800282C4 10-row Character Bio index
+exe_cd_prompt	px	192	work/qa/marker_states/title_resume_empty.png	lines<=2; 0x80028B68 disc-swap & CD error prompts (inline-copy cap on 101BC/101E8)
+exe_config_list	px	96	work/qa/marker_states/map_config.png	lines<=3; 0x8002FC0C Sound / Battle Anim / Grid choice box
+exe_config_menu	px	288	work/qa/marker_states/map_config.png	lines<=3; win[1] Config descriptions + ON/OFF/Stereo/Mono choices
+exe_equip_banner	px	200	work/qa/marker_states/stage02_equip_detail.png	lines<=1; top equip banner (left of Equip X/Y) & option Uses (%2d/%2d) bar
+exe_equip_status	px	64	work/qa/marker_states/stage02_equip_detail.png	lines<=1; tight right-aligned Move %2d, Atk*%d, Equip %d/%d slots
+exe_faction	px	80	work/qa/marker_states/map_forcelist.png	lines<=1; faction header (V-Force / Basque Army)
+exe_glossary_list	px	288	work/qa/marker_states/options_glossary_list.png	lines<=1; 0x800282C4 10-row Glossary index
+exe_hit_rate	px	96	work/qa/marker_states/map_combat_preview.png	lines<=1; 0x8002B050 combat preview Hit Rate %4d% box
+exe_memcard	px	288	work/qa/marker_states/data_save.png	lines<=2; win[1] memory card status/format/save/load messages (inline-copy caps enforced)
+exe_memcard_hdr	px	96	work/qa/marker_states/data_save.png	lines<=2; 0x8002D230 Data Save / Memory Card 1 header box
+exe_memcard_slot	px	176	work/qa/marker_states/data_save.png	lines<=2; 0x8002D340 FILE %d Stage %-2d %s / %s save slot box
+exe_movie_list	px	288	work/qa/marker_states/options_movie.png	lines<=1; 0x800282C4 10-row Movie Theater list
+exe_option_desc	px	288	work/qa/marker_states/map_option.png	lines<=2; 0x80029750 bottom option description box
+exe_option_name	px	104	work/qa/marker_states/map_option.png	lines<=1; widened 80->104px (0x8002967C); full option names (e.g. Weapon Container)
+exe_options_box	px	64	work/qa/marker_states/options_menu.png	lines<=1; small Options title tag above submenu
+exe_options_hdr	px	208	work/qa/marker_states/options_movie.png	lines<=4; 0x80028A7C list prompt header & Options submenu list
+exe_page_counter	px	64	work/qa/marker_states/options_movie.png	lines<=1; 0x80028288 / 0x8002D2A0 top-right Page %d/%d box
+exe_push_start	px	64	work/qa/marker_states/title_screen.png	lines<=1; 0x80027B88 centered PUSH START prompt on title screen
+exe_save_title	none	24	work/qa/marker_states/data_save.png	lines<=1; PS1 BIOS Shift-JIS save icon title (max 24 B = 12 fullwidth chars, inline copy)
+exe_stage_region	px	48	work/qa/marker_states/data_save.png	lines<=1; region suffix at right of save slot line 1 (Earth/Moon/Venus/Fortress)
+exe_stage_title	px	176	work/qa/marker_states/data_save.png	lines<=1; stage title on save slot line 2 (176px) and stage intro
+exe_sysmenu	px	72	work/qa/marker_states/map_sysmenu.png	lines<=4; widened 24->72px (0x8002FD74/7C); Units/Objective/Suspend/Config
+exe_terrain	px	80	work/qa/marker_states/map_sysmenu.png	lines<=1; terrain name inside %s of top-right 80px terrain box
+exe_terrain_box	px	80	work/qa/marker_states/map_sysmenu.png	lines<=4; top-right Terrain / %s / Ground %2d% / Air %2d% box
+exe_title_menu	px	96	work/qa/marker_states/title_menu.png	lines<=5; 0x80027DB0 main title 5-option menu
+exe_title_prompt	px	208	work/qa/marker_states/title_resume_empty.png	lines<=3; 0x80027A00 title memory-card & resume prompts
+mach_name	px	112	work/qa/marker_states/map_combat_preview.png	lines<=1; smallest screen is combat preview left column (112px); 17B fixed field
+pilot_name	px	112	work/qa/marker_states/map_combat_preview.png	lines<=1; smallest screen is combat preview left column & map bottom bar (112px); 17B fixed field
+tak_bio	px	288	work/qa/marker_states/options_bio_entry.png	lines<=3; win[1] Character Bio bottom box; pre-wrap <=288px (last line <=276px for wait arrow)
+tak_center	px	288	work/qa/marker_viewer/s0001_t010_013_p1.png	lines<=3; win[2] wide top narration box (tak010_07CB)
+tak_choice	px	208	work/qa/marker_states/stage02_prep.png	lines<=4; win[3] dialogue & pre-stage choice menu (choices separated by {nl})
+tak_debug	px	288	work/qa/marker_states/secret_cheat.png	lines<=12; win[0] leftover developer debug menus (scripts 018 & 028)
+tak_demo	px	208	work/qa/marker_viewer/s0003_t015_000_p1.png	lines<=4; retail preview/demo scripts 015 & 019 (min box 208px)
+tak_dialogue_bot	px	208	work/qa/marker_states/stage01_dialogue.png	lines<=4; win[3] portrait dialogue bottom; pre-wrap <=208px (last line <=196px for wait arrow)
+tak_dialogue_top	px	208	work/qa/marker_states/stage15_clear.png	lines<=4; win[4] portrait dialogue top; pre-wrap <=208px (last line <=196px for wait arrow)
+tak_glossary	px	288	work/qa/marker_states/options_glossary_entry.png	lines<=10; 0x80028CF8 Glossary full box; pre-wrap <=288px (end each entry with {nl} if next appends)
+tak_objective	px	288	work/qa/marker_states/map_objective.png	lines<=3; win[1] mission objective bottom box
+tak_prestage	px	288	work/qa/marker_states/stage01_opening.png	lines<=2; win[1] opening-movie prompt; keep trailing {nl} + indent so choices draw on line 2
+tak_stage_title	px	144	work/qa/marker_viewer/s0002_t000_042_p1.png	lines<=1; win[5] centered STAGE N banner (144px)
+tak_unit_select	px	112	work/qa/marker_states/stage02_equip.png	lines<=4; win[6] widened 96->112px (0x80053B14) pilot+unit equip select
+weapon_name	px	72	work/qa/marker_states/stage02_equip_detail.png	lines<=1; smallest screen is 8px VWF under 48x48 equip icons (72px in vwf8); 17B fixed field

@@ -1,0 +1,709 @@
+; Harukaze Sentai V-Force (PS1) English Engine Patches
+; Assembled with: tools/armips/armips.exe asm/vforce_en.asm -erroronwarning \
+;                   -strequ EXE_FILE <path> -strequ FONT8_FILE <path>
+;
+; Memory layout of extended ETC/FONT8.DAT loaded at boot to 0x801E0000 (verified free RAM):
+;   0x801E0000 .. 0x801E07FF (0x0800): Patched native 8x8 FONT8.DAT (256 * 8 B)
+;   0x801E0800 .. 0x801E08FF (0x0100): vwf12_widths[256] (u8 advance px; 0 = native fallback)
+;   0x801E0900 .. 0x801E10FF (0x0800): vwf12_glyphs[128 * 16 B] (1bpp 12 rows, MSB-first)
+;   0x801E1100 .. 0x801E11FF (0x0100): vwf8_widths[256]  (u8 advance px; 0 = native 8x8 fallback)
+;   0x801E1200 .. 0x801E15FF (0x0400): vwf8_glyphs[128 * 8 B]  (1bpp 8 rows, MSB-first)
+;   0x801E1600 .. 0x801E2FFF (0x1A00): Assembled engine code (this file)
+;   0x801E3000 .. 0x801EFFFF (0xD000): Relocated EXE string pool (written by tools/insert.py)
+
+.psx
+
+FONT8_BASE     equ (0x801E0000)
+VWF12_WIDTHS   equ (0x801E0800)
+VWF12_GLYPHS   equ (0x801E0900)
+VWF8_WIDTHS    equ (0x801E1100)
+VWF8_GLYPHS    equ (0x801E1200)
+CODE_BASE      equ (0x801E1600)
+CODE_LIMIT     equ (0x801E3000)
+
+; Native game functions & globals (verified against SLPS_005.78 / .79 / .80)
+FN_FONT_PTR    equ (0x8001AB20)  ; get_glyph_bitmap(code, size) -> 1bpp ptr
+FN_RING_ALLOC  equ (0x8001AEA4)  ; ring_alloc(ring, bytes) -> ptr
+FN_FILL_UNALN  equ (0x8001B078)  ; fill_rect_unaligned(surf, x, y, w, h, color)
+FN_FILL_ALN    equ (0x8001B428)  ; fill_rect_aligned(surf, x, y, w, h, color)
+FN_DRAW_SPACE  equ (0x8001C0D0)  ; draw_space(win, w, h)
+FN_STRCPY      equ (0x800520A4)  ; strcpy(dst, src)
+FN_CD_LOAD     equ (0x800191B0)  ; cd_load(path, dst, max_size)
+FN_DRAWSYNC    equ (0x8003AD1C)  ; DrawSync(mode)
+FN_LOADIMAGE   equ (0x8003AF44)  ; LoadImage(&rect, buf)
+FN_STOREIMAGE  equ (0x8003AFA8)  ; StoreImage(&rect, buf)
+GPU_RING       equ (0x8007F760)  ; 0x80080000 - 0x8A0
+
+; ============================================================================
+; PART 1: Code payload assembled into extended ETC/FONT8.DAT at 0x801E1600
+; ============================================================================
+.open FONT8_FILE, FONT8_BASE
+.org CODE_BASE
+
+; ----------------------------------------------------------------------------
+; 1. fill_rect_hook: redirect 0x8001B428 -> 0x8001B078 whenever (x | w) & 3 != 0
+;    Args: $a0=surf, $a1=x, $a2=y, $a3=w, 0x10($sp)=h, 0x14($sp)=color
+; ----------------------------------------------------------------------------
+fill_rect_hook:
+    or      $v0, $a1, $a3
+    andi    $v0, $v0, 3
+    bnez    $v0, _fill_unaligned
+    nop
+    addiu   $sp, $sp, -0x40
+    j       0x8001B430
+    sw      $s3, 0x24($sp)
+_fill_unaligned:
+    j       FN_FILL_UNALN
+    nop
+
+; ----------------------------------------------------------------------------
+; 2. space_hook: proportional space handling at 0x8001C2D4 (inside 0x8001C23C)
+;    On entry: $s0 = win, $s1 = ptr to next byte in string (after ' ').
+;    Must jump to 0x8001C638 when done.
+; ----------------------------------------------------------------------------
+space_hook:
+    lhu     $v1, 0x1C($s0)        ; win->flags
+    lbu     $t0, 0x16($s0)        ; win->font_size
+    andi    $v0, $v1, 0x8000      ; {sp8} '[' mode -> 8px
+    bnez    $v0, _sp_8
+    nop
+    andi    $v0, $v1, 0x4000      ; {fw} '{' mode -> font_size (12px)
+    bnez    $v0, _sp_full
+    nop
+    ori     $v0, $zero, 8
+    bne     $t0, $v0, _sp_4       ; font_size == 12 -> 4px proportional word space
+    nop
+    ; font_size == 8: preserve 8px right-aligned sprintf padding when next char is ' ' or '0'..'9'
+    lbu     $v1, 0($s1)
+    nop
+    ori     $v0, $zero, 0x20
+    beq     $v1, $v0, _sp_8
+    nop
+    addiu   $v0, $v1, -0x30
+    sltiu   $v0, $v0, 10
+    bnez    $v0, _sp_8
+    nop
+_sp_4:
+    ori     $a1, $zero, 4
+    j       _sp_draw
+    move    $a2, $t0
+_sp_8:
+    ori     $a1, $zero, 8
+    j       _sp_draw
+    move    $a2, $t0
+_sp_full:
+    move    $a1, $t0
+    move    $a2, $t0
+_sp_draw:
+    jal     FN_DRAW_SPACE
+    move    $a0, $s0
+    j       0x8001C638
+    nop
+
+; ----------------------------------------------------------------------------
+; 3. vwf_draw_char_hook: unified pixel-accurate VWF + unaligned glyph blitter
+;    Hooked at 0x8001BDFC(win=$a0, code=$a1)
+; ----------------------------------------------------------------------------
+vwf_draw_char_hook:
+    andi    $t0, $a1, 0xFFFF      ; code (u16)
+    lbu     $t1, 0x16($a0)        ; win->font_size (8 or 12)
+    sltiu   $v0, $t0, 0x80
+    beqz    $v0, _chk_native_unaligned
+    nop
+
+    ; Single-byte ASCII 0x00..0x7F: check VWF12 (if font_size==12) or VWF8 (if font_size==8)
+    ori     $v0, $zero, 12
+    bne     $t1, $v0, _chk_vwf8
+    nop
+    lui     $t2, hi(VWF12_WIDTHS)
+    addiu   $t2, $t2, lo(VWF12_WIDTHS)
+    addu    $t2, $t2, $t0
+    lbu     $t3, 0($t2)           ; w = vwf12_widths[code]
+    nop
+    beqz    $t3, _chk_native_unaligned
+    nop
+    sll     $t4, $t0, 4           ; code * 16
+    lui     $t2, hi(VWF12_GLYPHS)
+    addiu   $t2, $t2, lo(VWF12_GLYPHS)
+    addu    $t5, $t2, $t4         ; src bitmap ptr
+    ori     $t4, $zero, 12        ; h = 12
+    j       _vwf_blit
+    move    $t6, $zero            ; is_jis12 = 0
+
+_chk_vwf8:
+    ori     $v0, $zero, 8
+    bne     $t1, $v0, _chk_native_unaligned
+    nop
+    lui     $t2, hi(VWF8_WIDTHS)
+    addiu   $t2, $t2, lo(VWF8_WIDTHS)
+    addu    $t2, $t2, $t0
+    lbu     $t3, 0($t2)           ; w = vwf8_widths[code]
+    nop
+    beqz    $t3, _chk_native_unaligned
+    nop
+    sll     $t4, $t0, 3           ; code * 8
+    lui     $t2, hi(VWF8_GLYPHS)
+    addiu   $t2, $t2, lo(VWF8_GLYPHS)
+    addu    $t5, $t2, $t4         ; src bitmap ptr
+    ori     $t4, $zero, 8         ; h = 8
+    j       _vwf_blit
+    move    $t6, $zero            ; is_jis12 = 0
+
+_chk_native_unaligned:
+    ; Keep dakuten/handakuten (0xDE, 0xDF) on native path
+    addiu   $v0, $t0, -0xDE
+    sltiu   $v0, $v0, 2
+    bnez    $v0, _fallback_native
+    nop
+    ; Check if current abs_x = win->x + win->cursor_x is 4-pixel aligned
+    lh      $v0, 4($a0)
+    lh      $v1, 0x0C($a0)
+    nop
+    addu    $v0, $v0, $v1
+    andi    $v0, $v0, 3
+    beqz    $v0, _fallback_native ; 4-aligned native glyph -> fast original routine
+    nop
+    ; Unaligned native single-byte 8x8?
+    sltiu   $v0, $t0, 0x100
+    beqz    $v0, _chk_jis12_unaligned
+    nop
+    ori     $t3, $zero, 8         ; w = 8
+    ori     $t4, $zero, 8         ; h = 8
+    sll     $t2, $t0, 3
+    lui     $t5, hi(FONT8_BASE)
+    addu    $t5, $t5, $t2         ; src = 0x801E0000 + code*8
+    j       _vwf_blit
+    move    $t6, $zero            ; is_jis12 = 0
+
+_chk_jis12_unaligned:
+    ori     $v0, $zero, 12
+    bne     $t1, $v0, _fallback_native
+    nop
+    ori     $t3, $zero, 12        ; w = 12
+    ori     $t4, $zero, 12        ; h = 12
+    move    $t5, $t0              ; pass code in $t5; _vwf_blit calls FN_FONT_PTR when is_jis12=1
+    j       _vwf_blit
+    ori     $t6, $zero, 1         ; is_jis12 = 1
+
+_fallback_native:
+    addiu   $sp, $sp, -0x40
+    j       0x8001BE04
+    sw      $s1, 0x24($sp)
+
+; ----------------------------------------------------------------------------
+; _vwf_blit:
+;   Inputs: $a0=win, $t3=w (advance px), $t4=h (8 or 12),
+;           $t5=src ptr (or JIS code if $t6==1), $t6=is_jis12 (0 or 1)
+; Stack frame (-0x58):
+;   0x00..0x17: outgoing args (6 words)
+;   0x18..0x1F: RECT (x, y, w, h - 4 halfwords)
+;   0x20: abs_x (word)
+;   0x24: abs_y (word)
+;   0x28: x_off (word)
+;   0x2C: stride (word)
+;   0x30..0x54: saved $s0..$s7, $fp, $ra (10 words -> 0x30..0x57)
+; ----------------------------------------------------------------------------
+_vwf_blit:
+    addiu   $sp, $sp, -0x58
+    sw      $s0, 0x30($sp)
+    sw      $s1, 0x34($sp)
+    sw      $s2, 0x38($sp)
+    sw      $s3, 0x3C($sp)
+    sw      $s4, 0x40($sp)
+    sw      $s5, 0x44($sp)
+    sw      $s6, 0x48($sp)
+    sw      $s7, 0x4C($sp)
+    sw      $fp, 0x50($sp)
+    sw      $ra, 0x54($sp)
+
+    move    $s0, $a0              ; $s0 = win
+    move    $s1, $t3              ; $s1 = w (advance px)
+    move    $s2, $t4              ; $s2 = h (glyph height: 8 or 12)
+    move    $s3, $t5              ; $s3 = src bitmap ptr (or JIS code)
+    move    $s4, $t6              ; $s4 = is_jis12
+
+    ; Resolve 12x12 JIS bitmap pointer if is_jis12 == 1
+    beqz    $s4, _vwf_wrap_check
+    nop
+    move    $a0, $s3
+    jal     FN_FONT_PTR
+    ori     $a1, $zero, 12
+    move    $s3, $v0
+
+_vwf_wrap_check:
+    ; Exact match to 0x8001BE78..0x8001BEF8: wrap if cursor_x + w > win->width
+    lh      $v0, 0x0C($s0)        ; cursor_x
+    lh      $v1, 8($s0)           ; win->width
+    nop
+    addu    $v0, $v0, $s1
+    slt     $v1, $v1, $v0
+    beqz    $v1, _vwf_y_check
+    nop
+    lbu     $v0, 0x17($s0)        ; line_height
+    lhu     $v1, 0x0E($s0)        ; cursor_y
+    sh      $zero, 0x0C($s0)
+    addu    $v0, $v0, $v1
+    sh      $v0, 0x0E($s0)
+
+_vwf_y_check:
+    lh      $v0, 0x0E($s0)        ; cursor_y
+    lh      $v1, 0x0A($s0)        ; win->height
+    nop
+    slt     $v0, $v0, $v1
+    bnez    $v0, _vwf_coords
+    nop
+    ; Overflow bottom -> clear window and reset cursor to (0, 0)
+    lh      $a1, 4($s0)
+    lh      $a2, 6($s0)
+    lh      $a3, 8($s0)
+    sw      $v1, 0x10($sp)
+    lh      $v0, 0x14($s0)
+    lw      $a0, 0($s0)
+    sw      $v0, 0x14($sp)
+    jal     FN_FILL_ALN
+    nop
+    sh      $zero, 0x0C($s0)
+    sh      $zero, 0x0E($s0)
+
+_vwf_coords:
+    ; abs_x = win->x + cursor_x
+    ; abs_y = win->y + cursor_y + win->baseline - h
+    lh      $v0, 4($s0)
+    lh      $v1, 0x0C($s0)
+    lh      $t0, 6($s0)
+    lh      $t1, 0x0E($s0)
+    lbu     $t2, 0x18($s0)        ; win->baseline
+    addu    $s5, $v0, $v1         ; $s5 = abs_x
+    addu    $t0, $t0, $t1
+    addu    $t0, $t0, $t2
+    subu    $s6, $t0, $s2         ; $s6 = abs_y
+    sw      $s5, 0x20($sp)
+    sw      $s6, 0x24($sp)
+
+    andi    $t0, $s5, 3           ; x_off = abs_x & 3
+    sw      $t0, 0x28($sp)
+    addu    $t1, $t0, $s1         ; x_off + w
+    addiu   $t1, $t1, 3
+    srl     $t1, $t1, 2           ; hw_w = (x_off + w + 3) >> 2  (1..4)
+    sll     $t2, $t1, 1           ; stride = hw_w * 2 (bytes per row)
+    sw      $t2, 0x2C($sp)
+
+    ; Build RECT at 0x18($sp)
+    lw      $t7, 0($s0)           ; surf = win->surf
+    nop
+    lhu     $v0, 4($t7)           ; surf->vram_x
+    sra     $v1, $s5, 2           ; abs_x >> 2 (floor)
+    addu    $v0, $v0, $v1
+    sh      $v0, 0x18($sp)        ; rect.x
+    lhu     $v0, 6($t7)           ; surf->vram_y
+    nop
+    addu    $v0, $v0, $s6
+    sh      $v0, 0x1A($sp)        ; rect.y
+    sh      $t1, 0x1C($sp)        ; rect.w (halfwords)
+    sh      $s2, 0x1E($sp)        ; rect.h (rows)
+
+    ; Allocate stride * h bytes from game's 64KB GPU DMA ring buffer
+    multu   $t2, $s2
+    lui     $a0, (GPU_RING >> 16)
+    ori     $a0, $a0, (GPU_RING & 0xFFFF)
+    mflo    $a1
+    jal     FN_RING_ALLOC
+    nop
+    move    $s7, $v0              ; $s7 = buf (4bpp VRAM scratch)
+
+    ; Read existing VRAM patch and wait for DMA completion
+    addiu   $a0, $sp, 0x18
+    jal     FN_STOREIMAGE
+    move    $a1, $s7
+    jal     FN_DRAWSYNC
+    move    $a0, $zero
+
+    ; Resolve bg color (if win->bg == -1, use surf->default_bg at surf+0x0C)
+    lh      $t8, 0x14($s0)        ; win->bg (signed)
+    lw      $t7, 0($s0)
+    addiu   $v0, $zero, -1
+    bne     $t8, $v0, _bg_ready
+    nop
+    lhu     $t8, 0x0C($t7)
+    nop
+_bg_ready:
+    andi    $t8, $t8, 0x0F        ; $t8 = bg nibble (0..15)
+    lh      $fp, 0x10($s0)        ; $fp = fg nibble
+    lw      $t9, 0x2C($sp)        ; $t9 = stride
+    andi    $fp, $fp, 0x0F
+
+    ; ---- Pass 0: Clear [x_off .. x_off + w) across all h rows to bg ($t8) ----
+    move    $t0, $zero            ; r = 0
+    move    $a0, $s7              ; row_ptr = buf
+_clr_row:
+    lw      $a1, 0x28($sp)        ; px = x_off
+    move    $t1, $zero            ; c = 0
+_clr_col:
+    srl     $v0, $a1, 1           ; byte_off = px >> 1
+    addu    $a2, $a0, $v0
+    lbu     $v1, 0($a2)
+    andi    $v0, $a1, 1
+    bnez    $v0, _clr_hi
+    nop
+    andi    $v1, $v1, 0xF0
+    or      $v1, $v1, $t8
+    j       _clr_st
+    nop
+_clr_hi:
+    sll     $a3, $t8, 4
+    andi    $v1, $v1, 0x0F
+    or      $v1, $v1, $a3
+_clr_st:
+    sb      $v1, 0($a2)
+    addiu   $t1, $t1, 1
+    slt     $v0, $t1, $s1
+    bnez    $v0, _clr_col
+    addiu   $a1, $a1, 1
+
+    addiu   $t0, $t0, 1
+    slt     $v0, $t0, $s2
+    bnez    $v0, _clr_row
+    addu    $a0, $a0, $t9
+
+    ; ---- Pass 1 (Shadow) & Pass 2 (Foreground) ----
+    ; Determine shadow color in $t8 (-1 = disabled, else 0..15)
+    lh      $t8, 0x12($s0)        ; win->shadow (signed)
+    nop
+    bltz    $t8, _pass_fg_entry
+    nop
+    andi    $t8, $t8, 0x0F
+
+    ; ---- Pass 1: Stamp 1px drop shadow at (x_off + c + 1, r + 1) ----
+    bnez    $s4, _sh_jis12
+    nop
+
+    ; 8-bit/row shadow (r = 0..h-2, c = 0..min(7, w-2))
+    addiu   $a3, $s2, -1          ; max_r = h - 1
+    addiu   $t3, $s1, -1          ; max_c = min(8, w - 1)
+    sltiu   $v0, $t3, 8
+    bnez    $v0, _sh8_init
+    nop
+    ori     $t3, $zero, 8
+_sh8_init:
+    blez    $t3, _pass_fg_entry
+    move    $t0, $zero            ; r = 0
+    addu    $a0, $s7, $t9         ; dst_row = buf + stride (row r+1)
+_sh8_row:
+    addu    $v0, $s3, $t0
+    lbu     $t2, 0($v0)           ; row_byte = src[r]
+    lw      $a1, 0x28($sp)        ; x_off
+    beqz    $t2, _sh8_next_row
+    addiu   $a1, $a1, 1           ; px = x_off + 1
+    move    $t1, $zero            ; c = 0
+_sh8_col:
+    andi    $v0, $t2, 0x80
+    beqz    $v0, _sh8_next_col
+    nop
+    srl     $v0, $a1, 1
+    addu    $a2, $a0, $v0
+    lbu     $v1, 0($a2)
+    andi    $v0, $a1, 1
+    bnez    $v0, _sh8_hi
+    nop
+    andi    $v1, $v1, 0xF0
+    or      $v1, $v1, $t8
+    j       _sh8_st
+    nop
+_sh8_hi:
+    sll     $t4, $t8, 4
+    andi    $v1, $v1, 0x0F
+    or      $v1, $v1, $t4
+_sh8_st:
+    sb      $v1, 0($a2)
+_sh8_next_col:
+    sll     $t2, $t2, 1
+    addiu   $t1, $t1, 1
+    slt     $v0, $t1, $t3
+    bnez    $v0, _sh8_col
+    addiu   $a1, $a1, 1
+_sh8_next_row:
+    addiu   $t0, $t0, 1
+    slt     $v0, $t0, $a3
+    bnez    $v0, _sh8_row
+    addu    $a0, $a0, $t9
+    j       _pass_fg_entry
+    nop
+
+_sh_jis12:
+    ; Packed 12-bit/row shadow (r = 0..10, c = 0..10)
+    move    $t0, $zero            ; r = 0
+    move    $t5, $zero            ; bit_idx = 0
+    addu    $a0, $s7, $t9         ; dst_row = buf + stride (row r+1)
+_sh12_row:
+    lw      $a1, 0x28($sp)
+    move    $t1, $zero            ; c = 0
+    addiu   $a1, $a1, 1           ; px = x_off + 1
+_sh12_col:
+    srl     $v0, $t5, 3
+    addu    $v0, $s3, $v0
+    lbu     $t2, 0($v0)
+    andi    $t4, $t5, 7
+    ori     $v0, $zero, 0x80
+    srlv    $v0, $v0, $t4
+    and     $v0, $t2, $v0
+    beqz    $v0, _sh12_next_col
+    nop
+    srl     $v0, $a1, 1
+    addu    $a2, $a0, $v0
+    lbu     $v1, 0($a2)
+    andi    $v0, $a1, 1
+    bnez    $v0, _sh12_hi
+    nop
+    andi    $v1, $v1, 0xF0
+    or      $v1, $v1, $t8
+    j       _sh12_st
+    nop
+_sh12_hi:
+    sll     $t4, $t8, 4
+    andi    $v1, $v1, 0x0F
+    or      $v1, $v1, $t4
+_sh12_st:
+    sb      $v1, 0($a2)
+_sh12_next_col:
+    addiu   $t5, $t5, 1
+    addiu   $t1, $t1, 1
+    sltiu   $v0, $t1, 11
+    bnez    $v0, _sh12_col
+    addiu   $a1, $a1, 1
+    addiu   $t5, $t5, 1           ; skip col 11 in packed bitstream
+    addiu   $t0, $t0, 1
+    sltiu   $v0, $t0, 11
+    bnez    $v0, _sh12_row
+    addu    $a0, $a0, $t9
+
+    ; ---- Pass 2: Stamp foreground ($fp) at (x_off + c, r) ----
+_pass_fg_entry:
+    bnez    $s4, _fg_jis12
+    nop
+
+    ; 8-bit/row fg (r = 0..h-1, c = 0..min(8, w)-1)
+    move    $t3, $s1
+    sltiu   $v0, $t3, 8
+    bnez    $v0, _fg8_init
+    nop
+    ori     $t3, $zero, 8
+_fg8_init:
+    move    $t0, $zero            ; r = 0
+    move    $a0, $s7              ; dst_row = buf
+_fg8_row:
+    addu    $v0, $s3, $t0
+    lbu     $t2, 0($v0)
+    lw      $a1, 0x28($sp)        ; px = x_off
+    beqz    $t2, _fg8_next_row
+    move    $t1, $zero            ; c = 0
+_fg8_col:
+    andi    $v0, $t2, 0x80
+    beqz    $v0, _fg8_next_col
+    nop
+    srl     $v0, $a1, 1
+    addu    $a2, $a0, $v0
+    lbu     $v1, 0($a2)
+    andi    $v0, $a1, 1
+    bnez    $v0, _fg8_hi
+    nop
+    andi    $v1, $v1, 0xF0
+    or      $v1, $v1, $fp
+    j       _fg8_st
+    nop
+_fg8_hi:
+    sll     $t4, $fp, 4
+    andi    $v1, $v1, 0x0F
+    or      $v1, $v1, $t4
+_fg8_st:
+    sb      $v1, 0($a2)
+_fg8_next_col:
+    sll     $t2, $t2, 1
+    addiu   $t1, $t1, 1
+    slt     $v0, $t1, $t3
+    bnez    $v0, _fg8_col
+    addiu   $a1, $a1, 1
+_fg8_next_row:
+    addiu   $t0, $t0, 1
+    slt     $v0, $t0, $s2
+    bnez    $v0, _fg8_row
+    addu    $a0, $a0, $t9
+    j       _vwf_upload
+    nop
+
+_fg_jis12:
+    ; Packed 12-bit/row fg (r = 0..11, c = 0..11)
+    move    $t0, $zero
+    move    $t5, $zero            ; bit_idx = 0
+    move    $a0, $s7              ; dst_row = buf
+_fg12_row:
+    lw      $a1, 0x28($sp)        ; px = x_off
+    move    $t1, $zero
+_fg12_col:
+    srl     $v0, $t5, 3
+    addu    $v0, $s3, $v0
+    lbu     $t2, 0($v0)
+    andi    $t4, $t5, 7
+    ori     $v0, $zero, 0x80
+    srlv    $v0, $v0, $t4
+    and     $v0, $t2, $v0
+    beqz    $v0, _fg12_next_col
+    nop
+    srl     $v0, $a1, 1
+    addu    $a2, $a0, $v0
+    lbu     $v1, 0($a2)
+    andi    $v0, $a1, 1
+    bnez    $v0, _fg12_hi
+    nop
+    andi    $v1, $v1, 0xF0
+    or      $v1, $v1, $fp
+    j       _fg12_st
+    nop
+_fg12_hi:
+    sll     $t4, $fp, 4
+    andi    $v1, $v1, 0x0F
+    or      $v1, $v1, $t4
+_fg12_st:
+    sb      $v1, 0($a2)
+_fg12_next_col:
+    addiu   $t5, $t5, 1
+    addiu   $t1, $t1, 1
+    sltiu   $v0, $t1, 12
+    bnez    $v0, _fg12_col
+    addiu   $a1, $a1, 1
+    addiu   $t0, $t0, 1
+    sltiu   $v0, $t0, 12
+    bnez    $v0, _fg12_row
+    addu    $a0, $a0, $t9
+
+_vwf_upload:
+    ; Upload updated 4bpp glyph patch back to VRAM
+    addiu   $a0, $sp, 0x18
+    jal     FN_LOADIMAGE
+    move    $a1, $s7
+
+    ; If h < win->font_size (e.g. 8x8 fallback inside a 12px window), clear top strip
+    lbu     $v0, 0x16($s0)
+    nop
+    sltu    $v1, $s2, $v0
+    beqz    $v1, _vwf_advance
+    nop
+    subu    $t0, $v0, $s2         ; top_h = font_size - h
+    lw      $a1, 0x20($sp)        ; abs_x
+    lw      $a2, 0x24($sp)        ; abs_y
+    lw      $a0, 0($s0)           ; surf
+    lh      $v1, 0x14($s0)        ; win->bg
+    subu    $a2, $a2, $t0         ; abs_y - top_h
+    sw      $t0, 0x10($sp)
+    sw      $v1, 0x14($sp)
+    jal     FN_FILL_UNALN
+    move    $a3, $s1
+
+_vwf_advance:
+    lhu     $v0, 0x0C($s0)
+    nop
+    addu    $v0, $v0, $s1
+    sh      $v0, 0x0C($s0)
+
+    lw      $ra, 0x54($sp)
+    lw      $fp, 0x50($sp)
+    lw      $s7, 0x4C($sp)
+    lw      $s6, 0x48($sp)
+    lw      $s5, 0x44($sp)
+    lw      $s4, 0x40($sp)
+    lw      $s3, 0x3C($sp)
+    lw      $s2, 0x38($sp)
+    lw      $s1, 0x34($sp)
+    lw      $s0, 0x30($sp)
+    jr      $ra
+    addiu   $sp, $sp, 0x58
+
+.if . > CODE_LIMIT
+    .error "VWF engine code exceeded CODE_LIMIT (0x801E3000)"
+.endif
+.close
+
+; ============================================================================
+; PART 2: Hooks inside SLPS_005.78 / .79 / .80 (loaded at 0x80010000 after 0x800 hdr)
+; ============================================================================
+.open EXE_FILE, 0x8000F800
+
+; --- Hook 1: Remap ',' (0x2C) pause -> '|' (0x7C) in 0x80010618 jump table ---
+.org 0x80010648
+    .dw     0x8001C600            ; ',' now draws as normal character
+.org 0x80010788
+    .dw     0x8001C3D8            ; '|' now triggers 30-frame {pause}
+
+; --- Hook 2: Load extended ETC/FONT8.DAT directly to 0x801E0000 (exact ISO size) ---
+.org 0x80013780
+    lui     $a1, hi(FONT8_BASE)
+    addiu   $a2, $zero, -1
+    jal     FN_CD_LOAD
+    nop
+
+; --- Hook 3: Expand Region 2 loads (WALL.BPE -> 0x30000, TALK.BPE -> 0x20000) ---
+.org 0x800138E8
+    nop                           ; was lui $a2, 2
+.org 0x800138F8
+    addiu   $a2, $zero, -1        ; exact ISO size for WALL.BPE
+.org 0x80013904
+    nop                           ; was lui $a2, 1
+.org 0x80013914
+    addiu   $a2, $zero, -1        ; exact ISO size for TALK.BPE
+
+.org 0x80019B88
+    lui     $a0, 3                ; WALL.BPE cap = 0x30000 (192 KB)
+    ori     $a0, $a0, 0x0000
+.org 0x80019B9C
+    lui     $v1, 2                ; TALK.BPE cap = 0x20000 (128 KB)
+.org 0x80019BB4
+    ori     $v1, $v1, 0x0000
+
+.org 0x80053628
+    .dh     336                   ; Region 2 size = 336 KB (0x54000 = 0x30000 + 0x20000 + 0x4000)
+
+; --- Hook 4: Point native 8x8 font lookup in 0x8001AB20 to 0x801E0000 ---
+.org 0x8001AB64
+    lui     $v1, hi(FONT8_BASE)
+    nop
+
+; --- Hook 5: Make 0x8001B428 pixel-accurate when (x | w) & 3 != 0 ---
+.org 0x8001B428
+    j       fill_rect_hook
+    nop
+
+; --- Hook 6: Main VWF + unaligned glyph blitter hook at 0x8001BDFC ---
+.org 0x8001BDFC
+    j       vwf_draw_char_hook
+    nop
+
+; --- Hook 7: Proportional space handler at 0x8001C2D4 ---
+.org 0x8001C2D4
+    j       space_hook
+    nop
+
+; --- Hook 8: Replace inline 9-byte copy of exe_80011C88 (#A攻撃#F) with strcpy ---
+.org 0x8002F8EC
+    jal     FN_STRCPY
+    addiu   $a0, $sp, 0x68
+    nop
+    nop
+    nop
+    nop
+
+; --- Hook 9: Widen narrow Japanese menus for full English labels (Decision D4) ---
+; Map Option list (0x8002967C): w 80 -> 104 px
+.org 0x8002967C
+    ori     $a2, $zero, 0x68
+; Unit Action menu (0x8002F89C): w 40 -> 64 px
+.org 0x8002F89C
+    ori     $a2, $zero, 0x40
+; Map System menu (0x8002FD74/7C): x 40 -> 24, w 24 -> 72 px
+.org 0x8002FD74
+    ori     $a0, $zero, 0x18
+.org 0x8002FD7C
+    ori     $a2, $zero, 0x48
+; TAK win[6] unit select (0x80053B14): x 200 -> 184, w 96 -> 112 px
+.org 0x80053B14
+    .dh     184, 72, 112
+
+.close

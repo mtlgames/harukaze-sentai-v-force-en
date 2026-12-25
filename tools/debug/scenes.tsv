@@ -23,7 +23,7 @@ options_glossary_entry	80067F9E=19	3500
 stage01_opening	80067F9E=12	3500
 stage01_dialogue	8006F48A=98	4500
 stage02_prep	8006F48A=98	4000
-stage02_equip	8006F488=C8	4500
+stage02_equip	8006F48A=48	4500
 stage02_equip_detail	8006F48A=C8	4500
 
 # All 15 stages' tactical maps (unit action menu open; verified by stage number 8007F8E6)
@@ -56,7 +56,7 @@ status_weapon	8006F48A=A0	5000
 status_option	8006F48E=68	5000
 
 # Tactical map system menu, Force List (STS_BG[5]), Objective, Suspend, Config, Retail Secret Cheat
-map_sysmenu	8006F488=28	5000
+map_sysmenu	8006F48A=48	5000
 map_forcelist	8006F48E=98	5000
 map_objective	8007F71C=01	5000
 map_suspend	8006F48A=A8	5000

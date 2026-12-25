@@ -224,7 +224,8 @@ local function is_title_menu()
 end
 
 local function on_map_action_menu()
-  return peek(ALLY_CNT) > 0 and peek16(WIN_W) == 0x28 and peek16(WIN_H) == 0x50
+  local w = peek16(WIN_W)
+  return peek(ALLY_CNT) > 0 and (w == 0x28 or w == 0x40) and peek16(WIN_H) == 0x50
 end
 
 local function teleport_enemy_next_to_cur_unit()
@@ -608,9 +609,10 @@ local function step_scene(n)
     return
   end
 
-  -- Phase 32: Map System Menu (w=28,48,18,40)
+  -- Phase 32: Map System Menu (orig x=28 w=18; EN widened x=18 w=48; y=48, h=40)
   if phase == 32 then
-    if L.route_done() and peek16(WIN_X) == 0x28 and peek16(WIN_Y) == 0x48 then
+    local wx = peek16(WIN_X)
+    if L.route_done() and (wx == 0x28 or wx == 0x18) and peek16(WIN_Y) == 0x48 then
       if cfg.sub == nil then
         mark_warped(n)
         phase = 99; phase_frame = n
