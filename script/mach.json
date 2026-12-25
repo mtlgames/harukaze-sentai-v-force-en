@@ -25,8 +25,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "シリウス",
-   "en": "",
-   "status": "todo",
+   "en": "Sirius",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -38,8 +38,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "クロモス",
-   "en": "",
-   "status": "todo",
+   "en": "Chromos",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -64,8 +64,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ランド・ホース",
-   "en": "",
-   "status": "todo",
+   "en": "Land Horse",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -77,8 +77,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "エチュード２",
-   "en": "",
-   "status": "todo",
+   "en": "Etude 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -90,8 +90,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "Ｓ・オリジン",
-   "en": "",
-   "status": "todo",
+   "en": "S. Origin",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -103,8 +103,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "アヴァイール改",
-   "en": "",
-   "status": "todo",
+   "en": "Avail Kai",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -116,8 +116,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "アキヅキ",
-   "en": "",
-   "status": "todo",
+   "en": "Akizuki",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -129,8 +129,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ゼニウス",
-   "en": "",
-   "status": "todo",
+   "en": "Zenius",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -142,8 +142,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "アートレッド",
-   "en": "",
-   "status": "todo",
+   "en": "Artred",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -155,8 +155,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ネオ・トルネード",
-   "en": "",
-   "status": "todo",
+   "en": "Neo Tornado",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -168,8 +168,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "アストレイ",
-   "en": "",
-   "status": "todo",
+   "en": "Astray",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -181,8 +181,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "バリオス",
-   "en": "",
-   "status": "todo",
+   "en": "Balios",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -194,8 +194,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "エングレイ",
-   "en": "",
-   "status": "todo",
+   "en": "Engray",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -207,8 +207,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "デルタライバー",
-   "en": "",
-   "status": "todo",
+   "en": "Delta Liber",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -220,8 +220,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "デルタライバー",
-   "en": "",
-   "status": "todo",
+   "en": "Delta Liber",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -233,8 +233,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "スリヴァン",
-   "en": "",
-   "status": "todo",
+   "en": "Slivan",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -246,8 +246,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "エンキュリー",
-   "en": "",
-   "status": "todo",
+   "en": "Encury",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -259,8 +259,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ルロイグロウ",
-   "en": "",
-   "status": "todo",
+   "en": "Leroy Glow",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -272,8 +272,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "エフィスルカ",
-   "en": "",
-   "status": "todo",
+   "en": "Ephis Luca",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -285,8 +285,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "レグルス",
-   "en": "",
-   "status": "todo",
+   "en": "Regulus",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -298,8 +298,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "レグルス",
-   "en": "",
-   "status": "todo",
+   "en": "Regulus",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -311,8 +311,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "レグルス",
-   "en": "",
-   "status": "todo",
+   "en": "Regulus",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -324,8 +324,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "アルタミラ",
-   "en": "",
-   "status": "todo",
+   "en": "Altamira",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -337,8 +337,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "アルタミラ",
-   "en": "",
-   "status": "todo",
+   "en": "Altamira",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -350,8 +350,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "レリアブルビュー",
-   "en": "",
-   "status": "todo",
+   "en": "Reliable View",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -363,8 +363,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "アヴァイール",
-   "en": "",
-   "status": "todo",
+   "en": "Avail",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -376,8 +376,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "レグルス",
-   "en": "",
-   "status": "todo",
+   "en": "Regulus",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -389,8 +389,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "イクト",
-   "en": "",
-   "status": "todo",
+   "en": "Ikuto",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -402,8 +402,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "グランバーＲＳ",
-   "en": "",
-   "status": "todo",
+   "en": "Granbar RS",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -415,8 +415,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "レグルス",
-   "en": "",
-   "status": "todo",
+   "en": "Regulus",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -428,8 +428,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "エグザースラーズ",
-   "en": "",
-   "status": "todo",
+   "en": "Exars Lars",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -441,8 +441,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "レグルス",
-   "en": "",
-   "status": "todo",
+   "en": "Regulus",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -454,8 +454,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "レグルス",
-   "en": "",
-   "status": "todo",
+   "en": "Regulus",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -467,8 +467,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "アルタミラ",
-   "en": "",
-   "status": "todo",
+   "en": "Altamira",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -480,8 +480,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "レリアブルビュー",
-   "en": "",
-   "status": "todo",
+   "en": "Reliable View",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -493,8 +493,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "バリオスレイ",
-   "en": "",
-   "status": "todo",
+   "en": "Balios Ray",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -506,8 +506,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "エフィスＬＢＴ",
-   "en": "",
-   "status": "todo",
+   "en": "Ephis LBT",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -519,8 +519,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ルロイグロウＭ",
-   "en": "",
-   "status": "todo",
+   "en": "Leroy Glow M",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -532,8 +532,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "アブリーブ２",
-   "en": "",
-   "status": "todo",
+   "en": "Abreeve 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -558,8 +558,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ザムネール２",
-   "en": "",
-   "status": "todo",
+   "en": "Zamnel 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -571,8 +571,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "コドラタ２",
-   "en": "",
-   "status": "todo",
+   "en": "Codrata 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -584,8 +584,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "Ｒ・マイスナー",
-   "en": "",
-   "status": "todo",
+   "en": "R. Meissner",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -597,8 +597,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ダイロンＭＫ２",
-   "en": "",
-   "status": "todo",
+   "en": "Dairon Mk 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -610,8 +610,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ルカス・デフィ２",
-   "en": "",
-   "status": "todo",
+   "en": "Lukas Defi 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -623,8 +623,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "フォッカーズ２",
-   "en": "",
-   "status": "todo",
+   "en": "Fokkers 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -636,8 +636,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ダイロンＭＫ３",
-   "en": "",
-   "status": "todo",
+   "en": "Dairon Mk 3",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -649,8 +649,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "Ｌ・インフォーク",
-   "en": "",
-   "status": "todo",
+   "en": "L. Infork",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -662,8 +662,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ズートニック",
-   "en": "",
-   "status": "todo",
+   "en": "Zutnik",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -675,8 +675,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "エグザースラーズ",
-   "en": "",
-   "status": "todo",
+   "en": "Exars Lars",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -688,8 +688,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ザンバ",
-   "en": "",
-   "status": "todo",
+   "en": "Zamba",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -701,8 +701,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "スミカガ",
-   "en": "",
-   "status": "todo",
+   "en": "Sumikaga",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -714,8 +714,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "Ｄ・ドック",
-   "en": "",
-   "status": "todo",
+   "en": "D. Dock",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -727,8 +727,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "バーディッシュ",
-   "en": "",
-   "status": "todo",
+   "en": "Bardiche",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -740,8 +740,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "イーストン",
-   "en": "",
-   "status": "todo",
+   "en": "Easton",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -753,8 +753,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ハーシバル",
-   "en": "",
-   "status": "todo",
+   "en": "Harcival",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -766,8 +766,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "メルビル",
-   "en": "",
-   "status": "todo",
+   "en": "Melville",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -779,8 +779,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "メルビル",
-   "en": "",
-   "status": "todo",
+   "en": "Melville",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -792,8 +792,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ゾワイトン",
-   "en": "",
-   "status": "todo",
+   "en": "Zowaiton",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -805,8 +805,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ゼイニオス",
-   "en": "",
-   "status": "todo",
+   "en": "Zeinios",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -831,8 +831,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "Ｄ・スレンジャー",
-   "en": "",
-   "status": "todo",
+   "en": "D. Slenger",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -844,8 +844,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "キューラゲイ",
-   "en": "",
-   "status": "todo",
+   "en": "Curagei",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -857,8 +857,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "フルティーガー",
-   "en": "",
-   "status": "todo",
+   "en": "Full Tiger",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -870,8 +870,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ザムネール",
-   "en": "",
-   "status": "todo",
+   "en": "Zamnel",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -883,8 +883,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ラティオ・ジリ",
-   "en": "",
-   "status": "todo",
+   "en": "Ratio Jiri",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -896,8 +896,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ラグルード",
-   "en": "",
-   "status": "todo",
+   "en": "Raglude",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -909,8 +909,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ダ・ルビア",
-   "en": "",
-   "status": "todo",
+   "en": "Da Rubia",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -935,8 +935,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "コドラタ",
-   "en": "",
-   "status": "todo",
+   "en": "Codrata",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -948,8 +948,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "レートカルノ",
-   "en": "",
-   "status": "todo",
+   "en": "Rate Carno",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -961,8 +961,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "コークライトＧ２",
-   "en": "",
-   "status": "todo",
+   "en": "Corklight G2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -974,8 +974,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "アルバータス",
-   "en": "",
-   "status": "todo",
+   "en": "Albertus",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1000,8 +1000,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "Ｆ・マイスナー",
-   "en": "",
-   "status": "todo",
+   "en": "F. Meissner",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1013,8 +1013,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "アブリーブ",
-   "en": "",
-   "status": "todo",
+   "en": "Abreeve",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1039,8 +1039,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ルカス・デフィ",
-   "en": "",
-   "status": "todo",
+   "en": "Lukas Defi",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1052,8 +1052,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ヴェセルス・ミザ",
-   "en": "",
-   "status": "todo",
+   "en": "Wessels Miza",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1065,8 +1065,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "レリオンレンセス",
-   "en": "",
-   "status": "todo",
+   "en": "Relion Lenses",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1078,8 +1078,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "キュアインベス",
-   "en": "",
-   "status": "todo",
+   "en": "Cure Inves",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1091,8 +1091,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "Ｓ・インフォーク",
-   "en": "",
-   "status": "todo",
+   "en": "S. Infork",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1104,8 +1104,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "フォッカーズ",
-   "en": "",
-   "status": "todo",
+   "en": "Fokkers",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1117,8 +1117,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ダイロン",
-   "en": "",
-   "status": "todo",
+   "en": "Dairon",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1143,8 +1143,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "ファージ",
-   "en": "",
-   "status": "todo",
+   "en": "Phage",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1156,8 +1156,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "シング",
-   "en": "",
-   "status": "todo",
+   "en": "Thing",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1169,8 +1169,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "モラレイ",
-   "en": "",
-   "status": "todo",
+   "en": "Moralei",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1182,8 +1182,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "イクト",
-   "en": "",
-   "status": "todo",
+   "en": "Ikuto",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1208,8 +1208,8 @@
    "box": "mach_name",
    "max": 0,
    "jp": "シアゾ",
-   "en": "",
-   "status": "todo",
+   "en": "Siazo",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   }
  ]

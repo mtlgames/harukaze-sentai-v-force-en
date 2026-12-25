@@ -17,8 +17,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ここで、ケリをつけるハズだったのに……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "And I was supposed to settle{nl}things right here...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "もっと、強くなりたかったよ……！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I wanted to get stronger...!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "奈月、お兄さまをお願いしますわ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki, please look after my brother!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "数魔さん！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Kazuma-san!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "やれやれ……{nl}これもまた、運命なのでしょうか？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Dear me...{nl}Could this, too, be fate?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "父上……{nl}わたしがあなたを止めなくては……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Father...{nl}It is I who must stop you...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "最後の希望、ゼニウスでさえ{nl}このありさまなのか！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Our last hope, the Zenius... even{nl}it has come to this!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}また、会おうぜ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Catch you later!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}そろそろ脱出するか！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Time to bail out!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}やれやれだぜ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Good grief!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}このあたりが引き時かな。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}I'd say this is where I bow out.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "こちらアートレッド！{nl}イクトを発見しました！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This is the Artred!{nl}We've found Ikuto!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "了解した！{nl}これからそちらへ向かう。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Understood!{nl}I'm on my way to you.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "良かったー！{nl}雪菜、イクトが見つかったって！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, thank goodness!{nl}Yukina, they found Ikuto!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "な、なんだ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-what the!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "どうした！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "くそっ！！{nl}反撃だ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Damn it!{nl}Return fire!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "えっ！？{nl}イクト{pause}…{pause}…{pause}{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "What!?{nl}Ikuto...{pause}...{pause}...{pause}{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{pause}…{pause}…{pause}いきますわよ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{pause}...{pause}...{pause}Let us go.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "我が分身、生体兵器たちよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "O you who are part of my very{nl}self! My bioweapons!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "地球人の戦艦を沈めるのだ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Sink the Earthlings' battleships!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "モラレイ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Moralei!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "フ……{pause}{nl}イクトか。{nl}君にはまだ利用価値がある。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Heh...{pause}{nl}Ikuto, is it?{nl}I still have a use for you.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "みんな、緊急入電よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone, we have an{nl}emergency message!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -511,8 +511,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "謎の戦闘機が攻撃を仕掛けてきたわ！{nl}ガイチさんも見たことがないって！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Mysterious fighters are attacking us!{nl}Even Gaichi-san says he's{nl}never seen them before!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "きゃああああ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Kyaaaaaah!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -549,8 +549,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "なに、どうしたの！　えりちゃん！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "What happened!? Eri-chan!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,8 +568,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "だいじょうぶ、敵の体当たりで艦が{nl}大きく揺れただけ……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm all right. An enemy rammed us and{nl}the ship shook hard, that's all...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "これがぶつかってきた戦闘機……{wait}{nl}なにこれ……？{nl}生き物？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This is the fighter that hit us...{nl}What is this thing...?{wait}{clr}Is it alive?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "生物……{nl}戦闘機……？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "A living...{nl}fighter...?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -625,8 +625,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "あ、待って！　緊急通信よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, hold on! Emergency transmission!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "奈月さんの言われるように、生体兵器かもしれません。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "As Natsuki-san says, they may{nl}well be bioweapons.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -663,8 +663,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}バスクキールではイクトを始め{nl}生体兵器を研究していましたから。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Baskiel has been researching{nl}bioweapons for a long time,{nl}Ikuto among them.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "イクト……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Ikuto...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -701,8 +701,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "生体兵器、噂には聴いたことが{nl}あったが……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I had heard rumors of{nl}bioweapons, but...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,8 +739,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "やるしかないでしょう！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "We'll just have to do it!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -758,8 +758,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "生体兵器はおそらくバスクキールの{nl}切り札。{nl}これに打ち勝てばこの戦いにも{nl}終止符が打たれるはずです！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The bioweapons are most likely{nl}Baskiel's trump card.{nl}If we can overcome them, this war{nl}should finally come to an end!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "いくわよ、みんな！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Let's go, everyone!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -796,8 +796,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "お願いね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm counting on you!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -815,8 +815,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "今回の作戦は生体兵器の全滅よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Your mission this time is to{nl}wipe out the bioweapons!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -834,8 +834,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}だれの機体の装備を変更しますか？",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Whose loadout do you want to change?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "奈月 ｱﾙﾀﾐﾗ{nl}美月 ﾚﾘｱﾌﾞﾙﾋﾞｭｰ{nl}華月 ﾚﾘｱﾌﾞﾙﾋﾞｭｰ{nl}雪菜 ｱﾙﾀﾐﾗ",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki Altamira{nl}Mizuki Reliable View{nl}Kagetsu Reliable View{nl}Yukina Altamira",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -872,8 +872,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "これが……{nl}生体兵器……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "So these are...{nl}the bioweapons...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "      STAGE 15",
-   "en": "",
-   "status": "todo",
+   "en": "           STAGE 15",
+   "status": "done",
    "notes": ""
   },
   {
@@ -910,8 +910,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "{clr}　　　最後の戦い",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}       The Final Battle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -929,8 +929,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ついに、モラレイを倒したわね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "We finally beat Moralei.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -948,8 +948,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "…{pause}…{pause}うん。{nl}{pause}でも…{pause}…{pause}{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...{pause}...{pause}Yeah.{nl}{pause}But...{pause}...{pause}{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -967,8 +967,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "…{pause}…{pause}{nl}奈月{pause}…{pause}…{pause}{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...{pause}...{pause}{nl}Natsuki...{pause}...{pause}{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -986,8 +986,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "奈月、これからバスクキールが再び{nl}攻めてこれないように、アクアプルーブを破壊しにいくわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki, we're going to destroy the{nl}Aquaprobe now, so that Baskiel can{nl}never attack us again.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1005,8 +1005,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}だから、はやくエチュードへ戻って。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}So hurry on back to the Etude.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1024,8 +1024,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "アクアプルーブ？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Aquaprobe?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1043,8 +1043,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "バスクキールのワープ装置のこと{nl}ですわ！{nl}あなた、そんなことも知らずに今まで戦っていたんですの？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "She means Baskiel's warp device!{nl}Do you mean to say you have{nl}been fighting all this time{nl}without even knowing that?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "雪菜……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Yukina...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1081,8 +1081,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "また、うじうじ考え込んで！{nl}早くしないと置いていかれますわよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "There you go again,{nl}brooding over things!{nl}Hurry, or you will be left behind!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "むっ！{nl}アクアプルーブくらい知っているよ！{nl}あの金星のところで光っていたやつ{nl}でしょ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey!{nl}Of course I know what the{nl}Aquaprobe is! It's that thing that{nl}was shining over by Venus!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1119,8 +1119,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}それよりも、雪菜のほうこそ{nl}そんなふらふら飛んでいて置いて{nl}いかれても知らないからね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Never mind me, Yukina. If you keep{nl}flying all wobbly like that, don't blame{nl}me when you get left behind!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1138,8 +1138,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "さ、エチュードに戻りますわよ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Now then, back to the Etude we go!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1157,8 +1157,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "今回の作戦は生体兵器の全滅よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Your mission this time is to wipe out the bioweapons!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1176,8 +1176,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "今回の……目標は……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Your target... this time... is...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1195,8 +1195,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "イクトよ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Ikuto.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1214,8 +1214,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "今回の目標は……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Your target this time is...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1233,8 +1233,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "この、帝聖・モラレイよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This is it: Holy Emperor Moralei!{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

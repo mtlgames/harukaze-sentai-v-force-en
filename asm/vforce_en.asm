@@ -702,8 +702,8 @@ _vwf_advance:
     ori     $a0, $zero, 0x18
 .org 0x8002FD7C
     ori     $a2, $zero, 0x48
-; TAK win[6] unit select (0x80053B14): x 200 -> 184, w 96 -> 112 px
+; TAK win[6] unit select (0x80053B14): x 200 -> 176, w 96 -> 120 px ("Kagetsu Reliable View" is 114 px)
 .org 0x80053B14
-    .dh     184, 72, 112
+    .dh     176, 72, 120
 
 .close

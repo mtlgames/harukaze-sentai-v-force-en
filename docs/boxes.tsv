@@ -48,5 +48,6 @@ tak_glossary	px	288	work/qa/marker_states/options_glossary_entry.png	lines<=10; 
 tak_objective	px	288	work/qa/marker_states/map_objective.png	lines<=3; win[1] mission objective bottom box
 tak_prestage	px	288	work/qa/marker_states/stage01_opening.png	lines<=2; win[1] opening-movie prompt; keep trailing {nl} + indent so choices draw on line 2
 tak_stage_title	px	144	work/qa/marker_viewer/s0002_t000_042_p1.png	lines<=1; win[5] centered STAGE N banner (144px)
-tak_unit_select	px	112	work/qa/marker_states/stage02_equip.png	lines<=4; win[6] widened 96->112px (0x80053B14) pilot+unit equip select
+tak_unit_select	px	120	work/qa/marker_states/stage02_equip.png	lines<=4; win[6] widened 96->120px (0x80053B14) pilot+unit equip select
 weapon_name	px	72	work/qa/marker_states/stage02_equip_detail.png	lines<=1; smallest screen is 8px VWF under 48x48 equip icons (72px in vwf8); 17B fixed field
+weapon_name_enemy	px	88	work/qa/marker_states/status_weapon.png	lines<=1; enemy-only weapons, 12px VWF between x=56 and the range label at x=144; 17B fixed field

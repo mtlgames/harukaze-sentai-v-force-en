@@ -1,6 +1,7 @@
 """Phase 5 engine tests: VWF font tables, MIPS hook assembly & branch-target safety, marker insert, romdiff, jp_left, width gate."""
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import shutil
 import struct
@@ -132,13 +133,18 @@ class TestPhase5Engine(unittest.TestCase):
                 stage / "tree" / "ETC" / "WEAPON.BIN",
                 *sorted(tak_dir.glob("tak_*.bin")),
             ]
-            for target in targets:
-                r = subprocess.run(
+
+            def jp_left(target: Path) -> subprocess.CompletedProcess:
+                return subprocess.run(
                     [sys.executable, "-X", "utf8", str(ROOT / "tools" / "run_skill.py"), "jp_left.py", str(target), "--sjis", "--kanji-runs", "--min", "2"],
                     capture_output=True,
                     text=True,
                     cwd=ROOT,
                 )
+
+            with ThreadPoolExecutor(6) as pool:
+                results = list(pool.map(jp_left, targets))
+            for target, r in zip(targets, results):
                 self.assertEqual(r.returncode, 0, f"leftover JP in marker {target.name}:\n{r.stdout}")
 
     def test_width_gate_boxes_py(self) -> None:

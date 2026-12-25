@@ -17,8 +17,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}そんなっ！{nl}こんなところでやられるなんて！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}No way!{nl}I can't go down in a place like this!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}やった！{nl}まずは１機撃墜……っと！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}I did it!{nl}That's one down... phew!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}よし！{nl}アブリーブはあと１機だけだわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}All right!{nl}Just one more Abreeve to go!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}何をもたもたしているの！{nl}早くやっつけなさい！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}What are you dawdling for!?{nl}Hurry up and finish them off!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}りょ、了解！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Y-yes, ma'am!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}まかせたよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}It's all yours!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}うわっ！{nl}敵が増えたっ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Whoa!{nl}There's more of them now!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}さあ、みなさん！{nl}いきますわよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Now then, everyone!{nl}Let us be off!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}地上部隊のみなさん聞いてください！{nl}この地域には地球連邦軍の補給基地があります！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Ground units, please listen up!{nl}There are Earth Federation Army supply{nl}bases in this area!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}この、レーダーに青く表示されている建物が補給基地です。{wait}{clr}地上部隊はこの基地に入って、機体の修理をすることができます。{nl}基地に入れば、整備員の方々が修理をしてくれます。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The buildings shown in blue on your{nl}radar are the supply bases.{wait}{clr}Ground units can enter{nl}them for repairs.{nl}Once you're inside, the mechanics will{nl}fix up your machine.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}わたしたち飛行部隊は……？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}What about us flight units...?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}あなた、なんにも考えていないんですわね。{wait}{clr}戦闘中に、町の中の基地に着陸できてしまう戦闘機がどこにありまして？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}You really don't think at all, do you?{wait}{clr}Where in the world is there a fighter{nl}plane that can land on a base in the{nl}middle of a city during a battle?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}わたしたちは修理なしか……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}So no repairs for us, huh...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}ス、{pause}ステラ少将！{pause}{nl}増援を要請します！！{pause}{pause}{nl}地球軍の戦闘機にやられ{pause}…{pause}…{pause}{nl}ぐはっ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}G-General Stella!{pause}{nl}Requesting reinforcements!{pause}{pause}{nl}The Earth fighters got us{pause}...{pause}...{pause}{nl}Gwaah!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}この、わたくしがっ！{nl}落ちるには早すぎますわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}That I, of all people...!{nl}It is far too soon for me to fall!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}やっとついたな。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Finally here.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}美月、うれしそうね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}You look happy, Mizuki.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}あとは、新型機がここに届くのを待つだけか……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Now we just wait for the new{nl}fighters to get here...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}その前に、奈月を探さないといけないわよ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Before that, we have to{nl}go find Natsuki.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}そうだな、姉貴。{nl}葵三姉妹で大活躍してやろうぜ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Right you are, Sis.{nl}Time for the three Aoi{nl}sisters to kick some butt!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}奈月……どこにいるのかしら？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}I wonder where Natsuki could be?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}管制室にでも遊びに行っているんじゃないか？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Bet she's off goofing around{nl}in the control room.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}行ってみましょう。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Let's go and see.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}あれ！？{nl}華月さん！　それに美月も！{nl}どうしたの？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Huh!?{nl}Kagetsu-san! And Mizuki too!{nl}What are you doing here?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}よおっ！　えり子。{nl}奈月……どこにいるか知らないか？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Hey there, Eriko!{nl}You know where Natsuki is?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}奈月なら……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Natsuki's...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -511,8 +511,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}奈月ならひとり寂しく巡回飛行中ですわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Natsuki is out on patrol, all{nl}by her lonesome!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}あら、雪菜もいたの？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Oh my, you're here too, Yukina?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,8 +568,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}非常警報よ！{nl}敵機３箇所に出現！{nl}エリア１９９、２１０、２３８……！{wait}{clr}奈月の近くにも出現しているわ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Emergency alert!{nl}Enemies have appeared in three places!{nl}Areas 199, 210, and 238...!{wait}{clr}There are some right near Natsuki too!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}ブルーマリンズ、出動だ！{nl}巡回中の全戦闘機の兵器システムを　ロック解除させろ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Blue Marines, move out!{nl}Release the weapon system locks on{nl}every fighter on patrol!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}奈月、攻撃命令がおりたわ。{nl}エリア２３８の敵機を撃退せよ、{nl}とのことよ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Natsuki, you're cleared to attack.{nl}Your orders are to drive off the{nl}enemies in Area 238.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -625,8 +625,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}２３８……すぐ近くね。{nl}えりちゃん、敵は何機？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}238... that's really close.{nl}Eri-chan, how many are there?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}アブリーブとコークライトがそれぞれ３機ずつよ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Three Abreeves and three Corklights.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -663,8 +663,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}このコークライトはこれから出撃する地上部隊が引き受けるわ。{nl}実際にあなたが相手にするのは……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The ground unit that's about to sortie{nl}will handle these Corklights.{nl}The ones you'll actually be facing are...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}この３機のアブリーブね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}These three Abreeves.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -701,8 +701,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}３機も相手をするのか……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}I have to take on three of them...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -720,8 +720,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}いま、母艦で増援部隊の発進準備を{nl}進めているわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}We're getting reinforcements ready to{nl}launch from the carrier right now.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,8 +739,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}でも、他のエリアでも敵が出現して{nl}いるから、あまり増援に期待しない{nl}ほうがいいわね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}But enemies are showing up in{nl}other areas too, so don't get{nl}your hopes up too much.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -758,8 +758,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}それから、ムダ撃ちをしてミサイルが足りなくなったりしないように、気をつけてね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}And be careful not to waste your shots{nl}and run out of missiles!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}了解！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Roger!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -796,8 +796,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "こちら奈月、敵機を確認！{nl}攻撃に移ります！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This is Natsuki. Enemy in sight!{nl}Commencing attack!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -815,8 +815,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "      STAGE  1",
-   "en": "",
-   "status": "todo",
+   "en": "            STAGE 1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -834,8 +834,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "{clr}来襲！　バスクキール帝国",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}  Baskiel Empire Attacks!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "やっとぜんぶ終わった！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Finally got them all!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -872,8 +872,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "奈月たちのところが１番大変だった{nl}みたいね。{nl}ほかの人たちはとっくに戻ってきて{nl}休んでいるわよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Looks like you had it{nl}the worst, Natsuki.{nl}The others got back ages ago, and{nl}they're already taking it easy!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "味方の人数が少なかったから、{nl}かなぁ……？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe that's because there{nl}were so few of us...?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -910,8 +910,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "エリア内の敵をすべて撃退するのが今回の任務よ！{nl}敵はあと{fw}",
-   "en": "",
-   "status": "todo",
+   "en": "Your mission is to drive off every enemy in the area!{nl}Enemies left: {fw_off}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -929,8 +929,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "{fw_off}機、残っているわ！{nl}がんばって！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "!{nl}Hang in there!{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

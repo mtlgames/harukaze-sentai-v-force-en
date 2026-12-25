@@ -17,8 +17,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{cE}　葵三姉妹・三女　{nl}　　{cF}葵　奈月（あおい　なつき）　",
-   "en": "",
-   "status": "todo",
+   "en": "{cE} Youngest of the three Aoi sisters{nl}  {cF}Natsuki Aoi ",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{cE}　声：白鳥　由里　　おもな出演作品{cF}",
-   "en": "",
-   "status": "todo",
+   "en": "{cE} Voice: Yuri Shiratori. Appeared in:{cF}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　とんでぶーりん（国分　果林）",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Super Pig (Karin Kokubu)",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　魔法騎士レイアース（モコナ）",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Magic Knight Rayearth (Mokona)",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　幽遊白書（雪菜）",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Yu Yu Hakusho (Yukina)",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{cE}　葵三姉妹・次女　{nl}　　{cF}葵　美月（あおい　みづき）　",
-   "en": "",
-   "status": "todo",
+   "en": "{cE} Second of the three Aoi sisters{nl}  {cF}Mizuki Aoi ",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "　{cE}声：今井　由香　　おもな出演作品{cF}",
-   "en": "",
-   "status": "todo",
+   "en": " {cE}Voice: Yuka Imai. Appeared in:{cF}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　ウェディングピーチ（サルビア）",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Wedding Peach (Salvia)",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　セイバーマリオネットＲ（Ｊｒ）",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Saber Marionette R (Junior)",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{cE}　葵三姉妹・長女　{nl}　　{cF}葵　華月（あおい　かげつ）　",
-   "en": "",
-   "status": "todo",
+   "en": "{cE} Eldest of the three Aoi sisters{nl}  {cF}Kagetsu Aoi ",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "　{cE}声：天野　由梨　　おもな出演作品{cF}　",
-   "en": "",
-   "status": "todo",
+   "en": " {cE}Voice: Yuri Amano. Appeared in:{cF} ",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　サイバーフォーミュラ（今日子）　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Cyber Formula (Kyoko) ",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　機動武闘伝Ｇガンダム（レイン）　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Mobile Fighter G Gundam (Rain) ",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　無責任艦長タイラー（ユリコ）　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Irresponsible Captain Tylor (Yuriko) ",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{cE}　レグルス４人目のパイロット　{nl}　{cF}織田　雪菜（おだ　ゆきな）　",
-   "en": "",
-   "status": "todo",
+   "en": "{cE} The fourth Regulus pilot{nl} {cF}Yukina Oda ",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{cE}　声：矢島　晶子　　おもな出演作品{cF}",
-   "en": "",
-   "status": "todo",
+   "en": "{cE} Voice: Akiko Yajima. Appeared in:{cF}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　勇者特急マイトガイン（サリー）",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} The Brave Express Might Gaine (Sally)",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　覇王大系リューナイト（パッフィー）",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Lord of Lords Ryu Knight (Paffy)",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　ガンダムＷ（リリーナ）",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Gundam Wing (Relena)",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{cE}　バスクキール帝国第４軍上級少将　{nl}　{cF}ガイチ・カスバ　",
-   "en": "",
-   "status": "todo",
+   "en": "{cE} Senior Major General of{nl}Baskiel's 4th Army{nl} {cF}Gaichi Kasuba ",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{cE}　声：水谷　優子　　おもな出演作品　{cF}",
-   "en": "",
-   "status": "todo",
+   "en": "{cE} Voice: Yuko Mizutani. Appeared in:{cF}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -511,8 +511,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　天空戦記シュラト（ラクシュ）",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Heavenly Wars Shurato (Lakshu)",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　天地無用！（美星）",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Tenchi Muyo! (Mihoshi)",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -549,8 +549,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　ふしぎの海のナディア（マリー）",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Nadia: The Secret of{nl}Blue Water (Marie)",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -587,8 +587,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "　{cE}はるかぜ戦隊　Ｖフォース{cF}",
-   "en": "",
-   "status": "todo",
+   "en": " {cE}Harukaze Sentai V-Force{cF}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　９６年１１月１５日　発売予定！",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} On sale November 15, 1996!",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -625,8 +625,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　ＣＤ３枚組　価格５８００円（税別）",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} 3 CDs, 5,800 yen (plus tax)",
+   "status": "done",
    "notes": "retail preview/demo script"
   }
  ]

@@ -17,8 +17,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "やっと、金星まで来たのに！{nl}そんな！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "We finally made it to Venus!{nl}It can't end like this!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}この、デルタライバーが{nl}いけないのですわ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}It is all the fault of this{nl}wretched Delta Liber!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}また、会おうぜ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Catch you later!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}そろそろ脱出するか！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Time to bail out!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}やれやれだぜ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Good grief!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}このあたりが引き時かな。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}I'd say this is where I bow out.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}ああ！{nl}レグルスが！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Aah!{nl}The Reguluses!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "あれ？{nl}通信の呼び出し音だ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?{nl}Someone's calling us!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}あっ！　奈月……！{nl}やっとつながった！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Ah! Natsuki...!{nl}I finally got through!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "えりちゃん！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Eri-chan!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ふたりとも、そこは危険よ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "You're in danger there, both of you.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}湖を迂回して、{nl}ここの区域まで逃げてきて！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Go around the lake and get{nl}yourselves to this area!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "そのあたりまで行けばいいの？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "So we just have to make it that far?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "一応、防衛ラインになっているから敵もうかつに手を出せなくなるわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "It's more or less our defense line, so{nl}even the enemy won't be able to lay a{nl}hand on you that easily!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "了解！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Roger!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "デルタライバーでは金星は危険よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Venus is dangerous in{nl}just a Delta Liber!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}奈月、雪菜、あなたたちがこの区域{nl}まで来ることができればとりあえずの{nl}安全を保障できるわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Natsuki, Yukina, if you can make it to{nl}this area, we can guarantee your{nl}safety for the time being!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "{c3}奈月 ﾃﾞﾙﾀﾗｲﾊﾞｰ{nl}雪菜 ﾃﾞﾙﾀﾗｲﾊﾞｰ",
-   "en": "",
-   "status": "todo",
+   "en": "{c3}Natsuki Delta Liber{nl}Yukina Delta Liber",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{cF}デルタライバーは{nl}装備換装できないわよ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{cF}You can't change the{nl}loadout of a Delta Liber.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "      STAGE  9",
-   "en": "",
-   "status": "todo",
+   "en": "            STAGE 9",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "{clr}　　　レグルス破壊",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}     Regulus Destroyed",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "そこまで来れば安心ね。{nl}ＶＲＳ基地まではそこから３０分くらいでつくわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "You're safe once you're there.{nl}It's about thirty minutes from{nl}there to the VRS base!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "デルタライバーでは金星は危険よ！{wait}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Venus is dangerous in just a Delta Liber!{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "奈月、雪菜、あなたたちがこの安全区域まで来ることができれば敵はすぐに手出しをできなくなるわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki, Yukina, if you two can reach this safe zone,{nl}the enemy won't be able to touch you right away!{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

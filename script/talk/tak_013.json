@@ -17,8 +17,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "もう戦いはいやだ……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I've had enough of fighting...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "イクト、助けて！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Ikuto, help me!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "お兄さまっ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Brother!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "みんな、あとは頼んだわよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone, the rest is up to you!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "あれが究極の兵器、ＨＮ－０１か……{nl}フ……おもしろいことになりそうだ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "So that is the ultimate weapon, HN-01...{nl}Heh... This should be amusing.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ツルギ……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Tsurugi...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ガイチ閣下……{nl}あなたの部下でいられて光栄でした。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Your Excellency Gaichi...{nl}It was an honor to serve under you.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "最後の希望、ゼニウスでさえ{nl}このありさまなのか！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Our last hope, the Zenius... even{nl}it has come to this!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "艦隊司令たる、このわたしが指示をださねば……！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I am the fleet commander. It is I who{nl}must give the orders...!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ゴメン奈月、{nl}僕ハ……モウダメダ……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I am... sorry... Natsuki.{nl}I can... not... go on...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "父上……{nl}わたしがあなたを止めなくては……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Father...{nl}It is I who must stop you...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "（カ、体ガ……シビレル……！）{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "(My b-body... is going numb...!){wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "（カ、体ガ……動カナイ……！）{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "(My b-body... will not move...!){wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ガイチ閣下……{nl}どうしてわたしの仇をとってくれなかったのですか？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Your Excellency Gaichi...{nl}Why did you not avenge me?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ツルギ！{nl}生きていたのか！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Tsurugi!{nl}You're alive!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "あの巨大戦艦について、ガイチさん{nl}から通信が入っているわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "We've got a message from Gaichi-san{nl}about that giant battleship!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "あの戦艦の名は{nl}ズートニック・モラレイ……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The name of that ship is...{nl}the Zutnik Moralei.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}バスクキール軍最高の権限を持つ、{nl}帝聖モラレイ・オイスターの乗って{nl}いる戦艦です！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}It carries the man with the highest{nl}authority in the Baskiel forces: Holy{nl}Emperor Moralei Oyster!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "いま、わたしたちの軍には{nl}ズートニック・モラレイを破壊する{nl}だけの戦力は残ってないわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Our forces don't have enough{nl}firepower left right now to{nl}destroy the Zutnik Moralei!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "前の戦闘でほとんどやられちゃって{nl}いたからね……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Because almost everyone got taken out{nl}in the last battle...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "今はほかの艦も、修復の済んだ小型機をばらまいて身を守るので精いっぱいだわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The other ships have their{nl}hands full just protecting{nl}themselves with whatever small{nl}craft have been repaired!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "あなたたちはこのアキヅキを護って{nl}あげて！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "You need to protect our{nl}ship, the Akizuki!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "事態が好転するとは思えないけどね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I can't say I see things turning{nl}around for us, though.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "あなたたちはこのアキヅキを護って{nl}あげて！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "You need to protect our{nl}ship, the Akizuki!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "      STAGE 14",
-   "en": "",
-   "status": "todo",
+   "en": "           STAGE 14",
+   "status": "done",
    "notes": ""
   },
   {
@@ -511,8 +511,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "{clr}帝聖モラレイ・オイスター",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}  Emperor Moralei Oyster",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}だれの機体の装備を変更しますか？",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Whose loadout do you want to change?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -549,8 +549,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "奈月 ｱﾙﾀﾐﾗ{nl}美月 ﾚﾘｱﾌﾞﾙﾋﾞｭｰ{nl}華月 ﾚﾘｱﾌﾞﾙﾋﾞｭｰ{nl}雪菜 ｱﾙﾀﾐﾗ",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki Altamira{nl}Mizuki Reliable View{nl}Kagetsu Reliable View{nl}Yukina Altamira",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -568,8 +568,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "イクト……どこに行ったのかな{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Ikuto... Where did you go?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "みて、バスクの艦隊が太陽に引き寄せられているわ{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Look! The Bask fleet is being{nl}pulled into the Sun!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "今回の目標は……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Your target this time is...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -625,8 +625,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "この戦艦Ｄ・ドックよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This battleship, the D. Dock!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "次の目標は……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Your next target is...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -663,8 +663,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "この戦艦ズートニックよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This battleship, the Zutnik!{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

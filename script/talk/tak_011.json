@@ -17,8 +17,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "さすがにつらくなってきたな！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This is getting pretty rough!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "せっかくイクトに会えたというのに！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "And I'd only just met Ikuto!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}この、わたくしがっ！{nl}落ちるには早すぎますわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}That I, of all people...!{nl}It is far too soon for me to fall!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "機体性能は申し分ないわ……{nl}わたしの腕のせいか……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "There's nothing wrong{nl}with the machine...{nl}So the problem is my skill...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "このエチュードを相手に……{nl}やりますね、バスクキール帝国軍！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "To do this to my Etude...{nl}You are quite something, forces{nl}of the Baskiel Empire!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "まさかシアゾを相手にしたあとで、{nl}これだけの戦力が残っているとはね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I never dreamed they'd have this much{nl}strength left after taking on Siazo!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "わたしの留守を攻めてくるとは！{nl}ふふっ、やるねぇ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Attacking while I'm out, are you?{nl}Heh heh, not bad at all!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "何ということだ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "How can this be!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ゴメン奈月、{nl}僕ハ……モウダメダ……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I am... sorry... Natsuki.{nl}I can... not... go on...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "雪菜、あなたに元バスクキールの{nl}ガイチさんから通信が入っているわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Yukina, there's a message for{nl}you from Gaichi-san, who used{nl}to be with Baskiel.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ガイチ……{pause}さん？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Gaichi...{pause}-san?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "私には金星の同胞としてあなたを護る義務があります。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "As a fellow child of Venus, it is my{nl}duty to protect you.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}……{pause}いえ、そうしなければ私の気が{nl}すまないのです。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}...{pause}No. I could never forgive{nl}myself if I did not.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{nl}私をこの作戦に参加させてください！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Please, let me take part{nl}in this operation!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "本部では雪菜、あなたの返事次第だということだけど？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Headquarters says it's up to you,{nl}Yukina. What do you say?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "……{pause}わかりましたわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...{pause}Very well.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "かならずや、お役にたちます！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I swear I will be of service!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "それでは、雪菜たちはガイチさんと{nl}行動をともにしてもらうわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Then Yukina and the rest of you will be{nl}working together with Gaichi-san!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ＺＡＸが敵の主力部隊を{nl}引きつけている間に、あなたたちは{nl}ジャライア隊と協力してシアゾを破壊して！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "While ZAX draws off the enemy's main{nl}force, you'll work with the Jalaia unit{nl}to destroy Siazo!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ガイチさんのエグザース・ラーズでも{nl}今までの母艦と同じように補給が{nl}できるようにしてあるわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "We've set up Gaichi-san's Exars{nl}Lars so it can resupply you, just{nl}like your other carriers!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "とにかく、ＺＡＸが敵を引きつけて{nl}いるあいだに、機動衛星を壊せば{nl}いいんだな！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "So basically, we bust the mobile{nl}satellite while ZAX is keeping the{nl}enemy busy, right?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "了解！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Roger!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ＺＡＸが敵の主力部隊を{nl}引きつけている間に、あなたたちは{nl}ジャライア隊と協力してシアゾを破壊して！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "While ZAX draws off the enemy's main{nl}force, you'll work with the Jalaia unit{nl}to destroy Siazo!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ガイチさんのエグザース・ラーズでも{nl}今までの母艦と同じように補給が{nl}できるようにしてあるわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "We've set up Gaichi-san's Exars{nl}Lars so it can resupply you, just{nl}like your other carriers!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "      STAGE 12",
-   "en": "",
-   "status": "todo",
+   "en": "           STAGE 12",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "{clr}　　　シアゾの脅威",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}      The Siazo Menace",
+   "status": "done",
    "notes": ""
   },
   {
@@ -511,8 +511,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}だれの機体の装備を変更しますか？",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Whose loadout do you want to change?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "奈月 ｱﾙﾀﾐﾗ{nl}美月 ﾚﾘｱﾌﾞﾙﾋﾞｭｰ{nl}華月 ﾚﾘｱﾌﾞﾙﾋﾞｭｰ{nl}雪菜 ｱﾙﾀﾐﾗ",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki Altamira{nl}Mizuki Reliable View{nl}Kagetsu Reliable View{nl}Yukina Altamira",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -549,8 +549,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "バスクキール２軍が撤退するわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Baskiel's 2nd Army is withdrawing!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,8 +568,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ハイパーホールでワープしようとして{nl}います！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "They're trying to warp out{nl}through a Hyperhole!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "追いかけるとワープに巻き込まれて帰れなくなるわね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "If we chase them, we'll get caught in{nl}the warp and never get home!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "今回の目標は……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Your target this time is...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -625,8 +625,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "この機動衛星よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This mobile satellite!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "この敵艦ザンバを破壊するのよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Destroy this enemy ship, the Zamba!{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

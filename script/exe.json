@@ -492,8 +492,8 @@
    "box": "exe_cd_prompt",
    "max": 0,
    "jp": "ＣＤが違います",
-   "en": "",
-   "status": "todo",
+   "en": "Wrong disc.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -540,8 +540,8 @@
    "box": "exe_cd_prompt",
    "max": 0,
    "jp": "ＶフォースのＣＤではありません",
-   "en": "",
-   "status": "todo",
+   "en": "This is not a V-Force disc.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -564,8 +564,8 @@
    "box": "exe_cd_prompt",
    "max": 0,
    "jp": "{clr}ＣＤをチェックしています",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Checking the disc...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -588,8 +588,8 @@
    "box": "exe_cd_prompt",
    "max": 0,
    "jp": "{clr}ＰＳ用のＣＤではありません",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}This is not a PlayStation disc.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -612,8 +612,8 @@
    "box": "exe_cd_prompt",
    "max": 0,
    "jp": "{clr}ＣＤが入っていません",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}There is no disc inserted.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -636,8 +636,8 @@
    "box": "exe_cd_prompt",
    "max": 0,
    "jp": "{clr}ＣＤドライブが開いています",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The disc cover is open.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "box": "exe_cd_prompt",
    "max": 0,
    "jp": "{clr}ＣＤが異常です",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The disc cannot be read.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -684,8 +684,8 @@
    "box": "exe_cd_prompt",
    "max": 0,
    "jp": "{nl}ＣＤを入れ直してください",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Please insert the disc again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -708,8 +708,8 @@
    "box": "exe_cd_prompt",
    "max": 0,
    "jp": "{clr}ＣＤをＶフォースのＤＩＳＣ{sp8} {sp8_off}{fw}%d{fw_off}に{nl}交換してください",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Please insert{nl}V-Force DISC %d.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -732,8 +732,8 @@
    "box": "exe_cd_prompt",
    "max": 0,
    "jp": "{clr}ＣＤが違います{nl}このＣＤはＤＩＳＣ{sp8} {sp8_off}{fw}%d{fw_off}です",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Wrong disc.{nl}This is DISC %d.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -756,8 +756,8 @@
    "box": "exe_cd_prompt",
    "max": 0,
    "jp": "{clr}ＣＤ交換はキャンセルされました{nl}ＣＤをチェックしています",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Disc change canceled.{nl}Checking the disc...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -800,8 +800,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "最後の戦い",
-   "en": "",
-   "status": "todo",
+   "en": "The Final Battle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -820,8 +820,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "帝聖モラレイ・オイスター",
-   "en": "",
-   "status": "todo",
+   "en": "Emperor Moralei Oyster",
+   "status": "done",
    "notes": ""
   },
   {
@@ -840,8 +840,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "シアゾの脅威",
-   "en": "",
-   "status": "todo",
+   "en": "The Siazo Menace",
+   "status": "done",
    "notes": ""
   },
   {
@@ -860,8 +860,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "ギモス再び",
-   "en": "",
-   "status": "todo",
+   "en": "Gimos Returns",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,8 +880,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "アルタミラ発進",
-   "en": "",
-   "status": "todo",
+   "en": "Altamira, Launch!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -900,8 +900,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "レグルス破壊",
-   "en": "",
-   "status": "todo",
+   "en": "Regulus Destroyed",
+   "status": "done",
    "notes": ""
   },
   {
@@ -920,8 +920,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "ダインの宙域",
-   "en": "",
-   "status": "todo",
+   "en": "Dain's Domain",
+   "status": "done",
    "notes": ""
   },
   {
@@ -940,8 +940,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "武将ギモス",
-   "en": "",
-   "status": "todo",
+   "en": "Gimos the Warrior",
+   "status": "done",
    "notes": ""
   },
   {
@@ -960,8 +960,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "無重力の戦い",
-   "en": "",
-   "status": "todo",
+   "en": "Zero-Gravity Battle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -980,8 +980,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "変形！　デルタライバー",
-   "en": "",
-   "status": "todo",
+   "en": "Transform! Delta Liber",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1000,8 +1000,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "海上の攻防",
-   "en": "",
-   "status": "todo",
+   "en": "Clash at Sea",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1020,8 +1020,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "レグルス発進",
-   "en": "",
-   "status": "todo",
+   "en": "Regulus, Launch!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1040,8 +1040,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "来襲！　バスクキール帝国",
-   "en": "",
-   "status": "todo",
+   "en": "Baskiel Empire Attacks!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1060,8 +1060,8 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "隣接するユニット１体の弾薬補給をする",
-   "en": "",
-   "status": "todo",
+   "en": "Resupplies one adjacent unit's ammo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1080,8 +1080,8 @@
    "box": "exe_option_name",
    "max": 0,
    "jp": "ｳｪﾎﾟﾝｺﾝﾃﾅ",
-   "en": "",
-   "status": "todo",
+   "en": "Weapon Container",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1101,8 +1101,8 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "隣接するユニット１体の補給と修理をする",
-   "en": "",
-   "status": "todo",
+   "en": "Resupplies and repairs one adjacent unit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "box": "exe_option_name",
    "max": 0,
    "jp": "補給装置",
-   "en": "",
-   "status": "todo",
+   "en": "Resupply Unit",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1142,8 +1142,8 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "隣接するユニット１体の修理をする",
-   "en": "",
-   "status": "todo",
+   "en": "Repairs one adjacent unit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1162,8 +1162,8 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "自機の耐久値を回復する",
-   "en": "",
-   "status": "todo",
+   "en": "Restores this unit's HP.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1182,8 +1182,8 @@
    "box": "exe_option_name",
    "max": 0,
    "jp": "ﾘﾍﾟｱﾕﾆｯﾄ",
-   "en": "",
-   "status": "todo",
+   "en": "Repair Unit",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1202,8 +1202,8 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "追尾マーカーを発射し、次の攻撃を必ず命中させる",
-   "en": "",
-   "status": "todo",
+   "en": "Fires a homing marker. The next attack is sure to hit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1222,8 +1222,8 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "１ターンの間ビームのダメージが半減する",
-   "en": "",
-   "status": "todo",
+   "en": "Halves beam damage for one turn.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1242,8 +1242,8 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "１ターンの間すべての攻撃回避率が５０％ＵＰする",
-   "en": "",
-   "status": "todo",
+   "en": "Raises evasion of all attacks by 50% for one turn.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1262,8 +1262,8 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "１ターンの間ミサイル回避率が９０％ＵＰする",
-   "en": "",
-   "status": "todo",
+   "en": "Raises missile evasion by 90% for one turn.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1282,8 +1282,8 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "装備中のビーム兵器のエネルギーが回復する",
-   "en": "",
-   "status": "todo",
+   "en": "Recharges the energy of equipped beam weapons.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1302,8 +1302,8 @@
    "box": "exe_option_name",
    "max": 0,
    "jp": "ｴﾈﾙｷﾞｰﾀﾝｸ",
-   "en": "",
-   "status": "todo",
+   "en": "Energy Tank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1601,8 +1601,8 @@
    "box": "exe_equip_ui",
    "max": 0,
    "jp": "{c6}移動力{cF}{fw}%2d{fw_off}",
-   "en": "",
-   "status": "todo",
+   "en": "{c6}Move{cF} %2d",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1625,8 +1625,8 @@
    "box": "exe_equip_ui",
    "max": 0,
    "jp": "{c6}攻撃*{cF}{fw}%d",
-   "en": "",
-   "status": "todo",
+   "en": "{c6}Attack*{cF}%d",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1649,8 +1649,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "{clr}このままではゲーム中にセーブができません{nl}セーブなしでゲームを始めますか？  ",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}You will not be able to save your game.{nl}Start without saving?  ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1673,8 +1673,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "はい{nl}いいえ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes{nl}No",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1697,8 +1697,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "{clr}メモリーカードをチェックしています",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Checking the Memory Card...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1721,8 +1721,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "メモリーカードをチェックしています",
-   "en": "",
-   "status": "todo",
+   "en": "Checking the Memory Card...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1745,8 +1745,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "{clr}中断データを再開します{nl}　",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Resume the suspended game?{nl} ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1769,8 +1769,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "はい（再開する）{nl}いいえ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes (resume){nl}No",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1793,8 +1793,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "{clr}中断データはありません",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}There is no suspended game.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1817,8 +1817,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "オプション",
-   "en": "",
-   "status": "todo",
+   "en": "Options",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1841,8 +1841,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "メモリーカードをチェック中です",
-   "en": "",
-   "status": "todo",
+   "en": "Checking the Memory Card...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1865,8 +1865,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "ムービー再生{nl}ＢＧＭ再生{nl}キャラクター紹介{nl}用語解説",
-   "en": "",
-   "status": "todo",
+   "en": "Movie Theater{nl}Music{nl}Characters{nl}Glossary",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1889,8 +1889,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "はじめから{nl}プロローグ{fw}%d{fw_off}{nl}データロード{nl}中断データの再開{nl}オプション",
-   "en": "",
-   "status": "todo",
+   "en": "New Game{nl}Prologue %d{nl}Load Game{nl}Resume Game{nl}Options",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1918,8 +1918,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "ＰＵＳＨ　ＳＴＡＲＴ",
-   "en": "",
-   "status": "todo",
+   "en": "Push START",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1942,8 +1942,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "{sp8} %d/%d{sp8_off}ﾍﾟｰｼﾞ",
-   "en": "",
-   "status": "todo",
+   "en": "Page %d/%d",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1962,8 +1962,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "どれを解説しますか？",
-   "en": "",
-   "status": "todo",
+   "en": "Which entry will you read?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1982,8 +1982,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "どの人物にしますか？",
-   "en": "",
-   "status": "todo",
+   "en": "Which character?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2002,8 +2002,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "どのＢＧＭを再生しますか？",
-   "en": "",
-   "status": "todo",
+   "en": "Which track will you play?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2022,8 +2022,8 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "どのムービーを再生しますか？",
-   "en": "",
-   "status": "todo",
+   "en": "Which movie will you play?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2042,8 +2042,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "ｴﾝﾃﾞｨﾝｸﾞﾃｰﾏ「Ｓｏｎｎａ　Ｋｉｇａｓｈｉｔｅ」",
-   "en": "",
-   "status": "todo",
+   "en": "Ending Theme: \"Sonna Kigashite\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2062,8 +2062,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "ｴﾋﾟﾛｰｸﾞ{sp8}    {sp8_off}「はるかぜ戦隊」",
-   "en": "",
-   "status": "todo",
+   "en": "Epilogue: \"Harukaze Sentai\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2082,8 +2082,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 15  「最期の警告」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 15: \"The Last Warning\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2102,8 +2102,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 15  「ガイチとモラレイ」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 15: \"Gaichi and Moralei\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2122,8 +2122,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 15  「イクト死す」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 15: \"Ikuto Dies\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2142,8 +2142,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 15  「雪菜の決意」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 15: \"Yukina's Resolve\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2162,8 +2162,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 15  「モラレイの策略」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 15: \"Moralei's Scheme\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2182,8 +2182,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 15  「モラレイ健在」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 15: \"Moralei Lives\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2202,8 +2202,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 14  「ズートニック轟沈」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 14: \"The Zutnik Goes Down\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2222,8 +2222,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 14  「フォッカスの敗北」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 14: \"Fokkas Defeated\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2242,8 +2242,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 14  「イクトの異変」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 14: \"Something Is Wrong with Ikuto\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2262,8 +2262,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 14  「Ｖフォース艦隊登場」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 14: \"Enter the V-Force Fleet\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2282,8 +2282,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 14  「雪菜・出生の秘密」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 14: \"The Secret of Yukina's Birth\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2302,8 +2302,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 13  「機動要塞ガスクの崩壊」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 13: \"Fall of the Mobile Fortress Gask\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2322,8 +2322,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 13  「葵家の血統」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 13: \"The Aoi Bloodline\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2342,8 +2342,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 12  「ゲルーヌ撤退」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 12: \"Gerune Withdraws\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2362,8 +2362,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 12  「機動衛星シアゾ」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 12: \"The Mobile Satellite Siazo\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2382,8 +2382,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 11  「ガイチの亡命」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 11: \"Gaichi Defects\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2402,8 +2402,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 11  「イクト目覚める」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 11: \"Ikuto Awakens\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2422,8 +2422,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 11  「古代遺跡の異変」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 11: \"Disturbance in the Ancient Ruins\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2442,8 +2442,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 11  「ジャライア増援」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 11: \"Jalaia Reinforcements\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2462,8 +2462,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 11  「ギモスの決意」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 11: \"Gimos's Resolve\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2482,8 +2482,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "ﾌﾟﾛﾛｰｸﾞ  3  「ヴィーナス・２０００年前」",
-   "en": "",
-   "status": "todo",
+   "en": "Prologue 3: \"Venus, 2,000 Years Ago\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2502,8 +2502,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 10  「ライザーの敗北」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 10: \"Raiser Defeated\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2522,8 +2522,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 10  「最新鋭機アルタミラ」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 10: \"The New Altamira\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2542,8 +2542,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE 10  「襲撃ＶＲＳ基地」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 10: \"Raid on the VRS Base\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2562,8 +2562,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  9  「ガイチの思惑」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 9: \"What Gaichi Is Thinking\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2582,8 +2582,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  9  「ＶＲＳ陸戦隊」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 9: \"VRS Ground Forces\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2602,8 +2602,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  9  「ＶＲＳ航空師団」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 9: \"VRS Air Division\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2622,8 +2622,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  9  「イクトのプレート」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 9: \"Ikuto's Plate\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2642,8 +2642,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  8  「ダインの敗北」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 8: \"Dain Defeated\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2662,8 +2662,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  8  「ガイチと奈月の出会い」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 8: \"Gaichi and Natsuki Meet\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2682,8 +2682,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  7  「ツルギの敗北」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 7: \"Tsurugi Defeated\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2702,8 +2702,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  7  「遅れてきた雪菜」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 7: \"Yukina Arrives Late\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2722,8 +2722,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  7  「金星の惨状」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 7: \"The Devastation of Venus\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2742,8 +2742,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  6  「月面基地」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 6: \"Moon Base\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2762,8 +2762,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  6  「エチュード２・月面基地へ」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 6: \"Etude 2: To the Moon Base\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2782,8 +2782,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "ﾌﾟﾛﾛｰｸﾞ  2  「軍事帝国バスクキール」",
-   "en": "",
-   "status": "todo",
+   "en": "Prologue 2: \"Baskiel, the Military Empire\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2802,8 +2802,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  5  「宇宙戦・初勝利」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 5: \"First Victory in Space\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2822,8 +2822,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  5  「イクトの夢～レグルス・宇宙へ」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 5: \"Dreams of Ikuto - Regulus into Space\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2842,8 +2842,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  4  「地上戦での勝利」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 4: \"Victory on the Ground\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2862,8 +2862,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  4  「変形デルタライバー」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 4: \"Transforming Delta Liber\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2882,8 +2882,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  3  「ステラ撤退」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 3: \"Stella Withdraws\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2902,8 +2902,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  3  「奈月・幼少の夢」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 3: \"Natsuki's Childhood Dream\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2922,8 +2922,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  3  「バスクキールの四元帥」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 3: \"The Four Marshals of Baskiel\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2942,8 +2942,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  2  「レグルスの初勝利」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 2: \"Regulus's First Victory\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2962,8 +2962,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  2  「レグルス発進」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 2: \"Regulus, Launch!\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2982,8 +2982,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  2  「第５８飛行隊の危機」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 2: \"58th Squadron in Danger\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3002,8 +3002,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  1  「レグルス到着」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 1: \"Regulus Arrives\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3022,8 +3022,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  1  「雪菜隊増援」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 1: \"Yukina's Squad to the Rescue\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3042,8 +3042,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  1  「奈月・敵との遭遇」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 1: \"Natsuki Meets the Enemy\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3062,8 +3062,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  1  「レグルスの開発」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 1: \"Developing the Regulus\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3082,8 +3082,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "STAGE  1  「バスクキール帝国の出現」",
-   "en": "",
-   "status": "todo",
+   "en": "STAGE 1: \"The Baskiel Empire Appears\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3102,8 +3102,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "ﾌﾟﾛﾛｰｸﾞ  1  「未知の敵」",
-   "en": "",
-   "status": "todo",
+   "en": "Prologue 1: \"The Unknown Enemy\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3122,8 +3122,8 @@
    "box": "exe_movie_list",
    "max": 0,
    "jp": "ｵｰﾌﾟﾆﾝｸﾞﾃｰﾏ「Ｗｉｎｄ」",
-   "en": "",
-   "status": "todo",
+   "en": "Opening Theme: \"Wind\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3142,8 +3142,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM15 「タイトル」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 15: \"Title\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3162,8 +3162,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM14 「ＧＡＭＥ　ＯＶＥＲ」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 14: \"GAME OVER\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3182,8 +3182,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM13 「ＳＴＡＧＥ　ＣＬＥＡＲ」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 13: \"STAGE CLEAR\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3202,8 +3202,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM12 「ＳＴＡＧＥ　ＳＴＡＲＴ」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 12: \"STAGE START\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3222,8 +3222,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM11 「最終戦」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 11: \"The Last Battle\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3242,8 +3242,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM10 「要塞戦」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 10: \"Fortress Battle\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3262,8 +3262,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM09 「金星戦」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 09: \"Venus Battle\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3282,8 +3282,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM08 「宇宙戦」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 08: \"Space Battle\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3302,8 +3302,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM07 「地球戦」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 07: \"Earth Battle\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3322,8 +3322,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM06 「ウェポンセレクト」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 06: \"Weapon Select\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3342,8 +3342,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM05 「ピンチ」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 05: \"In a Pinch\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3362,8 +3362,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM04 「悲哀」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 04: \"Sorrow\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3382,8 +3382,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM03 「勝利」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 03: \"Victory\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3402,8 +3402,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM02 「作戦説明」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 02: \"Briefing\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3422,8 +3422,8 @@
    "box": "exe_bgm_list",
    "max": 0,
    "jp": "BGM01 「インフォメーション」",
-   "en": "",
-   "status": "todo",
+   "en": "BGM 01: \"Information\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3442,8 +3442,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "リダイア・ドゥイトナー",
-   "en": "",
-   "status": "todo",
+   "en": "Lydia Duitner",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3462,8 +3462,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "ライザー・ハザート",
-   "en": "",
-   "status": "todo",
+   "en": "Raiser Hazart",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3482,8 +3482,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "吉崎　えり子（よしざき　えりこ）",
-   "en": "",
-   "status": "todo",
+   "en": "Eriko Yoshizaki",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3502,8 +3502,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "モラレイ・オイスター",
-   "en": "",
-   "status": "todo",
+   "en": "Moralei Oyster",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3522,8 +3522,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "ミブ・ベレット",
-   "en": "",
-   "status": "todo",
+   "en": "Mibu Bellett",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3542,8 +3542,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "フレイア",
-   "en": "",
-   "status": "todo",
+   "en": "Freya",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3562,8 +3562,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "フォッカス・トリノ",
-   "en": "",
-   "status": "todo",
+   "en": "Fokkas Torino",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3582,8 +3582,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "日咲　和泉（ひざき　いずみ）",
-   "en": "",
-   "status": "todo",
+   "en": "Izumi Hizaki",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3602,8 +3602,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "中本　数魔（なかもと　かずま）",
-   "en": "",
-   "status": "todo",
+   "en": "Kazuma Nakamoto",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3622,8 +3622,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "ティーニー・キシン",
-   "en": "",
-   "status": "todo",
+   "en": "Teeny Kissin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3642,8 +3642,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "ツルギ・ドッグレス",
-   "en": "",
-   "status": "todo",
+   "en": "Tsurugi Dogless",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3662,8 +3662,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "ダイン・アンザス",
-   "en": "",
-   "status": "todo",
+   "en": "Dain Anzas",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3682,8 +3682,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "ステラ・グラス",
-   "en": "",
-   "status": "todo",
+   "en": "Stella Glass",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3702,8 +3702,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "柴　英二（しば　えいじ）",
-   "en": "",
-   "status": "todo",
+   "en": "Eiji Shiba",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3722,8 +3722,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "佐々木　芳樹（ささき　よしき）",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshiki Sasaki",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3742,8 +3742,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "ザイ・セミックス",
-   "en": "",
-   "status": "todo",
+   "en": "Zai Semix",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3762,8 +3762,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "ゲルーヌ・ヘレンズ",
-   "en": "",
-   "status": "todo",
+   "en": "Gerune Helens",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3782,8 +3782,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "ゲイブ・ルーマン",
-   "en": "",
-   "status": "todo",
+   "en": "Gabe Ruman",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3802,8 +3802,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "ギモス・フォルン",
-   "en": "",
-   "status": "todo",
+   "en": "Gimos Forn",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3822,8 +3822,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "ガイチ・カスバ",
-   "en": "",
-   "status": "todo",
+   "en": "Gaichi Kasuba",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3842,8 +3842,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "織田　雪菜（おだ　ゆきな）",
-   "en": "",
-   "status": "todo",
+   "en": "Yukina Oda",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3862,8 +3862,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "板橋　和己（いたばし　かずみ）",
-   "en": "",
-   "status": "todo",
+   "en": "Kazumi Itabashi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3882,8 +3882,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "芦川　優一（あしかわ　ゆういち）",
-   "en": "",
-   "status": "todo",
+   "en": "Yuichi Ashikawa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3902,8 +3902,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "葵　美月（あおい　みづき）",
-   "en": "",
-   "status": "todo",
+   "en": "Mizuki Aoi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3922,8 +3922,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "葵　奈月（あおい　なつき）",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki Aoi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3942,8 +3942,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "葵　月影（あおい　げつえい）",
-   "en": "",
-   "status": "todo",
+   "en": "Getsuei Aoi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3962,8 +3962,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "葵　華月（あおい　かげつ）",
-   "en": "",
-   "status": "todo",
+   "en": "Kagetsu Aoi",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3982,8 +3982,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "レグルス",
-   "en": "",
-   "status": "todo",
+   "en": "Regulus",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4002,8 +4002,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "プレート",
-   "en": "",
-   "status": "todo",
+   "en": "Plate",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4022,8 +4022,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ブルーマリンズ",
-   "en": "",
-   "status": "todo",
+   "en": "Blue Marines",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4042,8 +4042,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ファージ",
-   "en": "",
-   "status": "todo",
+   "en": "Phage",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4062,8 +4062,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "バスクキール",
-   "en": "",
-   "status": "todo",
+   "en": "Baskiel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4082,8 +4082,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ハイパーホール",
-   "en": "",
-   "status": "todo",
+   "en": "Hyperhole",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4102,8 +4102,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ハイパードライブ",
-   "en": "",
-   "status": "todo",
+   "en": "Hyperdrive",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4122,8 +4122,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ナイローゼ",
-   "en": "",
-   "status": "todo",
+   "en": "Nairose",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4142,8 +4142,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "デルタライバー",
-   "en": "",
-   "status": "todo",
+   "en": "Delta Liber",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4162,8 +4162,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ゼニウス",
-   "en": "",
-   "status": "todo",
+   "en": "Zenius",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4182,8 +4182,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ゼイドック",
-   "en": "",
-   "status": "todo",
+   "en": "Zeidoc",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4202,8 +4202,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ズートニック・モラレイ",
-   "en": "",
-   "status": "todo",
+   "en": "Zutnik Moralei",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4222,8 +4222,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "シリウス",
-   "en": "",
-   "status": "todo",
+   "en": "Sirius",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4242,8 +4242,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ジャライア",
-   "en": "",
-   "status": "todo",
+   "en": "Jalaia",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4262,8 +4262,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ザックス",
-   "en": "",
-   "status": "todo",
+   "en": "ZAX",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4282,8 +4282,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ゴア・デル",
-   "en": "",
-   "status": "todo",
+   "en": "Goa Del",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4302,8 +4302,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "グラスターズ",
-   "en": "",
-   "status": "todo",
+   "en": "Grastars",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4322,8 +4322,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ｵﾌﾟｼｮﾝ:リペアユニット",
-   "en": "",
-   "status": "todo",
+   "en": "Option: Repair Unit",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4342,8 +4342,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ｵﾌﾟｼｮﾝ:リペアアーム",
-   "en": "",
-   "status": "todo",
+   "en": "Option: Repair Arm",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4362,8 +4362,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ｵﾌﾟｼｮﾝ:補給装置",
-   "en": "",
-   "status": "todo",
+   "en": "Option: Resupply Unit",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4382,8 +4382,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ｵﾌﾟｼｮﾝ:バリア",
-   "en": "",
-   "status": "todo",
+   "en": "Option: Barrier",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4402,8 +4402,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ｵﾌﾟｼｮﾝ:デコイ",
-   "en": "",
-   "status": "todo",
+   "en": "Option: Decoy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4422,8 +4422,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ｵﾌﾟｼｮﾝ:チェイサー",
-   "en": "",
-   "status": "todo",
+   "en": "Option: Chaser",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4442,8 +4442,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ｵﾌﾟｼｮﾝ:エネルギータンク",
-   "en": "",
-   "status": "todo",
+   "en": "Option: Energy Tank",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4462,8 +4462,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ｵﾌﾟｼｮﾝ:ウェポンコンテナ",
-   "en": "",
-   "status": "todo",
+   "en": "Option: Weapon Container",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4482,8 +4482,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ｵﾌﾟｼｮﾝ:ＥＣＭ",
-   "en": "",
-   "status": "todo",
+   "en": "Option: ECM",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4502,8 +4502,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "織田電器産業",
-   "en": "",
-   "status": "todo",
+   "en": "Oda Electric",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4522,8 +4522,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ＨＮ－０１",
-   "en": "",
-   "status": "todo",
+   "en": "HN-01",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4542,8 +4542,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "エル・ドラル",
-   "en": "",
-   "status": "todo",
+   "en": "El Doral",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4562,8 +4562,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "アクレイト",
-   "en": "",
-   "status": "todo",
+   "en": "Acrate",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4582,8 +4582,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "アクアプルーブ",
-   "en": "",
-   "status": "todo",
+   "en": "Aquaprobe",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4616,8 +4616,8 @@
    "box": "exe_equip_ui",
    "max": 0,
    "jp": "使用回数{sp8} (%2d/%2d)",
-   "en": "",
-   "status": "todo",
+   "en": "Uses (%2d/%2d)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4640,8 +4640,8 @@
    "box": "exe_equip_ui",
    "max": 0,
    "jp": "ＳＴＡＲＴボタンで装備選択終了",
-   "en": "",
-   "status": "todo",
+   "en": "Press START when finished.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4664,8 +4664,8 @@
    "box": "exe_equip_ui",
    "max": 0,
    "jp": "装備{sp8} %d/%d",
-   "en": "",
-   "status": "todo",
+   "en": "Equip %d/%d",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4688,8 +4688,8 @@
    "box": "exe_equip_ui",
    "max": 0,
    "jp": "命中率{fw}%4d{fw_off}％",
-   "en": "",
-   "status": "todo",
+   "en": "Hit Rate %4d%%",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4717,8 +4717,8 @@
    "box": "exe_save_title",
    "max": 0,
    "jp": "はるかぜ戦隊　Ｖフォース",
-   "en": "",
-   "status": "todo",
+   "en": "Ｖ－ＦＯＲＣＥ",
+   "status": "done",
    "notes": "PS1 memory card icon header title (Shift-JIS)"
   },
   {
@@ -4770,8 +4770,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "ロードしました",
-   "en": "",
-   "status": "todo",
+   "en": "Data loaded.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4794,8 +4794,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "セーブデータはありません",
-   "en": "",
-   "status": "todo",
+   "en": "No save data found.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4823,8 +4823,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "メモリーカードが壊れています",
-   "en": "",
-   "status": "todo",
+   "en": "Memory Card is damaged.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4852,8 +4852,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "メモリーカードがありません",
-   "en": "",
-   "status": "todo",
+   "en": "No Memory Card inserted.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4881,8 +4881,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "メモリーカードはフォーマットされていません",
-   "en": "",
-   "status": "todo",
+   "en": "The Memory Card is not formatted.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4910,8 +4910,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "メモリーカードが異常です",
-   "en": "",
-   "status": "todo",
+   "en": "Memory Card error.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4934,8 +4934,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "{clr}データを書き込んでいます",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Saving...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4958,8 +4958,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "セーブしました",
-   "en": "",
-   "status": "todo",
+   "en": "Game saved.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -4982,8 +4982,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "空きブロックが足りないのでセーブできません{nl}新しいメモリーカードと交換してください",
-   "en": "",
-   "status": "todo",
+   "en": "Not enough free blocks to save.{nl}Please insert another Memory Card.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5006,8 +5006,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "{clr}メモリーカードはフォーマットされていません{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The Memory Card is not formatted.{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5030,8 +5030,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "フォーマットしますか？　",
-   "en": "",
-   "status": "todo",
+   "en": "Format it? ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5054,8 +5054,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "はい{nl}いいえ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes{nl}No",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5078,8 +5078,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "{clr}このメモリーカードはフォーマット済みです",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}This Memory Card is already formatted.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5102,8 +5102,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "{clr}メモリーカードをフォーマットしています",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Formatting the Memory Card...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5126,8 +5126,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "{clr}メモリーカードをフォーマットしました",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The Memory Card has been formatted.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5150,8 +5150,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "{clr}このメモリーカードはフォーマットできません",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}This Memory Card cannot be formatted.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5174,8 +5174,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "{clr}メモリーカードが壊れています",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The Memory Card is damaged.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5198,8 +5198,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "{clr}メモリーカードがありません",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}There is no Memory Card inserted.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5222,8 +5222,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "{clr}メモリーカードが異常です",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Memory Card error.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5246,8 +5246,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "{clr}メモリーカードはフォーマットされていません",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The Memory Card is not formatted.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5280,8 +5280,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "データセーブ{nl}メモリーカード１",
-   "en": "",
-   "status": "todo",
+   "en": "Data Save{nl}Memory Card 1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5304,8 +5304,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "{sp8}%d/3ﾍﾟｰｼﾞ",
-   "en": "",
-   "status": "todo",
+   "en": "Page %d/3",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5328,8 +5328,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "ＦＩＬＥ{fw}%d{fw_off}{sp8} {sp8_off}ステージ{fw}%-2d{fw_off}%s{nl}%s",
-   "en": "",
-   "status": "todo",
+   "en": "FILE %d  Stage %-2d %s{nl}%s",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5352,8 +5352,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "ＦＩＬＥ{fw}%d{fw_off}{nl}データがありません",
-   "en": "",
-   "status": "todo",
+   "en": "FILE %d{nl}No data",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5386,8 +5386,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "メモリーカードをチェックしています",
-   "en": "",
-   "status": "todo",
+   "en": "Checking the Memory Card...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5415,8 +5415,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "データファイルを選択してください",
-   "en": "",
-   "status": "todo",
+   "en": "Please select a file.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5439,8 +5439,8 @@
    "box": "exe_memcard",
    "max": 0,
    "jp": "ＦＩＬＥ{fw}%d{fw_off}をロードします",
-   "en": "",
-   "status": "todo",
+   "en": "Loading FILE %d...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5463,8 +5463,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "ステージの始めからやり直しますか？{nl}  ",
-   "en": "",
-   "status": "todo",
+   "en": "Retry from the start of the stage?{nl}  ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5487,8 +5487,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "はい{nl}いいえ（タイトル画面に戻る）",
-   "en": "",
-   "status": "todo",
+   "en": "Yes{nl}No (return to title screen)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5511,8 +5511,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "ここまでのゲームを記録しますか？{nl}  ",
-   "en": "",
-   "status": "todo",
+   "en": "Save your progress?{nl}  ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5535,8 +5535,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "記録する{nl}記録しない",
-   "en": "",
-   "status": "todo",
+   "en": "Save{nl}Don't save",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5559,8 +5559,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "{cA}攻撃{cF}",
-   "en": "",
-   "status": "todo",
+   "en": "{cA}Attack{cF}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5583,8 +5583,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "#%c移動{cF}{nl}%s{nl}性能{nl}#%cｵﾌﾟｼｮﾝ{cF}{nl}待機",
-   "en": "",
-   "status": "todo",
+   "en": "#%cMove{cF}{nl}%s{nl}Status{nl}#%cOptions{cF}{nl}Wait",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5607,8 +5607,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "地形効果{nl}%s",
-   "en": "",
-   "status": "todo",
+   "en": "Terrain{nl}%s",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5631,8 +5631,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "{nl}地上　{fw}%2d{fw_off}％",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Ground %2d%%",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5655,8 +5655,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "{nl}空中　{fw}%2d{fw_off}％",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Air %2d%%",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5679,8 +5679,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "ここまでのゲームをセーブしますか？{nl}  ",
-   "en": "",
-   "status": "todo",
+   "en": "Save your progress?{nl}  ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5703,8 +5703,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "はい{nl}いいえ",
-   "en": "",
-   "status": "todo",
+   "en": "Yes{nl}No",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5727,8 +5727,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "{clr}メモリーカードをチェックしています",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Checking the Memory Card...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5751,8 +5751,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "{clr}ゲームを中断してタイトル画面に戻りますか？{nl}  ",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Suspend the game and return{nl}to the title screen?{nl}  ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5775,8 +5775,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "はい（タイトル画面に戻る）{nl}いいえ（ゲームを続行する）",
-   "en": "",
-   "status": "todo",
+   "en": "Yes (return to title screen){nl}No (keep playing)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5795,8 +5795,8 @@
    "box": "exe_config_menu",
    "max": 0,
    "jp": "グリッド表示のＯＮ／ＯＦＦを切り換えます{nl}  ",
-   "en": "",
-   "status": "todo",
+   "en": "Turns the map grid on or off.{nl}  ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5815,8 +5815,8 @@
    "box": "exe_config_menu",
    "max": 0,
    "jp": "戦闘アニメ表示のＯＮ／ＯＦＦを切り換えます{nl}  ",
-   "en": "",
-   "status": "todo",
+   "en": "Turns battle animations on or off.{nl}  ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5835,8 +5835,8 @@
    "box": "exe_config_menu",
    "max": 0,
    "jp": "サウンドのステレオとモノラルを切り換えます{nl}  ",
-   "en": "",
-   "status": "todo",
+   "en": "Switches the sound between stereo and mono.{nl}  ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5855,8 +5855,8 @@
    "box": "exe_config_menu",
    "max": 0,
    "jp": "グリッド表示ＯＮ{nl}グリッド表示ＯＦＦ",
-   "en": "",
-   "status": "todo",
+   "en": "Grid ON{nl}Grid OFF",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5875,8 +5875,8 @@
    "box": "exe_config_menu",
    "max": 0,
    "jp": "戦闘アニメＯＮ{nl}戦闘アニメＯＦＦ",
-   "en": "",
-   "status": "todo",
+   "en": "Battle animations ON{nl}Battle animations OFF",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5895,8 +5895,8 @@
    "box": "exe_config_menu",
    "max": 0,
    "jp": "ステレオ{nl}モノラル",
-   "en": "",
-   "status": "todo",
+   "en": "Stereo{nl}Mono",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5919,8 +5919,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "サウンド設定{nl}戦闘アニメ設定{nl}グリッド設定",
-   "en": "",
-   "status": "todo",
+   "en": "Sound{nl}Battle Animation{nl}Grid",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5943,8 +5943,8 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "一覧{nl}状況{nl}中断{nl}設定",
-   "en": "",
-   "status": "todo",
+   "en": "Units{nl}Objective{nl}Suspend{nl}Config",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5972,8 +5972,8 @@
    "box": "exe_battle_popup",
    "max": 0,
    "jp": "{clr}ﾚﾍﾞﾙｱｯﾌﾟ",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}LEVEL UP",
+   "status": "done",
    "notes": ""
   },
   {
@@ -5996,8 +5996,8 @@
    "box": "exe_battle_popup",
    "max": 0,
    "jp": "{clr}損傷修復",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Repaired",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6020,8 +6020,8 @@
    "box": "exe_battle_popup",
    "max": 0,
    "jp": "{clr}耐久値＋{fw}%d{fw_off}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}HP +%d",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6044,8 +6044,8 @@
    "box": "exe_battle_popup",
    "max": 0,
    "jp": "{clr}弾薬補給",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Resupplied",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6083,8 +6083,8 @@
    "box": "exe_battle_popup",
    "max": 0,
    "jp": "効果なし",
-   "en": "",
-   "status": "todo",
+   "en": "No Effect",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6107,8 +6107,8 @@
    "box": "exe_battle_popup",
    "max": 0,
    "jp": "ﾋﾞｰﾑﾁｬｰｼﾞ",
-   "en": "",
-   "status": "todo",
+   "en": "Recharged",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6127,8 +6127,8 @@
    "box": "exe_faction",
    "max": 0,
    "jp": "バスク軍",
-   "en": "",
-   "status": "todo",
+   "en": "Bask Army",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6147,8 +6147,8 @@
    "box": "exe_faction",
    "max": 0,
    "jp": "地球連邦軍",
-   "en": "",
-   "status": "todo",
+   "en": "Federation",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6171,8 +6171,8 @@
    "box": "exe_battle_popup",
    "max": 0,
    "jp": "{clr}{cF}ｸﾘﾃｨｶﾙ!",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}{cF}CRITICAL!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6195,8 +6195,8 @@
    "box": "exe_battle_popup",
    "max": 0,
    "jp": "{clr}{cA}ﾀﾞﾒｰｼﾞ{cF}%3d",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}{cA}DAMAGE{cF}%3d",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6215,8 +6215,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "山",
-   "en": "",
-   "status": "todo",
+   "en": "Mountain",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6235,8 +6235,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "湖",
-   "en": "",
-   "status": "todo",
+   "en": "Lake",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6255,8 +6255,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "遺跡",
-   "en": "",
-   "status": "todo",
+   "en": "Ruins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6275,8 +6275,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "水路",
-   "en": "",
-   "status": "todo",
+   "en": "Waterway",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6295,8 +6295,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "海",
-   "en": "",
-   "status": "todo",
+   "en": "Sea",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6315,8 +6315,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "浅瀬",
-   "en": "",
-   "status": "todo",
+   "en": "Shallows",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6336,8 +6336,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "森",
-   "en": "",
-   "status": "todo",
+   "en": "Forest",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6356,8 +6356,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "平地",
-   "en": "",
-   "status": "todo",
+   "en": "Plains",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6376,8 +6376,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "道路",
-   "en": "",
-   "status": "todo",
+   "en": "Road",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6397,8 +6397,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "基地",
-   "en": "",
-   "status": "todo",
+   "en": "Base",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6417,8 +6417,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "外殻",
-   "en": "",
-   "status": "todo",
+   "en": "Outer Hull",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6438,8 +6438,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "建造物",
-   "en": "",
-   "status": "todo",
+   "en": "Building",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6458,8 +6458,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "移送路",
-   "en": "",
-   "status": "todo",
+   "en": "Transit Path",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6478,8 +6478,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "内壁",
-   "en": "",
-   "status": "todo",
+   "en": "Inner Wall",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6498,8 +6498,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "ｱｽﾃﾛｲﾄﾞ",
-   "en": "",
-   "status": "todo",
+   "en": "Asteroid",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6518,8 +6518,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "発着口",
-   "en": "",
-   "status": "todo",
+   "en": "Launch Bay",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6545,8 +6545,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "宇宙",
-   "en": "",
-   "status": "todo",
+   "en": "Space",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6565,8 +6565,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "ｸﾚｰﾀｰ",
-   "en": "",
-   "status": "todo",
+   "en": "Crater",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6585,8 +6585,8 @@
    "box": "exe_terrain",
    "max": 0,
    "jp": "地表",
-   "en": "",
-   "status": "todo",
+   "en": "Surface",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6605,8 +6605,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "大要塞",
-   "en": "",
-   "status": "todo",
+   "en": "The Great Fortress",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6625,8 +6625,8 @@
    "box": "exe_stage_title",
    "max": 0,
    "jp": "金星へ",
-   "en": "",
-   "status": "todo",
+   "en": "To Venus",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6645,8 +6645,8 @@
    "box": "exe_stage_region",
    "max": 0,
    "jp": "要塞",
-   "en": "",
-   "status": "todo",
+   "en": "Fortress",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6666,8 +6666,8 @@
    "box": "exe_stage_region",
    "max": 0,
    "jp": "金星",
-   "en": "",
-   "status": "todo",
+   "en": "Venus",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6686,8 +6686,8 @@
    "box": "exe_stage_region",
    "max": 0,
    "jp": "月面",
-   "en": "",
-   "status": "todo",
+   "en": "Moon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6709,8 +6709,8 @@
    "box": "exe_stage_region",
    "max": 0,
    "jp": "地球",
-   "en": "",
-   "status": "todo",
+   "en": "Earth",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6729,8 +6729,8 @@
    "box": "exe_option_name",
    "max": 0,
    "jp": "ﾘﾍﾟｱｱｰﾑ",
-   "en": "",
-   "status": "todo",
+   "en": "Repair Arm",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6749,8 +6749,8 @@
    "box": "exe_option_name",
    "max": 0,
    "jp": "ﾁｪｲｻｰ",
-   "en": "",
-   "status": "todo",
+   "en": "Chaser",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6769,8 +6769,8 @@
    "box": "exe_option_name",
    "max": 0,
    "jp": "ﾊﾞﾘｱ",
-   "en": "",
-   "status": "todo",
+   "en": "Barrier",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6789,8 +6789,8 @@
    "box": "exe_option_name",
    "max": 0,
    "jp": "ﾃﾞｺｲ",
-   "en": "",
-   "status": "todo",
+   "en": "Decoy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6918,8 +6918,8 @@
    "box": "exe_altitude",
    "max": 0,
    "jp": "海",
-   "en": "",
-   "status": "todo",
+   "en": "Sea",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6938,8 +6938,8 @@
    "box": "exe_altitude",
    "max": 0,
    "jp": "空",
-   "en": "",
-   "status": "todo",
+   "en": "Air",
+   "status": "done",
    "notes": ""
   },
   {
@@ -6958,8 +6958,8 @@
    "box": "exe_altitude",
    "max": 0,
    "jp": "地",
-   "en": "",
-   "status": "todo",
+   "en": "Land",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7268,8 +7268,8 @@
    "box": "exe_option_name",
    "max": 0,
    "jp": "{cC}ﾃﾞｺｲ",
-   "en": "",
-   "status": "todo",
+   "en": "{cC}Decoy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7292,8 +7292,8 @@
    "box": "exe_option_name",
    "max": 0,
    "jp": "{cC}ﾊﾞﾘｱ",
-   "en": "",
-   "status": "todo",
+   "en": "{cC}Barrier",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7316,8 +7316,8 @@
    "box": "exe_option_name",
    "max": 0,
    "jp": "{cA}ﾁｪｲｻｰ",
-   "en": "",
-   "status": "todo",
+   "en": "{cA}Chaser",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7408,8 +7408,8 @@
    "box": "exe_bio_list",
    "max": 0,
    "jp": "イクト",
-   "en": "",
-   "status": "todo",
+   "en": "Ikuto",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7428,8 +7428,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ラビス",
-   "en": "",
-   "status": "todo",
+   "en": "Labis",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7448,8 +7448,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "シアゾ",
-   "en": "",
-   "status": "todo",
+   "en": "Siazo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7468,8 +7468,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "ガスク",
-   "en": "",
-   "status": "todo",
+   "en": "Gask",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7488,8 +7488,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "エレン",
-   "en": "",
-   "status": "todo",
+   "en": "Ellen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7508,8 +7508,8 @@
    "box": "exe_glossary_list",
    "max": 0,
    "jp": "葵財閥",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Conglomerate",
+   "status": "done",
    "notes": ""
   },
   {
@@ -7816,8 +7816,8 @@
    "box": "exe_equip_ui",
    "max": 0,
    "jp": "攻撃*%d",
-   "en": "",
-   "status": "todo",
+   "en": "Attack*%d",
+   "status": "done",
    "notes": ""
   },
   {

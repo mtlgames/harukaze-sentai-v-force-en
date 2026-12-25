@@ -17,8 +17,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "……宇宙戦がこんなに厳しいなんて！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...I never knew fighting in{nl}space was this tough!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "お願いレグルス！{nl}言うことを聞いて！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Please, Regulus!{nl}Do what I tell you!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}なんなのですぅ！？{nl}まだ宇宙に来たばかりですのにっ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}What is the meaning of this!?{nl}I have only just arrived in space!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "こんなことなら、宇宙戦の訓練を{nl}するべきだったわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "If I'd known, I would have trained for{nl}combat in space!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "地球の技術の結晶が負けるとは！{nl}これもまた、運命なのでしょうか？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "To think the crown jewel of Earth's{nl}technology would lose!{nl}Could this, too, be fate?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ぐおおおおお！！{nl}ガイチ閣下ーっ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Gwooooaaah!{nl}Your Excellency Gaichiii!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "くそう！{nl}艦隊旗艦がこんなことで、どうするのだ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Damn it all!{nl}What good is a flagship that{nl}ends up like this!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ポイント３７１６に不審な金属反応があります！{nl}敵が潜んでいる可能性があるから、{nl}気をつけて！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "There's a suspicious metal{nl}reading at Point 3716!{nl}The enemy could be hiding{nl}there, so be careful!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "わたしが調べて来るよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I'll go check it out!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "しまった！{nl}見つかったか！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Damn!{nl}They've spotted us!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "うあ！{nl}敵がこんなに！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!{nl}There's so many of them!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "全員、攻撃だ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "All units, attack!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "こんなにたくさん相手にしていられないよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I can't take on this many!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "逃がすな！　撃てっ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Don't let her get away! Fire!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "雪菜に借りをつくってしまった……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Now I owe Yukina one...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "出遅れた分、がんばりますわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I arrived late, so I shall simply{nl}have to make up for it!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "中本君！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Nakamoto-kun!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "なんですか、板橋艦長？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "What is it, Captain Itabashi?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "別宙域で戦闘をしていたＺＡＸ艦隊{nl}から救難信号が入っている！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "We're getting an SOS from a ZAX fleet{nl}that's been fighting in another sector!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ええ、こちらでも確認できました。{nl}ポイントは１００６……{nl}すこし離れていますね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, we have confirmed it here as well.{nl}Point 1006... That is{nl}some distance away.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "補給可能な艦を至急まわして欲しい{nl}とのことだが……！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "They're asking for any ship that can{nl}resupply them, as fast as possible...!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "つまり、エチュードとランドホースに来てくれ、ということですね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "In other words, they want the Etude{nl}and the Land Horse to come.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "うむ。人命救助が先決だ！{nl}この宙域は全員撤退させよう。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Right. Saving lives comes first!{nl}We'll pull everyone out of this sector.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "その意見には賛同できますが……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I do agree with you, but...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "うむ。{nl}君の言いたいこともわかる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Right.{nl}I know what you're trying to say.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}確かに、今ここを撤退すれば敵は体制を立て直し、われわれは金星に近づくことすらできなくなるかもしれん。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}True, if we pull out now, the enemy will{nl}regroup, and we may never get{nl}anywhere near Venus.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -511,8 +511,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}しかし……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}But still...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "板橋艦長！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Captain Itabashi!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -549,8 +549,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}ここには最新鋭機”レグルス”が４機もあります。{nl}人命救助のためポイント１００６へ{nl}向かってください！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}We have four of the latest Regulus{nl}units here! Please, head for Point 1006{nl}and save those people!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,8 +568,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "しかし、それでは君たちの補給が！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "But then you'll have no{nl}way to resupply!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ランドホースに積んである、脱出用のグランバーに{c5}リペアアーム{cF}と{c5}ウェポンコンテナ{cF}を積んでください。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Fit the Land Horse's escape{nl}Granbars with a {c5}Repair Arm{cF} and{nl}a {c5}Weapon Container{cF}.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}戦力にはなりませんが、それで修理と補給はできます。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}They won't be any use in a fight, but{nl}they can handle repairs and resupply.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -625,8 +625,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}レグルスの燃料も、この戦闘を{nl}乗り切るくらいは残っています！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}And the Regulus units still have enough{nl}fuel left to get through this battle!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}今の状況ではこの方法がベストです！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Given the situation, this{nl}is our best option!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -663,8 +663,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "……わかった。そうしよう。{nl}それでは諸君、がんばってくれ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...Understood. We'll do it your way.{nl}Good luck to you all!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "なるべく早く戻ってきます。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "We will be back as soon as we can.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -701,8 +701,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}敵の１部隊が進行してきたわ！{nl}今回のレグルスの目標は……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}An enemy unit is moving in!{nl}The Regulus team's{nl}target this time is...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -720,8 +720,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "え、えりちゃん！{nl}どうしてここにいるのっ！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "E-Eri-chan!{nl}What are you doing here!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,8 +739,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "やっぱりナビゲーターは、パイロットを良く知っている人間じゃないとね。一足遅れたけど、わたしたちも宇宙{nl}まで来ちゃった！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "A navigator has to be somebody{nl}who really knows her pilots, after{nl}all. We're a step behind, but we{nl}came out into space too!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -758,8 +758,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "あっ、数魔さんの言っていた用事って{nl}もしかして……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! So that errand Kazuma-san{nl}mentioned was...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "そう、地球からエチュード２に乗って……{wait}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "That's right. We boarded the{nl}Etude 2 from Earth...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -796,8 +796,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ここまで追って来たの！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...and followed you all the way here!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -815,8 +815,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}じゃあ、そろそろ解説を始めるわよ？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Well then, shall I start the briefing?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -834,8 +834,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "今回の目標は、この巡洋艦よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Your target this time is this cruiser!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "このアステロイドを利用して、敵の{nl}攻撃をかわすのよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Use these asteroids to avoid the{nl}enemy's attacks!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -872,8 +872,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "了解っ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Roger that!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "今回の目標は、この巡洋艦よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Your target this time is this cruiser!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -910,8 +910,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "このアステロイドを利用して、敵の{nl}攻撃をかわすのよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Use these asteroids to avoid the{nl}enemy's attacks!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -929,8 +929,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}だれの機体の装備を変更しますか？",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Whose loadout do you want to change?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -948,8 +948,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "奈月 ﾚｸﾞﾙｽ{nl}美月 ﾚｸﾞﾙｽ{nl}華月 ﾚｸﾞﾙｽ",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki Regulus{nl}Mizuki Regulus{nl}Kagetsu Regulus",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -967,8 +967,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ガイチ閣下のため、たとえ虫１匹{nl}たりともここを通すわけにはいかん！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "For His Excellency Gaichi, I will not let{nl}so much as a single insect pass!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -986,8 +986,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "      STAGE  7",
-   "en": "",
-   "status": "todo",
+   "en": "            STAGE 7",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1005,8 +1005,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "{clr}　　　　金星へ",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}            To Venus",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1024,8 +1024,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "奈月と雪菜のレグルスはずいぶん燃料を消費したわね。{nl}エチュードが戻るまであと少しの{nl}辛抱よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki's and Yukina's Regulus{nl}units have burned a lot of fuel.{nl}Just hang on a little longer until{nl}the Etude gets back!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1043,8 +1043,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "とうとうここまで……{pause}{nl}金星まで来たんだ……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "We've finally made it...{pause}{nl}all the way to Venus...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1081,8 +1081,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{nl}……だれかが、あの星で呼んでいるような気がする……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}...I feel like somebody's calling{nl}me from that planet...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "あっ、奈月！{nl}ぬけがけは、許しませんわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! Natsuki!{nl}I will not have you{nl}stealing a march on me!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1119,8 +1119,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "雪菜！{nl}なんでついて来るのよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Yukina!{nl}What are you following me for!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1138,8 +1138,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "な、なに！？{nl}{pause}{pause}しまった……！{pause}{nl}レグルスの燃料切れだ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-what!?{nl}{pause}{pause}Oh no...!{pause}{nl}The Regulus is out of fuel!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1157,8 +1157,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "あ、あの子たち！{nl}追うわよ！　美月！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Th-those two!{nl}After them, Mizuki!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1176,8 +1176,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "今回の任務は……{wait}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Your mission this time is...{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1195,8 +1195,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "この敵艦イーストンを破壊することよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...to destroy this enemy ship, the Easton!{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

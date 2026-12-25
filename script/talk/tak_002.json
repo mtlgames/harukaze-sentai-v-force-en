@@ -17,8 +17,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "新型機だっていうのに。{nl}わたしの力はこんなものなのか……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "And in a brand-new fighter, too.{nl}Is this really all I've got...?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "うそっ！{nl}レグルスがやられるなんて！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "No way!{nl}A Regulus, shot down!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "くっ……{nl}まだレグルスの性能を１００％{nl}活かしきれていないのね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh...!{nl}I'm still not getting the full{nl}100% out of the Regulus!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}この、わたくしがっ！{nl}落ちるには早すぎますわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}That I, of all people...!{nl}It is far too soon for me to fall!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "すまぬ！{nl}レグルスが帰艦するまで、{nl}持ちこたえられなかった！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry!{nl}We couldn't hold out until the{nl}Regulus team got back!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "管制室も、もうダメだわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The control room can't take any more!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ちっ！{nl}これ以上戦っても得はないね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Tch!{nl}There's nothing to gain by{nl}fighting any longer!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}来たな……！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}So, here they come...!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}さあ！{nl}アブリーブ２！{nl}あいつらを処分しなさい！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Now!{nl}Abreeve 2s!{nl}Dispose of them!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}{pause}うーむ……{pause}……{pause}……{pause}……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}{pause}Hmmmm...{pause}...{pause}...{pause}{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}奈月！{nl}変な顔をしてなにを考えているの？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Natsuki!{nl}What are you thinking about with that{nl}funny look on your face?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}あっ、雪菜……{wait}{clr}実はね、バスクキールの人たちは{nl}どうして地球を攻めてきたのかなー、なんて考えていたんだけど。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Oh, Yukina...{wait}{clr}Well, I was just wondering{nl}why the people of Baskiel{nl}came to attack the Earth.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}理由はともかく、わたくしたちが{nl}戦わなくては地球を守れませんわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Whatever their reasons, if we do not{nl}fight, the Earth cannot be protected!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}でも……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}But...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}これだから、葵のお嬢様は！{nl}敵は敵だと割り切らなくては、もっと強くなれませんわよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}This is what comes of being a{nl}sheltered Aoi girl! Unless you{nl}accept that an enemy is an enemy,{nl}you shall never grow stronger!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}むう……{nl}もっと強く……？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Mrrgh...{nl}Grow stronger...?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}ほら！{nl}じめじめした顔をしていないで、{nl}シャワーでも浴びればすっきり{nl}しますわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Come now!{nl}Enough of that gloomy face. A nice{nl}shower will clear your head!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}そ……そうだね、雪菜ありがと！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Y-yeah, you're right. Thanks, Yukina!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}？{wait}{clr}では、先に行っていますわよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Hm?{wait}{clr}Well then, I shall go on ahead!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}もっと強くなれか……{nl}むかし、お父さまも同じことを言っていたなぁ……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Grow stronger, huh...{nl}Father used to tell me the same thing...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}えりちゃん、その敵部隊とはあと{nl}どのくらいの時間で接触するの？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Eri-chan, how long until we make{nl}contact with that enemy unit?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}現在、シリウスも敵部隊に向けて進行しているから、あと５分もたたない{nl}うちに接触するわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The Sirius is heading straight for{nl}them too, so we'll make contact in{nl}less than five minutes!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "敵戦艦の情報をもっと教えて！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Tell me more about the{nl}enemy battleship!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}わかったわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Got it.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}これが今回の目標の戦艦よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}This is the battleship you're after!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}この敵戦艦が、いま地球に攻撃を{nl}仕掛けてきているバスクキール軍に{nl}指令を出しているらしいわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}It seems this ship is the one giving{nl}orders to the Baskiel forces attacking{nl}the Earth right now.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -511,8 +511,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}偵察部隊の情報だと、{nl}１、戦闘機の搭載機能を持っている{nl}２、装甲が厚い{nl}３、対空兵器が充実している{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}According to our scouts, it:{nl}1. can carry fighters,{nl}2. has thick armor,{nl}3. is loaded with anti-air weapons.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}と、３拍子そろっている……という{nl}報告を受けているわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}In other words... they say it's{nl}got the whole package!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -549,8 +549,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}十分手強いことが予想されるから、{nl}本当に気をつけてね！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}It's bound to be a really tough one, so{nl}please, please be careful!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,8 +568,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}了解っ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Roger that!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}これが今回の目標の戦艦よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}This is the battleship you're after!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}この敵戦艦が、いま地球に攻撃を{nl}仕掛けてきているバスクキール軍の{nl}司令塔になっているらしいわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}It seems this ship is the command{nl}center for the Baskiel forces attacking{nl}the Earth right now.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -625,8 +625,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}偵察部隊の情報だと、{nl}１、戦闘機の搭載機能を持っている{nl}２、装甲が厚い{nl}３、対空兵器が充実している{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}According to our scouts, it:{nl}1. can carry fighters,{nl}2. has thick armor,{nl}3. is loaded with anti-air weapons.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}と、３拍子そろっている……という{nl}報告を受けているわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}In other words... they say it's{nl}got the whole package!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -663,8 +663,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}前回の出撃には間に合わなかったけどレグルスには”オプション装備交換”機能もあるわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}It wasn't ready in time for your{nl}last sortie, but the Regulus can{nl}also swap 'Options'.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}武器の選択に続いてオプション選択をしてもらうわ。{nl}オプションは２つまでよ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}After choosing your weapons, you'll{nl}choose your Options.{nl}You can take up to two.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -701,8 +701,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}だれの機体の装備を変更しますか？",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Whose loadout do you want to change?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -720,8 +720,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "奈月 ﾚｸﾞﾙｽ{nl}美月 ﾚｸﾞﾙｽ{nl}華月 ﾚｸﾞﾙｽ",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki Regulus{nl}Mizuki Regulus{nl}Kagetsu Regulus",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -739,8 +739,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}ふっ……{nl}出てきたわね……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Heh...{nl}So you've come out at last...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -758,8 +758,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}いくわよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Here we go!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "      STAGE  3",
-   "en": "",
-   "status": "todo",
+   "en": "            STAGE 3",
+   "status": "done",
    "notes": ""
   },
   {
@@ -796,8 +796,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "{clr}　　　海上の攻防",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}         Clash at Sea",
+   "status": "done",
    "notes": ""
   },
   {
@@ -815,8 +815,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ステラ様、ライザー少尉から通信が{nl}入っています。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Stella-sama, incoming message from{nl}Lieutenant Raiser.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -834,8 +834,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "なに？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "What is it?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ステラ少将、ギモス閣下からの伝言を伝えます。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "General Stella, I have a message from{nl}His Excellency General Gimos.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -872,8 +872,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ギモスから……？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "From Gimos...?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "地球から撤収せよ、とのことです。{nl}通信を終わります。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "You are to withdraw from the Earth.{nl}That is all. Raiser out.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -910,8 +910,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ばかな！{nl}地球を占領する前に引き返せと、{nl}いうのかい？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Ridiculous!{nl}He's telling me to turn back before I've{nl}taken the Earth?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -929,8 +929,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ブルーマリンズの諸君！{nl}借りを返しに来たぞ！",
-   "en": "",
-   "status": "todo",
+   "en": "Blue Marines!{nl}We're here to pay you back!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -967,8 +967,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "敵は撤退しようとしているわ。{nl}深追いはだめよ、帰艦して！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The enemy's trying to withdraw.{nl}Don't chase them too{nl}far. Come on back!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -986,8 +986,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "今回の任務は……{wait}{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Your mission this time is...{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1005,8 +1005,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "この敵艦ゾワイトンを沈めることよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...to sink this enemy ship, the Zowaiton!{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

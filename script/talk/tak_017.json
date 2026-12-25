@@ -17,8 +17,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "      STAGE  ",
-   "en": "",
-   "status": "todo",
+   "en": "           STAGE ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_prestage",
    "max": 0,
    "jp": "{clr}このステージのオープニングを見ますか？{nl}　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Watch the opening of this stage?{nl}       ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_choice",
    "max": 0,
    "jp": "オープニングを見る{nl}出撃直前から始める",
-   "en": "",
-   "status": "todo",
+   "en": "Watch the opening{nl}Start just before the sortie",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_choice",
    "max": 0,
    "jp": "ここまでのゲームの進行を記録する{nl}もう一度、作戦の説明を受ける{nl}機体の装備を変更する{nl}出撃する",
-   "en": "",
-   "status": "todo",
+   "en": "Save your progress{nl}Hear the briefing again{nl}Change unit loadouts{nl}Move out",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   }
  ]

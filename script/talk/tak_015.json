@@ -17,8 +17,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{cA}○{cF}ボタンを押してください",
-   "en": "",
-   "status": "todo",
+   "en": "Press the {cA}○{cF} button",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "　{cE}はるかぜ戦隊　Ｖフォース{cF}",
-   "en": "",
-   "status": "todo",
+   "en": " {cE}Harukaze Sentai V-Force{cF}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　９６年１１月１５日　発売予定！",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} On sale November 15, 1996!",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　ＣＤ３枚組　価格５８００円（税別）",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} 3 CDs, 5,800 yen (plus tax)",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{clr}こんにちは。{nl}海軍ブルーマリンズ管制官の{nl}吉崎えり子です。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Hello there.{nl}I'm Eriko Yoshizaki, control operator of{nl}the navy's Blue Marines.{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{clr}今回はＶフォース特別お試し版{nl}と、いうことでステージ２が{nl}プレイできます。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}This is a special V-Force trial version,{nl}so you get to play Stage 2.{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{clr}わたしがレグルスのパイロット、{nl}主人公の奈月だよん。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}And I'm Natsuki, Regulus pilot and the{nl}hero of the story!{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{clr}レグルスのどれかが敵にやられると、{nl}ゲームオーバーです。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}If the enemy takes out any one of the{nl}Regulus units, it's game over.{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{clr}敵が来たようね！{nl}出るわよ！　奈月！　美月！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Looks like the enemy's here!{nl}Let's go, Natsuki! Mizuki!{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{clr}細かい作戦の説明をするわね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Let me go over the details{nl}of the operation.{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{clr}敵機と交戦中の第５８飛行隊の援護をすること、そして彼らと協力して……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}You're to support the 58th Squadron,{nl}which is fighting the enemy right now,{nl}and work together with them to...{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "この敵戦艦、Ｄ・スレンジャーを破壊するのよ。{nl}この敵は戦艦型だから、対艦攻撃力の高い兵器が有効だわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...destroy this enemy{nl}battleship, the D. Slenger.{nl}It's a battleship type, so weapons with{nl}high anti-ship power will work best.{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "奈月、{cC}対艦{cF}ってわかっているか？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki, you do know what{nl}{cC}anti-ship{cF} means, right?{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "もう！　ばかにしないで！{nl}そのくらい、知っているよ！{wait}{clr}地上の敵を攻撃するのが対地で、飛行している敵を攻撃するのが対空。{nl}でもって……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey! Don't make fun of me!{nl}I know that much!{wait}{clr}Attacking enemies on the ground is{nl}anti-ground, and attacking enemies in{nl}the air is anti-air.{nl}And then...{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "”戦艦を攻撃”するのが対艦でしょ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "'Attacking battleships' is anti-ship!{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "うんうん、わかっているな。{nl}ならばよし！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Yup, yup, you've got it.{nl}You pass!{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "あなたたちが今回搭乗するレグルスは搭載する武器の選択がパイロットに{nl}任されているの。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "On the Regulus you'll be flying this{nl}time, it's up to the pilot to choose{nl}which weapons to carry.{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{clr}だから慎重に武器を選ばないと、{nl}たいへんなことになるわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}So if you don't choose your weapons{nl}carefully, you'll be in big trouble!{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "だいじょうぶ、まかせて！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "No problem. Leave it to me!{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "搭載武器は３つまでよ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "You can carry up to three weapons.{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "もう一度、作戦の説明を受ける{nl}機体の装備を変更する{nl}出撃する",
-   "en": "",
-   "status": "todo",
+   "en": "Hear the briefing again{nl}Change unit loadouts{nl}Move out",
+   "status": "done",
    "notes": "retail preview/demo script; choice list separated by {nl}"
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "地上の増援部隊だわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Enemy ground reinforcements!{wait}",
+   "status": "done",
    "notes": "retail preview/demo script"
   }
  ]

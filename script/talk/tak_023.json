@@ -17,8 +17,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}葵　華月（あおい　かげつ）准尉{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Warrant Officer Kagetsu Aoi{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}海軍訓練部隊ブルー・マリンズの訓練生。{nl}奈月の姉。葵財閥会長の長女。{nl}判断力に優れ機転が利く。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}A trainee in the Blue Marines, a navy training unit.{nl}Natsuki's older sister and the eldest daughter of the{nl}chairman of the Aoi Conglomerate.{wait}{clr}Has sound judgment and quick wits.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}１１月３日生まれ／２０歳（女子大生）{nl}身長１６５ｃｍ／体重４７ｋｇ{nl}好きな色・黒{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Born November 3. Age 20 (university student){nl}Height 165 cm. Weight 47 kg{nl}Favorite color: black{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}葵　月影（あおい　げつえい）{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Getsuei Aoi{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}奈月たち三姉妹の父親。{nl}海軍のスポンサーである葵財閥の会長。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Father of Natsuki and her two sisters.{nl}Chairman of the Aoi Conglomerate,{nl}a sponsor of the navy.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}金星人が移民に使った巨大戦艦を改修して{nl}Ｖフォース艦隊を建造、ＺＡＸ艦隊の援護をする。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Refitted the giant battleship the people of Venus used{nl}to migrate, built the V-Force fleet around it, and{nl}comes to the aid of the ZAX fleet.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}葵　奈月（あおい　なつき）三曹{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Petty Officer 3rd Class Natsuki Aoi{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}海軍訓練部隊ブルー・マリンズの訓練生。{nl}葵財閥会長の三女。{nl}細かいことにはこだわらない、おおらかな性格。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}A trainee in the Blue Marines, a navy training unit.{nl}Third daughter of the chairman of{nl}the Aoi Conglomerate.{wait}{clr}Easygoing, never one to sweat the small stuff.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}幼い頃から夢の中でイクトなる存在と接していた。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Since she was little, she has met a being{nl}named Ikuto in her dreams.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}プレートを通して、イクトを目覚めさせる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Awakens Ikuto through the plate.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}５月５日生まれ／１５歳（中学３年生）{nl}身長１５３ｃｍ／体重４５ｋｇ{nl}好きな色・パステル系全般{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Born May 5. Age 15 (third-year middle schooler){nl}Height 153 cm. Weight 45 kg{nl}Favorite color: any pastel{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}葵　美月（あおい　みづき）曹長{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Chief Petty Officer Mizuki Aoi{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}海軍訓練部隊ブルー・マリンズの訓練生。{nl}奈月の姉。葵財閥会長の次女。{nl}情熱家ながら冷めるのも早く、まわりをかき回す。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}A trainee in the Blue Marines, a navy training unit.{nl}Natsuki's older sister and the second daughter of the{nl}chairman of the Aoi Conglomerate.{wait}{clr}Quick to catch fire and just as quick to cool off, she{nl}runs everyone around her ragged.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}８月１５日生まれ／１７歳（高校３年生）{nl}身長１６０ｃｍ／体重４８ｋｇ{nl}好きな色・暖色系{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Born August 15. Age 17 (third-year high schooler){nl}Height 160 cm. Weight 48 kg{nl}Favorite color: warm colors{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}芦川　優一（あしかわ　ゆういち）{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Yuichi Ashikawa{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}ＶＲＳの隊員。{nl}戦闘慣れしているが、お調子者。{nl}日咲二尉とは、士官学校の同期。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}A member of the VRS. Battle-hardened, but a clown.{nl}Was in the same officer academy{nl}class as Lieutenant Hizaki.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}クールな日咲とは対象的に、見た目二枚目だが、{nl}やっていることは三枚目。{nl}空陸両方の操縦が出来る器用さを合わせ持つ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}In contrast to the cool Hizaki, he has the looks of a{nl}leading man and the antics of a comic sidekick. Skilled{nl}enough to handle both aircraft and ground vehicles.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}男には頼られるが、女性士官には無視されている。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Men look up to him, but the female officers ignore him.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}イクト{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Ikuto{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}王妃フレイアの息子。{nl}金星の遺跡で眠っていたが、奈月の夢に現れる。{nl}バスクキール帝国の祖先を打ち破った最終兵器。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Son of Queen Freya. Asleep in the ruins of Venus, he{nl}appears in Natsuki's dreams. The ultimate weapon that{nl}defeated the ancestors of the Baskiel Empire.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}プレートを通し奈月の危機を知り、救援にくる。{nl}ラビス（雪菜）の兄、イクトの脳を用いた生体兵器。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Learns through the plate that Natsuki is in danger,{nl}and comes to her rescue. A bioweapon built around the{nl}brain of Ikuto, older brother of Labis (Yukina).{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}しかしモラレイの精神波に操られる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}But he falls under the control of{nl}Moralei's psychic waves.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}板橋　和己（いたばし　かずみ）一佐{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Captain Kazumi Itabashi{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}旗艦ランド・ホースの艦長。{nl}ストレートに物事を解釈・表現するので戦略家としては不向き。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Captain of the flagship Land Horse. Takes everything{nl}at face value and says exactly what he means, so he{nl}isn't cut out to be a strategist.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}階級は同じだが、旗艦アキヅキ艦長・村尾の部下。{nl}昨年、念願の長女が誕生したが、まだ会ったことが{nl}ない。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Holds the same rank as Murao, captain of the flagship{nl}Akizuki, but serves under him. Last year his wish for a{nl}daughter came true, but he has yet to meet her.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}艦長室には、地球へ帰還したときに渡すプレゼントが貯められている愛妻家。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}A devoted husband whose cabin is filling up with{nl}presents to bring home to Earth.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -511,8 +511,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}織田　雪菜（おだ　ゆきな）三曹{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Petty Officer 3rd Class Yukina Oda{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}海軍訓練部隊ブルー・マリンズの訓練生。{nl}織田電器産業会長の孫娘（養女）。{nl}プライドが高く、目立ちたがり屋の新し物好き。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}A trainee in the Blue Marines, a navy training unit.{nl}Adopted granddaughter of the{nl}chairman of Oda Electric.{wait}{clr}Proud, loves the limelight, and always{nl}wants the newest thing.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -549,8 +549,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}中学校では奈月と同じクラスである。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}In the same class as Natsuki at middle school.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,8 +568,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}実は、地球に脱出したエル・ドラルの王女ラビス。{nl}宇宙船の残骸から冷凍睡眠状態で発見された。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}In truth, she is Labis, the princess of El Doral, who{nl}escaped to Earth. She was found in cold sleep in the{nl}wreckage of a spaceship.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}３月３日生まれ／１５歳（中学３年生）{nl}身長１５４ｃｍ／体重４３ｋｇ{nl}好きな色・ピンク{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Born March 3. Age 15 (third-year middle schooler){nl}Height 154 cm. Weight 43 kg{nl}Favorite color: pink{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "ガイチ・カスバ上級少将{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Senior Major General Gaichi Kasuba{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -625,8 +625,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}帝聖モラレイの息子。{nl}王子としての扱いは受けず、身を軍に置いている。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Son of Holy Emperor Moralei. He is not treated as a{nl}prince and has made the military his home.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}金星の遺跡の制圧と前線基地建設のため、{nl}４軍強行機動艦隊ジャライアを率いる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Commands Jalaia, the 4th Army's mobile{nl}assault fleet, in order to seize the ruins of{nl}Venus and build a forward base.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -663,8 +663,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}搭乗艦は旗艦エグザース・ラーズ級。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}His flagship is of the Exars Lars class.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}作戦に疑問を抱き、ＺＡＸ艦隊と共同戦線を張る。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Comes to doubt the operation and joins{nl}forces with the ZAX fleet.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -701,8 +701,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "ギモス・フォルン中将{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Lieutenant General Gimos Forn{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -720,8 +720,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}第１軍精鋭部隊・重機甲艦隊ゼイドックの司令官。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Commander of Zeidoc, the 1st Army's{nl}elite heavy armored fleet.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,8 +739,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}搭乗艦は旗艦スミカガ級。{nl}金星に前線基地を築き、月面基地を攻撃する。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}His flagship is of the Sumikaga class. Sets up a{nl}forward base on Venus and attacks the Moon base.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -758,8 +758,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}武人として、ＺＡＸ艦隊に総攻撃をかける。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}A warrior to the core, he launches an{nl}all-out attack on the ZAX fleet.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "ゲイブ・ルーマン元帥{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Marshal Gabe Ruman{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -796,8 +796,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}４元帥に指令を下す総合司令官。{nl}モラレイに次ぐ権力を持っている。{nl}機動要塞ガスクにて待機。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Supreme commander who gives the Four Marshals their{nl}orders. Second only to Moralei in power. Stands by in{nl}the mobile fortress Gask.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -815,8 +815,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "ゲルーヌ・ヘレンズ元帥{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Marshal Gerune Helens{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -834,8 +834,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}４元帥のひとり。第２軍を率いる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}One of the Four Marshals. Leads the 2nd Army.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}搭乗艦は旗艦エグザース・ラーズ級ザンバ。{nl}浮遊要塞ガスクの護衛艦隊に参加。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Her flagship is the Zamba, of the Exars Lars class.{nl}Joins the fleet that guards the floating fortress Gask.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -872,8 +872,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}しかし、勝ち目がなくなると、本星に引き上げる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}But once there is no hope of winning, she{nl}pulls back to the home world.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "ザイ・セミックス元帥{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Marshal Zai Semix{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -910,8 +910,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}４元帥のひとり。第４軍を率いる。{nl}本星ナイローゼにて待機。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}One of the Four Marshals. Leads the 4th Army.{nl}Stands by on the home world, Nairose.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -929,8 +929,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}出生について、データがプロテクトされているので、誰も知らない秘密の多い人物。{nl}４人の元帥の中では、戦歴は優秀である。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The data on his birth is protected, so no one knows it:{nl}a man of many secrets. His war record is outstanding{nl}among the Four Marshals.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -948,8 +948,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}自分のクローンであるモラレイを、影で操る黒幕。{nl}今回の実戦データをもとに、生体兵器モラレイを{nl}量産して銀河系統一を目指す。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The mastermind who pulls the strings{nl}of Moralei, his own clone.{wait}{clr}Plans to use the combat data from this{nl}war to mass-produce the bioweapon{nl}Moralei and unify the galaxy.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -967,8 +967,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "佐々木　芳樹（ささき　よしき）二佐{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Commander Yoshiki Sasaki{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -986,8 +986,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}ブルー・マリンズの空母シリウス級の艦長。{nl}訓練生たちをわが子のように思っている。{nl}三姉妹にレグルス搭乗を命じる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Captain of the Blue Marines' carrier Sirius. Thinks of{nl}the trainees as his own children. Orders the three{nl}sisters to pilot the Regulus.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1005,8 +1005,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "柴　英二（しば　えいじ）将補{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Rear Admiral Eiji Shiba{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1024,8 +1024,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}月面基地司令。{nl}三姉妹にＺＡＸ艦隊への転属を命じる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Commander of the Moon base.{nl}Orders the three sisters to transfer to the ZAX fleet.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1043,8 +1043,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "ステラ・グラス少将{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Major General Stella Glass{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}第１軍の女性指揮官。{nl}搭乗艦は駆逐艦ゾワイトン。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}A female commander of the 1st Army.{nl}Her ship is the destroyer Zowaiton.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1081,8 +1081,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}地球の防衛ラインを突破。{nl}連邦軍が次第に熟達してきたことに気付き、後退。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Breaks through Earth's defense line. Falls{nl}back when she notices the Federation{nl}forces growing more skilled.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "ダイン・アンザス大佐{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Colonel Dain Anzas{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1119,8 +1119,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}第１軍ゼイドックの士官。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}An officer of the 1st Army's Zeidoc.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1138,8 +1138,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}搭乗艦は巡洋艦ハーシバル。{nl}奈月と雪菜の抜けたＺＡＸ艦隊を襲う。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}His ship is the cruiser Harcival.{nl}Attacks the ZAX fleet while{nl}Natsuki and Yukina are away.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1157,8 +1157,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "ツルギ・ドッグレス大尉{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Captain Tsurugi Dogless{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1176,8 +1176,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}ガイチ配下の精鋭部隊を率いる指揮官。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Commander of an elite unit under Gaichi.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1195,8 +1195,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}搭乗艦は巡洋艦イーストン。{nl}金星に接近してきたＺＡＸ艦隊を迎え撃つ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}His ship is the cruiser Easton.{nl}Intercepts the ZAX fleet as it closes in on Venus.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1214,8 +1214,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "ティーニー・キシン少佐{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Major Teeny Kissin{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1233,8 +1233,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}ガイチ配下の女性士官。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}A female officer under Gaichi.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1252,8 +1252,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}ガイチに金星の遺跡の調査を命じられる。{nl}ガイチとともにエグザース・ラーズに搭乗。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Ordered by Gaichi to investigate the ruins on Venus.{nl}Serves with Gaichi aboard the Exars Lars.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1271,8 +1271,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "中本　数魔（なかもと　かずま）将補{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Rear Admiral Kazuma Nakamoto{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1290,8 +1290,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}巨大複合企業グラスターズの総帥。{nl}自社で設計した戦闘母艦エチュード２に搭乗。{nl}冷静沈着で正確な判断を下す。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}President of the giant conglomerate Grastars. Sails on{nl}the Etude 2, a battle carrier designed by his own{nl}company. Cool and composed, with precise judgment.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,8 +1309,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "日咲　和泉（ひざき　いずみ）二尉{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "First Lieutenant Izumi Hizaki{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1328,8 +1328,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}ＶＲＳ航空師団団長。{nl}奈月や雪菜を子ども扱いしている。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Commander of the VRS Air Division.{nl}Treats Natsuki and Yukina like children.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1347,8 +1347,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}代々パイロットの家系に生まれ、物心ついた頃には{nl}すでにコックピットに座っていた。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Born into a long line of pilots, he was{nl}already sitting in a cockpit by the time he{nl}was old enough to remember.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1366,8 +1366,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}士官学校卒業後、親の推薦を蹴って激戦地を転戦するＺＡＸのエース的存在。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}After the officer academy, he turned down his{nl}parents' recommendation and went from one fierce{nl}battlefield to the next. The ace of ZAX.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1385,8 +1385,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}他人に感情を出さないが、猫好きなので飼っている{nl}愛猫バジャーには、心を開く。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Doesn't show his feelings to others, but he loves cats,{nl}and opens his heart to his own beloved cat, Badger.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1404,8 +1404,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "フォッカス・トリノ元帥{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Marshal Fokkas Torino{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1423,8 +1423,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}４元帥のひとり。第３軍を率いる。{nl}格闘技にかけては、軍内一の人物。{nl}白兵戦をもっとも得意とする。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}One of the Four Marshals. Leads the 3rd Army.{nl}The finest martial artist in the military. Hand-to-hand{nl}combat is his greatest strength.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1442,8 +1442,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}ザイ元帥を快く思わない一人。{nl}水面下でザイの情報を探り出そうとしているが、{nl}なかなかうまくいかない。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}One of those who think little of Marshal Zai. Has been{nl}trying to dig up information on Zai behind the scenes,{nl}but with little success.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1461,8 +1461,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}そのため、２軍ゲルーヌ元帥直属の潜入情報部{nl}カーラッシュに協力を要請中。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}For that reason, he is asking for help from{nl}Kalash, the infiltration and intelligence unit under{nl}Marshal Gerune of the 2nd Army.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1480,8 +1480,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}搭乗艦は旗艦Ｄ・ドッグ。{nl}モラレイの護衛艦隊に参加。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}His ship is the flagship D. Dock.{nl}Joins the fleet that guards Moralei.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1499,8 +1499,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "フレイア{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Freya{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1518,8 +1518,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}古代金星文明のエル・ドラルの王妃。{nl}モラレイ・オイスターの姉である。{nl}イクト王子とラビス王女の母親。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Queen of El Doral, the ancient civilization of{nl}Venus. Older sister of Moralei Oyster. Mother of{nl}Prince Ikuto and Princess Labis.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1537,8 +1537,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "ミブ・ベレット元帥{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Marshal Mibu Bellett{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1556,8 +1556,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}４元帥のひとり。元帥の中では最年少。{nl}第１軍を束ねているが、２軍からの信望も厚い。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}One of the Four Marshals, and the youngest.{nl}Commands the 1st Army, but is deeply{nl}trusted by the 2nd as well.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1575,8 +1575,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}幼少の頃にザイと出会い、軍人として育成された戦闘マシーン。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}A fighting machine who met Zai in early childhood and{nl}was raised as a soldier.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1594,8 +1594,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}小型機の操縦については、バスクキールの中では右に出るものがいない。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}No one in Baskiel can match Mibu's{nl}skill in piloting small craft.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1613,8 +1613,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "モラレイ・オイスター{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Moralei Oyster{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1632,8 +1632,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}現バスクキール帝国軍の皇帝であり最高司令官。{nl}２０００年前の戦争に執着し、身体を機械化して{nl}現在まで生き延びている。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The current emperor of Baskiel and supreme{nl}commander of its forces.{wait}{clr}Obsessed with the war of 2,000 years ago, he{nl}mechanized his body and has lived on to this day.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1651,8 +1651,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}王妃フレイアの実弟であり、ガイチの父親でもある。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Younger brother of Queen Freya, and father of Gaichi.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1670,8 +1670,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}精神波を同調させてイクトを操る。{nl}実は、ザイ元帥のクローンの生体兵器である。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Controls Ikuto by synchronizing their psychic waves.{nl}In truth, he is a bioweapon cloned from Marshal Zai.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1689,8 +1689,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "吉崎　えり子（よしざき　えりこ）一曹{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Petty Officer 1st Class Eriko Yoshizaki{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1708,8 +1708,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}海軍訓練部隊ブルー・マリンズの訓練生。{nl}司令センターの航空管制官。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}A trainee in the Blue Marines, a navy training unit.{nl}Air traffic controller at the command center.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1727,8 +1727,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}美月がよく気にかけている妹分。{nl}直感が鋭く、正規要員よりも頼りになる。{nl}奈月からの信頼度は抜群。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Like a little sister to Mizuki, who always looks out for{nl}her. Has sharp instincts and is more dependable than{nl}the regular staff. Natsuki trusts her completely.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1746,8 +1746,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}１７歳（高校２年生）{nl}身長１６１ｃｍ／体重４４ｋｇ{nl}好きな色・白{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Age 17 (second-year high schooler){nl}Height 161 cm. Weight 44 kg{nl}Favorite color: white{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1765,8 +1765,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "ライザー・ハザート少尉{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Second Lieutenant Raiser Hazart{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1784,8 +1784,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}第１軍の女性士官。{nl}あまり戦闘経験のない士官ではあるが、{nl}シミュレーション戦闘では優秀であった。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}A female officer of the 1st Army. Doesn't{nl}have much combat experience, but she{nl}excelled in simulated battles.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1803,8 +1803,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}第２軍ゲルーヌの配下であったが、不信な動きをする{nl}ミブに疑惑を抱き潜入を命じられる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}She served under Gerune of the 2nd Army, who{nl}grew suspicious of Mibu's strange behavior and{nl}ordered her to infiltrate the 1st.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1822,8 +1822,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}搭乗艦は護衛艦ゼイニオス。{nl}ＶＲＳ基地を攻める。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Her ship is the escort Zeinios.{nl}Attacks the VRS base.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1841,8 +1841,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "リダイア・ドゥイトナー少尉{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Second Lieutenant Lydia Duitner{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1860,8 +1860,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}ガイチの忠実な女性副官。{nl}元情報士官で、情報通。{nl}ガイチとともにエグザース・ラーズに搭乗。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Gaichi's faithful adjutant. A former{nl}intelligence officer, and well informed. Serves{nl}with Gaichi aboard the Exars Lars.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1879,8 +1879,8 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}傭兵時代のガイチに命を助けられたことがある。{nl}第２軍所属であったが、４軍への転属願いを出し、{nl}ガイチの副官となる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Gaichi saved her life in his mercenary days. She{nl}belonged to the 2nd Army, but asked to be transferred{nl}to the 4th and became Gaichi's adjutant.{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

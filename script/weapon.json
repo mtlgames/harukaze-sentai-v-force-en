@@ -25,8 +25,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾀﾝｸｷﾗｰ",
-   "en": "",
-   "status": "todo",
+   "en": "Tank Killer",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -38,8 +38,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾀﾝｸｷﾗｰ2",
-   "en": "",
-   "status": "todo",
+   "en": "Tank Killer 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -51,8 +51,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾃﾞｽﾄﾛｲﾔｰ",
-   "en": "",
-   "status": "todo",
+   "en": "Destroyer",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -64,8 +64,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾃﾞｽﾄﾛｲﾔｰ2",
-   "en": "",
-   "status": "todo",
+   "en": "Destroyer 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -77,8 +77,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ZAXﾆｰﾄﾞﾙ",
-   "en": "",
-   "status": "todo",
+   "en": "ZAX Needle",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -90,8 +90,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "RGｶﾞﾄﾘﾝｸﾞ",
-   "en": "",
-   "status": "todo",
+   "en": "RG Gatling",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -103,8 +103,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ZTﾚｲﾋﾟｱ",
-   "en": "",
-   "status": "todo",
+   "en": "ZT Rapier",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -116,8 +116,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "RBﾛｰﾗｰ",
-   "en": "",
-   "status": "todo",
+   "en": "RB Roller",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -129,8 +129,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｴﾚﾝｿｰﾄﾞ",
-   "en": "",
-   "status": "todo",
+   "en": "Ellen Sword",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -142,8 +142,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｴﾚﾝｿｰﾄﾞ2",
-   "en": "",
-   "status": "todo",
+   "en": "Ellen Sword 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -155,8 +155,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｼｰｳｽ",
-   "en": "",
-   "status": "todo",
+   "en": "Seaus",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -168,8 +168,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｽﾍﾟｰｽｼｰｳｽ",
-   "en": "",
-   "status": "todo",
+   "en": "Space Seaus",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -181,8 +181,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｼｰｳｽ･DX",
-   "en": "",
-   "status": "todo",
+   "en": "Seaus DX",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -194,8 +194,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｱｵｲ22ｼｷ",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Type 22",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -207,8 +207,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｱｵｲ23ｼｷ",
-   "en": "",
-   "status": "todo",
+   "en": "Aoi Type 23",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -220,8 +220,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｽﾌﾟﾗｯｼｭ",
-   "en": "",
-   "status": "todo",
+   "en": "Splash",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -233,8 +233,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｽﾌﾟﾗｯｼｭ2",
-   "en": "",
-   "status": "todo",
+   "en": "Splash 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -246,8 +246,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾊﾝﾏｰﾐｻｲﾙ",
-   "en": "",
-   "status": "todo",
+   "en": "Hammer Missile",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -259,8 +259,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾌﾟﾛﾄﾊﾝﾏｰ",
-   "en": "",
-   "status": "todo",
+   "en": "Proto Hammer",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -272,8 +272,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾊｲﾊﾟｰﾊﾝﾏ",
-   "en": "",
-   "status": "todo",
+   "en": "Hyper Hammer",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -285,8 +285,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾌｧｲﾅﾙﾊﾝﾏ",
-   "en": "",
-   "status": "todo",
+   "en": "Final Hammer",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -298,8 +298,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾑﾗｸﾓ",
-   "en": "",
-   "status": "todo",
+   "en": "Murakumo",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -311,8 +311,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾑﾗｸﾓ2",
-   "en": "",
-   "status": "todo",
+   "en": "Murakumo 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -324,8 +324,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾑﾗｸﾓ3",
-   "en": "",
-   "status": "todo",
+   "en": "Murakumo 3",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -337,8 +337,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾊﾔﾃ4ｺﾞｳ",
-   "en": "",
-   "status": "todo",
+   "en": "Hayate No.4",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -350,8 +350,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｶｽﾐ7ｺﾞｳ",
-   "en": "",
-   "status": "todo",
+   "en": "Kasumi No.7",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -363,8 +363,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾌｳﾏ8ｺﾞｳ",
-   "en": "",
-   "status": "todo",
+   "en": "Fuma No.8",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -376,8 +376,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｹﾞｯｺｳ14ｺﾞｳ",
-   "en": "",
-   "status": "todo",
+   "en": "Gekko No.14",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -389,8 +389,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｽｳｫｰﾑ",
-   "en": "",
-   "status": "todo",
+   "en": "Swarm",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -402,8 +402,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾒｶﾞ･ｽｳｫｰﾑ",
-   "en": "",
-   "status": "todo",
+   "en": "Mega Swarm",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -415,8 +415,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｷﾞｶﾞ･ｽｳｫｰﾑ",
-   "en": "",
-   "status": "todo",
+   "en": "Giga Swarm",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -428,8 +428,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾃﾞｨｻｲﾄﾞ",
-   "en": "",
-   "status": "todo",
+   "en": "Decide",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -441,8 +441,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾃﾞｨｻｲﾀﾞｰ",
-   "en": "",
-   "status": "todo",
+   "en": "Decider",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -454,8 +454,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾊｲﾃﾞｨｻｲﾄﾞ3",
-   "en": "",
-   "status": "todo",
+   "en": "Hi-Decide 3",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -467,8 +467,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾊｲﾃﾞｨｻｲﾄﾞS",
-   "en": "",
-   "status": "todo",
+   "en": "Hi-Decide S",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -480,8 +480,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｻｸﾉｽ",
-   "en": "",
-   "status": "todo",
+   "en": "Saknos",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -493,8 +493,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｻｸﾉｽ2",
-   "en": "",
-   "status": "todo",
+   "en": "Saknos 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -506,8 +506,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｻｸﾉｽ3",
-   "en": "",
-   "status": "todo",
+   "en": "Saknos 3",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -519,8 +519,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "GGRｻﾝﾀﾞｰ",
-   "en": "",
-   "status": "todo",
+   "en": "GGR Thunder",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -532,8 +532,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "GGRｻﾝﾀﾞｰ2",
-   "en": "",
-   "status": "todo",
+   "en": "GGR Thunder II",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -545,8 +545,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "GGRﾒｲｽ",
-   "en": "",
-   "status": "todo",
+   "en": "GGR Mace",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -558,8 +558,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "235ﾒｲｻｰ",
-   "en": "",
-   "status": "todo",
+   "en": "235 Maser",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -571,8 +571,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "256ﾒｰﾌｧｰ",
-   "en": "",
-   "status": "todo",
+   "en": "256 Mafer",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -584,8 +584,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾌｫﾄﾝﾊﾞｽﾀｰ",
-   "en": "",
-   "status": "todo",
+   "en": "Photon Buster",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -597,8 +597,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾙｲﾄﾝﾊﾞｽﾀｰ",
-   "en": "",
-   "status": "todo",
+   "en": "Luiton Buster",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -610,8 +610,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾑｼﾞｮﾙﾆﾙ",
-   "en": "",
-   "status": "todo",
+   "en": "Mjolnir",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -623,8 +623,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾓﾙｶﾞﾝ･ｱｲ",
-   "en": "",
-   "status": "todo",
+   "en": "Morgan Eye",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -636,8 +636,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "P･ﾛﾝｷﾞﾇｽ",
-   "en": "",
-   "status": "todo",
+   "en": "P. Longinus",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -649,8 +649,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｳﾞｨｳﾞｪｲｽ",
-   "en": "",
-   "status": "todo",
+   "en": "Vivace",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -662,8 +662,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "A2ﾊﾞｰｸ",
-   "en": "",
-   "status": "todo",
+   "en": "A2 Burk",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -675,8 +675,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾊﾞｽｸﾊﾞｰｸ",
-   "en": "",
-   "status": "todo",
+   "en": "Bask Burk",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -688,8 +688,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾊﾞｽｸﾊﾞｰｸ2",
-   "en": "",
-   "status": "todo",
+   "en": "Bask Burk 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -701,8 +701,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾊﾞｽｸﾊﾞｰｸ3",
-   "en": "",
-   "status": "todo",
+   "en": "Bask Burk 3",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -714,8 +714,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｻﾞﾝﾃﾞｨｯﾄ",
-   "en": "",
-   "status": "todo",
+   "en": "Zandit",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -727,8 +727,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｻﾞﾝﾃﾞｨｯﾄ2",
-   "en": "",
-   "status": "todo",
+   "en": "Zandit 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -740,8 +740,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｶﾞﾝｶﾞﾅｰ",
-   "en": "",
-   "status": "todo",
+   "en": "Gun Gunner",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -753,8 +753,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｶﾞﾝｶﾞﾅｰ2",
-   "en": "",
-   "status": "todo",
+   "en": "Gun Gunner 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -766,8 +766,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｶﾞﾝｶﾞﾅｰ3",
-   "en": "",
-   "status": "todo",
+   "en": "Gun Gunner 3",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -779,8 +779,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｱﾙﾄﾑ",
-   "en": "",
-   "status": "todo",
+   "en": "Artom",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -792,8 +792,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｱﾙﾄﾑ2",
-   "en": "",
-   "status": "todo",
+   "en": "Artom 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -805,8 +805,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｴﾃﾞﾙ･ﾃﾞﾗ",
-   "en": "",
-   "status": "todo",
+   "en": "Edel Dela",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -818,8 +818,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｴﾃﾞﾙ･ﾃﾞﾗ2",
-   "en": "",
-   "status": "todo",
+   "en": "Edel Dela 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -831,8 +831,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｸﾞﾘｱ618ｶﾞﾀ",
-   "en": "",
-   "status": "todo",
+   "en": "Glia Type 618",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -844,8 +844,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｸﾞﾘｱ619ｶﾞﾀ",
-   "en": "",
-   "status": "todo",
+   "en": "Glia Type 619",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -857,8 +857,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｸﾞﾘｱ620ｶﾞﾀ",
-   "en": "",
-   "status": "todo",
+   "en": "Glia Type 620",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -870,8 +870,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｴﾃﾞﾙ･ﾅｲﾛｰｾﾞ",
-   "en": "",
-   "status": "todo",
+   "en": "Edel Nairose",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -883,8 +883,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾊｰﾁｪｯﾄ2",
-   "en": "",
-   "status": "todo",
+   "en": "Hatchet 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -896,8 +896,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾊｰﾁｪｯﾄ3",
-   "en": "",
-   "status": "todo",
+   "en": "Hatchet 3",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -909,8 +909,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｴﾃﾞﾙ･ﾘｸﾞ",
-   "en": "",
-   "status": "todo",
+   "en": "Edel Rig",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -922,8 +922,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｴﾃﾞﾙ･ﾘｸﾞ2",
-   "en": "",
-   "status": "todo",
+   "en": "Edel Rig 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -935,8 +935,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｴﾃﾞﾙ･ｶﾝﾀｽ",
-   "en": "",
-   "status": "todo",
+   "en": "Edel Cantus",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -948,8 +948,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｴﾃﾞﾙ･ｶﾝﾀｽ2",
-   "en": "",
-   "status": "todo",
+   "en": "Edel Cantus 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -961,8 +961,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "D･L･S",
-   "en": "",
-   "status": "todo",
+   "en": "D.L.S.",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -974,8 +974,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｴﾃﾞﾙ･ｱｽｶ",
-   "en": "",
-   "status": "todo",
+   "en": "Edel Asuka",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -987,8 +987,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｲｰ･ｱｽｶ",
-   "en": "",
-   "status": "todo",
+   "en": "E Asuka",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1000,8 +1000,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｴﾃﾞﾙ･ｱｽｶ3",
-   "en": "",
-   "status": "todo",
+   "en": "Edel Asuka 3",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1013,8 +1013,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾄﾞﾛｰｻﾞﾑ",
-   "en": "",
-   "status": "todo",
+   "en": "Drozam",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1026,8 +1026,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾄﾞﾛｰｻﾞﾑ2",
-   "en": "",
-   "status": "todo",
+   "en": "Drozam 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1039,8 +1039,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾄﾞﾛｰｻﾞﾑ3",
-   "en": "",
-   "status": "todo",
+   "en": "Drozam 3",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1052,8 +1052,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｳﾞｨﾛｳ･ﾊﾞｯｼｭ",
-   "en": "",
-   "status": "todo",
+   "en": "Virou Bash",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1065,8 +1065,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｳﾞｨﾛｳ･ﾊﾞｯｼｭ2",
-   "en": "",
-   "status": "todo",
+   "en": "Virou Bash 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1078,8 +1078,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｳﾞｨﾛｳ･ｳﾞｨﾚｲﾄﾞ",
-   "en": "",
-   "status": "todo",
+   "en": "Virou Blade",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1091,8 +1091,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾌｨ･ﾒﾙｰ",
-   "en": "",
-   "status": "todo",
+   "en": "Phi Mellow",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1104,8 +1104,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾌｨ･ﾒﾙｰ2",
-   "en": "",
-   "status": "todo",
+   "en": "Phi Mellow 2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1117,8 +1117,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｳｨｽﾄﾗｸﾞ",
-   "en": "",
-   "status": "todo",
+   "en": "Wistrag",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1130,8 +1130,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｲｰｽﾀｯﾌﾞ",
-   "en": "",
-   "status": "todo",
+   "en": "Eastab",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1143,8 +1143,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｱｸﾚｲﾄ･ﾋﾞｰﾑ",
-   "en": "",
-   "status": "todo",
+   "en": "Acrate Beam",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1156,8 +1156,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｱｸﾚｲﾄX",
-   "en": "",
-   "status": "todo",
+   "en": "Acrate X",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1169,8 +1169,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｱｸﾚｲﾄLV2",
-   "en": "",
-   "status": "todo",
+   "en": "Acrate LV2",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1182,8 +1182,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "時空砲",
-   "en": "",
-   "status": "todo",
+   "en": "Chrono Cannon",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1195,8 +1195,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ﾗｲﾊﾞｰﾌﾞﾚｰﾄﾞ",
-   "en": "",
-   "status": "todo",
+   "en": "Liber Blade",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1208,8 +1208,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "ｳﾞｨﾅｽｻﾝﾀﾞｰ",
-   "en": "",
-   "status": "todo",
+   "en": "Venus Thunder",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -1221,8 +1221,8 @@
    "box": "weapon_name",
    "max": 0,
    "jp": "時空砲",
-   "en": "",
-   "status": "todo",
+   "en": "Chrono Cannon",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   }
  ]

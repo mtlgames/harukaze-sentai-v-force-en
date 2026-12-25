@@ -17,8 +17,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "……宇宙戦がこんなに厳しいなんて！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...I never knew fighting in{nl}space was this tough!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "お願いレグルス！{nl}言うことを聞いて！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Please, Regulus!{nl}Do what I tell you!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "こんなことなら、宇宙戦の訓練を{nl}するべきだったわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "If I'd known, I would have trained for{nl}combat in space!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "地球の技術の結晶が負けるとは！{nl}これもまた、運命なのでしょうか？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "To think the crown jewel of Earth's{nl}technology would lose!{nl}Could this, too, be fate?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}よし、かかれ！{nl}いっせい攻撃だ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}All right, get them!{nl}Everyone attack at once!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}奈月、起きてる？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Natsuki, are you awake?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}うん？{nl}あ、えりちゃん、おはよう！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Hm?{nl}Oh, Eri-chan. Morning!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}どうしたの？{nl}朝早くから制服なんか着ちゃって？{nl}起床時間までまだ２時間もあるよ？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}What's up?{nl}Why are you in uniform so early in the{nl}morning? We don't have to get up for{nl}another two hours!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}レグルスの改造が終わったのよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}They've finished modifying the Regulus!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}え！？　もう！？{nl}じゃあ、レグルスの宇宙飛行テストが始まるんだね！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}What!? Already!?{nl}Then the Regulus is going to have its{nl}space flight test!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}それはまだちょっと先みたい。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}That's still a little way off, it seems.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}レグルスが大気圏を突破するための、何とかシステムってのが未調整だって言っていたわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}They said the something-or-other{nl}system the Regulus needs to leave the{nl}atmosphere hasn't been tuned yet.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}そうなんだ。{nl}ちょっと残念……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Oh, okay.{nl}That's kind of a letdown...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}でも、それまでに宇宙テストで使用{nl}する武器を選んで欲しいって！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}But they want you to pick the weapons{nl}for the space test before then!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}あ、それで呼びに来てくれたんだ！{nl}じゃ、わたしお姉ちゃんたちにも{nl}知らせてくるね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Oh, so that's why you came to get me!{nl}Okay, I'll go tell my sisters too!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}先に管制室で待っているわね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}I'll be waiting in the control room.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}よお！　えり子！{nl}レグルスの改造が終わったって？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Hey, Eriko!{nl}I hear they're done{nl}modifying the Regulus?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}そう。{nl}あなたたちの希望を取り入れてね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}That's right.{nl}With all your requests worked in.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}ごほん。{nl}あー、いいかな？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Ahem.{nl}Err, may I?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}あ、佐々木艦長！{nl}おはようございます。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Ah, Captain Sasaki!{nl}Good morning, sir.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}君たちに集まってもらったのは、{nl}レグルスの武器を選択してもらう{nl}ためだ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}I called you here to have you choose{nl}the weapons for the Regulus.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}それなら毎回出撃前に、状況に応じて行っていますが？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}We already do that before every sortie,{nl}to suit the situation. Is this different?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}うむ。{nl}実はレグルスの換装システムは、この空母シリウスと宇宙空母エチュード２にしか設備されていないのだ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Indeed.{nl}The fact is, only our carrier Sirius and{nl}the space carrier Etude 2 can swap a{nl}Regulus's loadout.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}エチュード２って、レグルスを開発{nl}した”グラスターズ”の戦艦でしょ？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The Etude 2 is the ship that{nl}belongs to Grastars, the ones who{nl}developed the Regulus, right?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}大気圏を突破し、敵と遭遇してから{nl}装備をかえることはできない。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Once you've left the atmosphere and{nl}run into the enemy, you cannot{nl}change your equipment.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}実戦に使うものとして、真剣に選択{nl}しろ、ということか。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}So you're saying we'd better choose{nl}like we're going into real combat.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -511,8 +511,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}了解！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Roger!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}宇宙飛行テストは４８時間後から始まるそうよ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}They say the space flight test starts{nl}48 hours from now.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -549,8 +549,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}ふわあ、もう一眠りしよ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}*Yawn*... I'm going back to bed.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,8 +568,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}じゃあ、またね。{nl}おやすみ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}See you later, then.{nl}Sleep tight.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "あれがエチュード２か！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "So that's the Etude 2!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "見て！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Look!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -625,8 +625,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "エチュード２が敵に囲まれているわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The Etude 2 is surrounded by enemies!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "みんな、聞いて！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone, listen!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -663,8 +663,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "あっ！　えりちゃん！{nl}宇宙でも通信が届くんだね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! Eri-chan!{nl}So your signal reaches{nl}us even in space!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "通信衛星を使っているのよ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "It's going through a{nl}communications satellite.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -701,8 +701,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "そんなことよりも……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "But never mind that...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -720,8 +720,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "この艦が破壊されたらレグルスの燃料を補給できなくなるわよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "If that ship is destroyed, you won't be{nl}able to refuel the Regulus!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,8 +739,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "そうなったら……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "And if that happens...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -758,8 +758,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "敵を倒しても燃料切れでアウトだな。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Even if we beat the enemy, we run out{nl}of fuel and it's all over.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "そうなりたくなかったら、全力で{nl}エチュード２を守りなさい！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "If you don't want it to come to{nl}that, protect the Etude 2 with{nl}everything you've got!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -796,8 +796,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "了解！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Roger!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -815,8 +815,8 @@
    "box": "tak_choice",
    "max": 0,
    "jp": "ここまでのゲームの進行を記録する{nl}もう一度、作戦の説明を受ける{nl}出撃する",
-   "en": "",
-   "status": "todo",
+   "en": "Save your progress{nl}Hear the briefing again{nl}Move out",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -834,8 +834,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}エチュード２を守って敵を全滅させるのよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Protect the Etude 2 and{nl}wipe out the enemy!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "      STAGE  5",
-   "en": "",
-   "status": "todo",
+   "en": "            STAGE 5",
+   "status": "done",
    "notes": ""
   },
   {
@@ -872,8 +872,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "{clr}　　　無重力の戦い",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}     Zero-Gravity Battle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "box": "tak_choice",
    "max": 0,
    "jp": "ここまでのゲームの進行を記録する{nl}もう一度、作戦の説明を受ける{nl}機体の装備を変更する{nl}出撃する",
-   "en": "",
-   "status": "todo",
+   "en": "Save your progress{nl}Hear the briefing again{nl}Change unit loadouts{nl}Move out",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -910,8 +910,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}エチュード２を守って敵を全滅させるのよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Protect the Etude 2 and{nl}wipe out the enemy!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -929,8 +929,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "      STAGE  5",
-   "en": "",
-   "status": "todo",
+   "en": "            STAGE 5",
+   "status": "done",
    "notes": ""
   },
   {
@@ -948,8 +948,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "{clr}　　　無重力の戦い",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}     Zero-Gravity Battle",
+   "status": "done",
    "notes": ""
   },
   {
@@ -967,8 +967,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}だれの機体の装備を変更しますか？",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Whose loadout do you want to change?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -986,8 +986,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "奈月 ﾚｸﾞﾙｽ{nl}美月 ﾚｸﾞﾙｽ{nl}華月 ﾚｸﾞﾙｽ",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki Regulus{nl}Mizuki Regulus{nl}Kagetsu Regulus",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -1005,8 +1005,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "装備換装をやめますか？{nl}",
-   "en": "",
-   "status": "todo",
+   "en": "Are you finished with loadouts?{nl}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1024,8 +1024,8 @@
    "box": "tak_choice",
    "max": 0,
    "jp": "やめる{nl}やり直す",
-   "en": "",
-   "status": "todo",
+   "en": "Finished{nl}Start over",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -1043,8 +1043,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}だれの機体の装備を変更しますか？",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Whose loadout do you want to change?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "奈月 ﾚｸﾞﾙｽ{nl}美月 ﾚｸﾞﾙｽ{nl}華月 ﾚｸﾞﾙｽ",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki Regulus{nl}Mizuki Regulus{nl}Kagetsu Regulus",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -1081,8 +1081,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "地球連邦軍・月面基地より緊急入電！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Emergency message from the Earth{nl}Federation Army's Moon base!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}月面基地を攻撃していた敵部隊の一部が、エチュード２に向かって再発進していったとの報告が入っています！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}They report that some of the enemies{nl}attacking the Moon base have launched{nl}again and are heading for the Etude 2!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1119,8 +1119,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}その敵戦闘機の数、およそ１０機！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}About ten enemy fighters!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1138,8 +1138,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "エチュード２から通信が入っている{nl}わよ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Incoming message from the Etude 2.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1157,8 +1157,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "とんだ出迎え方になって、申しわけ{nl}ありません。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I must apologize for this{nl}dreadful welcome.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1176,8 +1176,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}月へ向かう前にレグルスの燃料{nl}補給を行うのでエチュード２に着艦{nl}してください。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}We will refuel your Regulus units{nl}before we head for the Moon, so please{nl}come aboard the Etude 2.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1195,8 +1195,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "た、助かったー！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "W-we're saved!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1214,8 +1214,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "今回の任務は近くの敵の全滅よ！{nl}敵はあと{fw}",
-   "en": "",
-   "status": "todo",
+   "en": "Your mission is to wipe out the enemies nearby!{nl}Enemies left: {fw_off}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1233,8 +1233,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "{fw_off}機残っているわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1252,8 +1252,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "{clr}それから、エチュード２がやられると燃料補給が{nl}できなくなって、宇宙をさまようことになるわよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}And if the Etude 2 goes down, you can't refuel, and{nl}you'll be left drifting in space!{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

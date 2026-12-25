@@ -17,8 +17,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "こんなところで果てるのか……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "So this is where I meet my end...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "こんなの無理だよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This is just impossible!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}やっぱり上手くいきませんわ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}I knew it would not go so smoothly!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "これって相当やばいんじゃないの！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Isn't this seriously, seriously bad!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ゴメン奈月、{nl}僕ハ……モウダメダ……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I am... sorry... Natsuki.{nl}I can... not... go on...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}また、会おうぜ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Catch you later!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}そろそろ脱出するか！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Time to bail out!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}やれやれだぜ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Good grief!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}このあたりが引き時かな。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}I'd say this is where I bow out.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "このあたりにセットすればいいのか？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "So I just set it around here?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "よし、爆弾セット完了！{nl}あとは爆発に巻き込まれる前に{nl}もとの位置へ戻って脱出をするだけだな！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "All right, bomb's set!{nl}Now I just have to get back to where I{nl}started and bail out before I get{nl}caught in the blast!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ここにセットすればいいのかな？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "So I should set it here?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "よし、爆弾セット完了！{nl}あとは爆発に巻き込まれる前に{nl}もとの位置へ戻って脱出しなくちゃ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Okay, the bomb's set!{nl}Now I have to get back to{nl}where I started and get out{nl}before I'm caught in the blast!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ここにセットするのですわね？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I am to set it here, yes?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "爆弾セット完了ですわ！{nl}あとは爆発に巻き込まれる前に{nl}もとの位置へ戻って脱出をしなくてはなりませんわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The bomb is set!{nl}Now I must return to where I{nl}started and escape before I am{nl}caught in the blast!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ここにセットするのね？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "So I set it here?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "爆弾セット完了！{nl}あとは爆発に巻き込まれる前に{nl}もとの位置へ戻って脱出をする{nl}だけね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Bomb set!{nl}Now all that's left is to get back to{nl}where I started and escape before I'm{nl}caught in the blast!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "爆発まで残り時間　{fw}",
-   "en": "",
-   "status": "todo",
+   "en": "Time to detonation: {fw_off}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "もう、爆発するわ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "It's going to blow!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "現在、ＺＡＸ艦隊は敵艦隊と交戦中{nl}だわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The ZAX fleet is fighting the{nl}enemy fleet right now!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "それで、何でわたしたちはこんな{nl}ところに待機させられているの？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "So why are we stuck waiting around in{nl}a place like this?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "この敵要塞が原因よ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This enemy fortress is why.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "敵戦艦がものすごく小さく見えるわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "It makes the enemy{nl}battleships look tiny!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "まさか、わたしたちにそれを……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "You're not telling us to...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "そう、今度のあなたたちの相手は……{nl}この機動要塞ガスクね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "That's right. This time,{nl}you're up against...{nl}this, the mobile fortress Gask.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -511,8 +511,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "冗談でしょ？{nl}戦艦クラスの主砲でも傷つきそうに{nl}ないわよ？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "You're joking, right?{nl}Even a battleship's main guns don't{nl}look like they'd scratch it!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}機動要塞ガスクには、大型戦艦は{nl}近づけないわ。{nl}その重力圏に巻き込まれてしまう{nl}らしいの！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Large battleships can't get close to{nl}the mobile fortress Gask.{nl}They'd be dragged in by its gravity!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -549,8 +549,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}そこで、各部隊の精鋭小型機が{nl}ガスク地表にのりこんで{c4}中心部{cF}に{nl}超高性能{c4}爆弾{cF}を仕掛けて破壊する作戦に決定されたわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}So here's what's been decided: elite{nl}small craft from every unit will land on{nl}Gask's surface, plant a super-powerful{nl}{c4}bomb{cF} at its {c4}center{cF}, and blow it up!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,8 +568,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "これがガスクの地表の拡大で、{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This is a close-up of Gask's surface...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}ここが爆弾を仕掛けるところよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}...and this is where the bomb goes!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}爆弾はデルタライバーで設置できるものを用意してあるわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}We've prepared a bomb that can be{nl}planted by a Delta Liber!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -625,8 +625,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "戦車では細かい作業はできないから{nl}……デルタライバーを使うのね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Tanks can't do delicate work... so{nl}that's why we use a Delta Liber.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "すでに先行部隊がガスクの地表に降下して、デルタライバーが通れる通路を{nl}確保しているわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "An advance unit has already landed on{nl}Gask's surface and is securing a path{nl}the Delta Liber can get through!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -663,8 +663,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "それで上手くいくのか疑問ですわ？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I have my doubts that this will work.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "この機動要塞は鉄壁の防御力を持っています。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This mobile fortress has{nl}impregnable defenses.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -701,8 +701,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}しかし、中央部にいるたった一人の{nl}男の精神波と連動して、ガスクは起動{nl}しているのです。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}However, Gask runs in sync{nl}with the psychic waves of one{nl}lone man at its center.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -720,8 +720,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}この中央部の制御装置にダメージを{nl}与えれば、ガスクは一気に崩壊する{nl}はず。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}If we damage the control unit in{nl}that central section, Gask{nl}should collapse all at once.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,8 +739,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "爆弾の重さがデルタライバーの積載量ぎりぎりだから、今回デルタライバーは武器がいっさい装備出来ないわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The bomb weighs just about as much as{nl}a Delta Liber can carry, so this time{nl}the Delta Liber can't be equipped with{nl}any weapons at all.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -758,8 +758,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "すごく大変そうですわね……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "That sounds like quite an ordeal...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "で、だれが爆弾のセット係になる？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "So, who's going to plant the bomb?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -796,8 +796,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ええっ……！{nl}わたしたちの中から決めるの？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "What...!?{nl}You want us to pick from{nl}among ourselves?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -815,8 +815,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "だれにしますか？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Who will it be?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -834,8 +834,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "奈月{nl}美月{nl}華月{nl}雪菜",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki{nl}Mizuki{nl}Kagetsu{nl}Yukina",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -853,8 +853,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ＯＫ！{nl}担当に伝えておくわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Okay!{nl}I'll let the people in charge know!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -872,8 +872,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}それから、爆弾のスペアはないから、気をつけて扱ってね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}One more thing. There's no spare bomb,{nl}so handle it with care!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "デルタライバーで要塞の中央部に爆弾を仕掛けるのよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Plant the bomb at the center of the{nl}fortress with a Delta Liber!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -910,8 +910,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "だれが爆弾のセット係をしますか？",
-   "en": "",
-   "status": "todo",
+   "en": "Who's going to plant the bomb?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -929,8 +929,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "奈月{nl}美月{nl}華月{nl}雪菜",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki{nl}Mizuki{nl}Kagetsu{nl}Yukina",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -948,8 +948,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}だれの機体の装備を変更しますか？",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Whose loadout do you want to change?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -967,8 +967,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "{c3}{nl}{nl}{nl}美月 ﾃﾞﾙﾀﾗｲﾊﾞｰ{home}{cF}",
-   "en": "",
-   "status": "todo",
+   "en": "{c3}{nl}{nl}{nl}Mizuki Delta Liber{home}{cF}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -986,8 +986,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "奈月 ｱﾙﾀﾐﾗ{nl}華月 ﾚﾘｱﾌﾞﾙﾋﾞｭｰ{nl}雪菜 ｱﾙﾀﾐﾗ",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki Altamira{nl}Kagetsu Reliable View{nl}Yukina Altamira",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -1005,8 +1005,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "{c3}{nl}{nl}{nl}奈月 ﾃﾞﾙﾀﾗｲﾊﾞｰ{home}{cF}",
-   "en": "",
-   "status": "todo",
+   "en": "{c3}{nl}{nl}{nl}Natsuki Delta Liber{home}{cF}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1024,8 +1024,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "美月 ﾚﾘｱﾌﾞﾙﾋﾞｭｰ{nl}華月 ﾚﾘｱﾌﾞﾙﾋﾞｭｰ{nl}雪菜 ｱﾙﾀﾐﾗ",
-   "en": "",
-   "status": "todo",
+   "en": "Mizuki Reliable View{nl}Kagetsu Reliable View{nl}Yukina Altamira",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -1043,8 +1043,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "{c3}{nl}{nl}{nl}雪菜 ﾃﾞﾙﾀﾗｲﾊﾞｰ{home}{cF}",
-   "en": "",
-   "status": "todo",
+   "en": "{c3}{nl}{nl}{nl}Yukina Delta Liber{home}{cF}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "奈月 ｱﾙﾀﾐﾗ{nl}美月 ﾚﾘｱﾌﾞﾙﾋﾞｭｰ{nl}華月 ﾚﾘｱﾌﾞﾙﾋﾞｭｰ",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki Altamira{nl}Mizuki Reliable View{nl}Kagetsu Reliable View",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -1081,8 +1081,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "{c3}{nl}{nl}{nl}華月 ﾃﾞﾙﾀﾗｲﾊﾞｰ{home}{cF}",
-   "en": "",
-   "status": "todo",
+   "en": "{c3}{nl}{nl}{nl}Kagetsu Delta Liber{home}{cF}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "奈月 ｱﾙﾀﾐﾗ{nl}美月 ﾚﾘｱﾌﾞﾙﾋﾞｭｰ{nl}雪菜 ｱﾙﾀﾐﾗ",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki Altamira{nl}Mizuki Reliable View{nl}Yukina Altamira",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -1119,8 +1119,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "くっ！{nl}デルタライバーは、{nl}まだ来ないのかっ！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh!{nl}Isn't that Delta Liber here yet!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1138,8 +1138,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "あわてるなよ。{nl}やっとお出ましのようだぜ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Keep your shirt on.{nl}Looks like it's here at last!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1157,8 +1157,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "やっと要塞上にたどりついたな……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Finally made it onto the fortress...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1176,8 +1176,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ここからが本番よ！{nl}気を引き締めなさい！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The real work starts now!{nl}Stay sharp!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1195,8 +1195,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ゲイブ様！{nl}やつらの進入を許してしまいました！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Gabe-sama!{nl}We've let them get inside!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1214,8 +1214,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "フ……{pause}あわてることはない。{nl}戦闘機が何機飛んでこようとも、この要塞に傷を付けることはかなわぬ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Heh...{pause} There is no need to panic.{nl}No matter how many fighters{nl}they send, they cannot leave a{nl}mark on this fortress.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1233,8 +1233,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "持ち場へもどれ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Return to your post.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1252,8 +1252,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "はっ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1271,8 +1271,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "地球人のやつらめ、何を考えているのか知らんが、無駄なことを……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I don't know what those{nl}Earthlings think they are up to,{nl}but it is all in vain...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1290,8 +1290,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "      STAGE 13",
-   "en": "",
-   "status": "todo",
+   "en": "           STAGE 13",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,8 +1309,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "{clr}　　　　大要塞",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}     The Great Fortress",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1328,8 +1328,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "中央部付近は警戒が厳しいから、{nl}デルタライバーの回収はこの位置で{nl}おこなうわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Security is tight around the{nl}center, so we'll pick up the{nl}Delta Liber at this point!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1347,8 +1347,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}爆弾を仕掛けたら、今いる位置に{nl}戻って来るのよ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Once you've planted the bomb, come{nl}back to where you are now!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1366,8 +1366,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ガスクが爆発するわ！{nl}すぐに離脱して！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Gask is about to explode!{nl}Get out of there right now!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1385,8 +1385,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "言われなくても離れますわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "You need not tell me twice!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1404,8 +1404,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "でも、何とかなるもんだね！",
-   "en": "",
-   "status": "todo",
+   "en": "Still, these things do work out{nl}somehow, don't they!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1442,8 +1442,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "……３軍の主力艦隊に、あなたたちがガスクに乗り込んだのを{nl}気づかれたわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...The main fleet of their 3rd Army{nl}noticed that you'd boarded Gask.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1480,8 +1480,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ランド・ホースやエグザース・ラーズや、ほかの艦隊もみんなでなんとか{nl}くい止めたけど……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The Land Horse, the Exars Lars, and all{nl}the other fleets managed to hold them{nl}back between them, but...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1499,8 +1499,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "かなり被害が出たようだな。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Sounds like we took some heavy losses.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1518,8 +1518,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "早く戻ろう！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Let's hurry back!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1537,8 +1537,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "なにごとだ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "What is going on!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1556,8 +1556,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "ガスク中心部にたどり着いて、爆弾を仕掛けるのが{nl}今回の目的よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Your goal this time is to reach the center{nl}of Gask and plant the bomb!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1575,8 +1575,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "{clr}早くもとの位置へ戻って脱出しないと爆発に巻き込まれるわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}If you don't hurry back to where you started and get{nl}out, you'll be caught in the blast!{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

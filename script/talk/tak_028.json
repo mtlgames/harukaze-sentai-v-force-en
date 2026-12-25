@@ -17,8 +17,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "デバッグモード  ",
-   "en": "",
-   "status": "todo",
+   "en": "Debug Mode  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "マップ{nl}ムービー再生{nl}戦闘アニメ{nl}音楽{nl}効果音{nl}フェイス{nl}装備テスト{nl}背景{nl}デバッグモード２",
-   "en": "",
-   "status": "todo",
+   "en": "Map{nl}Movies{nl}Battle Animation{nl}Music{nl}Sound Effects{nl}Faces{nl}Equip Test{nl}Backgrounds{nl}Debug Mode 2",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}マップテスト  ",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Map Test  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}マップテスト  ",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Map Test  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}ムービー再生  ",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Movies  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "ＣＤ　No.1{nl}ＣＤ　No.2{nl}ＣＤ　No.3",
-   "en": "",
-   "status": "todo",
+   "en": "CD No.1{nl}CD No.2{nl}CD No.3",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}ＣＤをNo.1に交換してください{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Please insert CD No.1.{wait}",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "ムービー再生  ",
-   "en": "",
-   "status": "todo",
+   "en": "Movies  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "シーン01{nl}シーン02{nl}シーン03{nl}シーン04{nl}シーン05{nl}シーン06{nl}シーン07{nl}シーン08{nl}シーン09{nl}シーン10",
-   "en": "",
-   "status": "todo",
+   "en": "Scene 01{nl}Scene 02{nl}Scene 03{nl}Scene 04{nl}Scene 05{nl}Scene 06{nl}Scene 07{nl}Scene 08{nl}Scene 09{nl}Scene 10",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}ムービー再生  ",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Movies  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "シーン11{nl}シーン12{nl}シーン13{nl}シーン14{nl}ＯＰデモ３前半{nl}ＯＰデモ３後半{nl}オープニング",
-   "en": "",
-   "status": "todo",
+   "en": "Scene 11{nl}Scene 12{nl}Scene 13{nl}Scene 14{nl}Opening demo 3, part 1{nl}Opening demo 3, part 2{nl}Opening",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}ＣＤをNo.2に交換してください{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Please insert CD No.2.{wait}",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "ムービー再生  ",
-   "en": "",
-   "status": "todo",
+   "en": "Movies  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "シーン15{nl}シーン16{nl}シーン17{nl}シーン18{nl}シーン19{nl}シーン20{nl}シーン21{nl}シーン22{nl}シーン23{nl}シーン24",
-   "en": "",
-   "status": "todo",
+   "en": "Scene 15{nl}Scene 16{nl}Scene 17{nl}Scene 18{nl}Scene 19{nl}Scene 20{nl}Scene 21{nl}Scene 22{nl}Scene 23{nl}Scene 24",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}ムービー再生  ",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Movies  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "シーン25{nl}シーン26{nl}シーン27{nl}シーン28{nl}ＯＰデモ２前半{nl}ＯＰデモ２後半",
-   "en": "",
-   "status": "todo",
+   "en": "Scene 25{nl}Scene 26{nl}Scene 27{nl}Scene 28{nl}Opening demo 2, part 1{nl}Opening demo 2, part 2",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}ＣＤをNo.3に交換してください{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Please insert CD No.3.{wait}",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "ムービー再生  ",
-   "en": "",
-   "status": "todo",
+   "en": "Movies  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "シーン29{nl}シーン30{nl}シーン31{nl}シーン32{nl}シーン33{nl}シーン34{nl}シーン35{nl}シーン37{nl}シーン38{nl}シーン39{nl}シーン40{nl}シーン41",
-   "en": "",
-   "status": "todo",
+   "en": "Scene 29{nl}Scene 30{nl}Scene 31{nl}Scene 32{nl}Scene 33{nl}Scene 34{nl}Scene 35{nl}Scene 37{nl}Scene 38{nl}Scene 39{nl}Scene 40{nl}Scene 41",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}ムービー再生  ",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Movies  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "シーン42{nl}シーン43{nl}シーン44{nl}シーン45{nl}シーン46{nl}シーン47{nl}シーン48{nl}シーン49{nl}シーン50{nl}シーン51{nl}シーン52",
-   "en": "",
-   "status": "todo",
+   "en": "Scene 42{nl}Scene 43{nl}Scene 44{nl}Scene 45{nl}Scene 46{nl}Scene 47{nl}Scene 48{nl}Scene 49{nl}Scene 50{nl}Scene 51{nl}Scene 52",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}ムービー再生  ",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Movies  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -473,8 +473,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "ＯＰデモ１{nl}時空砲",
-   "en": "",
-   "status": "todo",
+   "en": "Opening demo 1{nl}Chrono Cannon",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}ＢＧＭテスト  ",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}BGM Test  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}ＢＧＭテスト  ",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}BGM Test  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -568,8 +568,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}効果音 No.",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Sound effect No.",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "次の効果音{nl}繰り返し聞く{nl}一つ前の効果音",
-   "en": "",
-   "status": "todo",
+   "en": "Next sound effect{nl}Listen again{nl}Previous sound effect",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -625,8 +625,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}フェイス No.",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Face No.",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -644,8 +644,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}次のフェイス  ",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Next face  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -682,8 +682,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}デバッグモード２  ",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Debug Mode 2  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -701,8 +701,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "TEST1{nl}TEST2{nl}強制ｽﾃｰｼﾞｾｰﾌﾞ{nl}UNIT POWER UP{nl}KILL{nl}WIN{nl}GAMEOVER",
-   "en": "",
-   "status": "todo",
+   "en": "TEST1{nl}TEST2{nl}Force Stage Save{nl}UNIT POWER UP{nl}KILL{nl}WIN{nl}GAMEOVER",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   }
  ]

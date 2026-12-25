@@ -17,8 +17,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "さすがにつらくなってきたな！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This is getting pretty rough!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "まだ、新しい機体になれきっていないのかな……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe I'm still not used to{nl}my new fighter...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}この、わたくしがっ！{nl}落ちるには早すぎますわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}That I, of all people...!{nl}It is far too soon for me to fall!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "機体性能は申し分ないわ……{nl}わたしの腕のせいか……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "There's nothing wrong{nl}with the machine...{nl}So the problem is my skill...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "このエチュードを相手に……{nl}やりますね、バスクキール帝国軍！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "To do this to my Etude...{nl}You are quite something, forces{nl}of the Baskiel Empire!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ダイン……{nl}まったく、だらしがないわね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Dain...{nl}Really, how pathetic!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}ギモス！{nl}わたしの戦い方を見せてあげるよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Gimos!{nl}Let me show you how I fight!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "うおおっ！　何事だ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Whoooa! What's going on!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "これは……{nl}超小型の宇宙機雷がばらまかれて{nl}いますね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This is...{nl}They have scattered micro{nl}space mines all around us!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "われわれ戦艦は足を封じられたということか……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "So our battleships can't move an inch...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "わたしたちだけで残りの戦艦すべてを片付けないといけないの！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "We have to take care of all the other{nl}battleships by ourselves!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "な、なに？{nl}遺跡で見つけたプレートが……！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-what?{nl}The plate I found in the ruins is...!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ここは{pause}…{pause}…{pause}金星！？{nl}{pause}どうして！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This is...{pause} ...{pause} ...{pause}Venus!?{nl}{pause}But how!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_center",
    "max": 0,
    "jp": "{nl}      {pause}…{pause}…{pause}ナ{pause}ツ{pause}キ{pause}…{pause}…{pause}…{pause}…{pause}{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}      ...{pause}...{pause}...{pause}Na{pause}tsu{pause}ki{pause}...{pause}...{pause}...{pause}...{pause}{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "おい、奈月！{nl}なにをぼーっとしているんだよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Natsuki!{nl}What are you spacing out for!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "あれ？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "しっかりしろよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Get it together!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "フッ{pause}…{pause}…{nl}今回も単なる前哨戦{pause}…{pause}…{pause}{pause}{pause}ぐわっ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Heh...{pause}...{pause}{nl}Once again, a mere prelude to...{pause}...{pause}{pause}{pause}gwaah!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "わ、我々の艦隊はもうおしまいだ！{nl}板橋艦長、グラスターズ、あとを頼みます！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "O-our fleet is done for!{nl}Captain Itabashi, Grastars,{nl}the rest is up to you!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "覚悟おしっ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Prepare to die!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ステラ！{nl}なぜ、わたしの戦いの邪魔をした！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Stella!{nl}Why did you interfere in my battle!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "あんたには……{nl}わからないだろうね……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "You...{nl}You'd never understand...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "くっ！！{nl}こうなったら{pause}…{pause}…{pause}…{pause}…{pause}",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh...!{nl}If that's how it is...{pause}...{pause}...{pause}...{pause}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ステラ！{nl}これ以上、見苦しい戦いをするな！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Stella!{nl}Do not disgrace yourself any further!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "なんだって！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "What did you say!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "我が戦艦スミカガが出る！{nl}お前は撤退しろ。{nl}わかったな？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "My battleship Sumikaga shall go!{nl}You are to withdraw.{nl}Do I make myself clear?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -511,8 +511,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ちっ！{nl}好きにしな！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Tch!{nl}Suit yourself!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ギモス殿！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Gimos-dono!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -549,8 +549,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "おお、ガイチ殿！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, Gaichi-dono!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,8 +568,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}……増援はありがたいのだが、ひとつ頼みがある。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}...I am grateful for the reinforcements,{nl}but I have one request.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "敵艦の周りの小型機雷を排除して{nl}やってくれぬか？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Would you clear away the small mines{nl}around the enemy ships?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -625,8 +625,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "フッ……{nl}ギモス殿がそう言うのならば。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Heh...{nl}If that is what you wish, Gimos-dono.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "かたじけない。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "You have my thanks.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -663,8 +663,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ギモス！{nl}どういうつもりだ！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Gimos!{nl}What do you think you're doing!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "おまえには、わからんだろうな……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "You would not understand...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -701,8 +701,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ギモス…………！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Gimos............!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -720,8 +720,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "おお！{nl}機雷が消えたぞ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Ohh!{nl}The mines are gone!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,8 +739,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ふ……{pause}ふははははは！{pause}{nl}はーっ{pause}はっ{pause}はっ{pause}はっ{pause}は！！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Heh...{pause} Bwahahahaha!{pause}{nl}Haaah{pause} hah{pause} hah{pause} hah{pause} haaah!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -758,8 +758,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}まさか、伝説の超兵器と同じ戦場で{nl}戦うことができるとはっ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}To think I would share a battlefield{nl}with the superweapon of legend!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}{pause}…{pause}…{pause}すば{pause}ら{pause}しい{pause}…{pause}…{pause}！！！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}{pause}...{pause}...{pause}Mag{pause}nif{pause}icent{pause}...{pause}...{pause}!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -796,8 +796,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "？{nl}…{pause}…{pause}だれかが、呼んでいる気がする……！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "?{nl}...{pause}...{pause}I feel like someone's calling me...!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -815,8 +815,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "だれ？{nl}どこなの……！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Who is it?{nl}Where are you...!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -834,8 +834,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "うわっ！{nl}なに！？{nl}戦艦が、ワープしてきた！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa!{nl}What!?{nl}A battleship just warped in!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "こんなところを飛行しているなんて、不信な戦闘機だね！{nl}撃ち落としてあげるよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "What's a fighter doing flying way out{nl}here? Looks suspicious to me!{nl}I'll shoot you down!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -872,8 +872,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ステラ！{nl}撤退しろと言ったはずだ！{nl}なぜ、わたしの戦いの邪魔をする！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Stella!{nl}I told you to withdraw!{nl}Why do you interfere in my battle!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "…{pause}…{pause}{nl}あんたには……{nl}わからないだろうね……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...{pause}...{pause}{nl}You...{nl}You'd never understand...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -910,8 +910,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ステラ！{nl}勝手なまねをするな！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Stella!{nl}Do not act on your own!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -929,8 +929,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "しぶとい戦闘機だね！{nl}もう１発くらいな！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "You're a stubborn little fighter!{nl}Here, have another!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -948,8 +948,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "うわああああ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Aaaaaaah!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -986,8 +986,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ス、ステラ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "S-Stella!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1005,8 +1005,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "いったい、あのロボットは{nl}なんなのだ……！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "What in the world is that robot...!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1024,8 +1024,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ゴメン奈月、{nl}僕ハ……モウダメダ……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I am... sorry... Natsuki.{nl}I can... not... go on...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1043,8 +1043,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "くそう！{nl}艦隊旗艦がこんなことで、どうするのだ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Damn it all!{nl}What good is a flagship that{nl}ends up like this!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "くっ！{nl}またしても……！！！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh!{nl}Not... again...!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1081,8 +1081,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ついに敵も総力戦を仕掛けてきたわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The enemy's finally throwing everything{nl}they have at us!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "これが敵の旗艦だわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This is the enemy flagship!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1119,8 +1119,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "つまりここのボスってことね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "So that's the boss of this place!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1138,8 +1138,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "そしてこの戦艦を中心に敵の防衛{nl}ラインが引かれているわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "And the enemy defense line is set up{nl}around this battleship!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1157,8 +1157,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "では、この戦艦を潰さなくてはボス{nl}までたどりつけませんわね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Then we cannot reach the boss without{nl}crushing this battleship first!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1176,8 +1176,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "それから、前にも戦ったこの戦艦。{nl}と……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Then there's this battleship{nl}we fought before.{nl}And...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1195,8 +1195,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "この戦艦。{nl}この２隻が敵の攻撃の中心となって{nl}くるわね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...this battleship.{nl}These two will be at the center{nl}of the enemy's attack!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1214,8 +1214,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "おい、こんなにだいじょうぶかよ？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, are we really okay{nl}against this many?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1233,8 +1233,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "こちらの防衛ラインはランド・ホースとエチュード２になるわね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Our own defense line will be the Land{nl}Horse and the Etude 2!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1252,8 +1252,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "敵に対抗するためにほかの艦隊も応援に来ているわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Other fleets have come to back us up{nl}against the enemy, too.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1271,8 +1271,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}あなたたちの担当宙域には、この{nl}Ｓ・オリジンが出撃するから、{nl}補給に立ち寄るといいわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The S. Origin will be out in the{nl}sector you're covering, so{nl}stop there to resupply!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1290,8 +1290,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "地球軍の攻撃の中心はあなたたち{nl}だから、しっかりね！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "You're the center of the Earth forces'{nl}attack, so give it all you've got!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,8 +1309,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "と、言われても、まずはどうしたら{nl}いいの？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "That's easy to say, but what are we{nl}supposed to do first?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1328,8 +1328,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "地道に１隻ずつ潰すしかないでしょ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "We'll just have to take them{nl}out one ship at a time!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1347,8 +1347,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "そうね、まずはこの戦艦を叩くように指令がきているわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Right. Our orders are to hit{nl}this battleship first!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1366,8 +1366,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "了解……だけど、うまくいくかなぁ？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Roger... but I wonder if it'll{nl}really go that well?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1385,8 +1385,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "まずはこの戦艦を叩くように指令が{nl}きているわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Our orders are to hit this{nl}battleship first!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1404,8 +1404,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}だれの機体の装備を変更しますか？",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Whose loadout do you want to change?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1423,8 +1423,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "奈月 ｱﾙﾀﾐﾗ{nl}美月 ﾚﾘｱﾌﾞﾙﾋﾞｭｰ{nl}華月 ﾚﾘｱﾌﾞﾙﾋﾞｭｰ{nl}雪菜 ｱﾙﾀﾐﾗ",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki Altamira{nl}Mizuki Reliable View{nl}Kagetsu Reliable View{nl}Yukina Altamira",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -1442,8 +1442,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ダイン！{pause}{pause}　ステラ！{pause}{pause}{nl}そして我が艦隊の兵士たちよ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Dain!{pause}{pause} Stella!{pause}{pause}{nl}And all you soldiers of my fleet!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1461,8 +1461,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}武人の魂、地球人どもに刻んで{nl}くれようぞ！！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Let us carve the soul of a warrior into{nl}these Earthlings!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1480,8 +1480,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "      STAGE 11",
-   "en": "",
-   "status": "todo",
+   "en": "           STAGE 11",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1499,8 +1499,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "{clr}　　　ギモス再び",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}        Gimos Returns",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1518,8 +1518,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ほう。{nl}この前に戦った艦隊ではないか。{nl}まだ生きていたのか。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, well.{nl}If it isn't the fleet I fought the other{nl}day. Still alive, were you?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1537,8 +1537,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}良いだろう。{nl}その悪運、このダイン様が断ち切ってくれる！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Very well.{nl}The great Dain shall put an end to that{nl}devil's luck of yours!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1556,8 +1556,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "敵は降参したわ。ところで奈月……{nl}そのロボット、なに！？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The enemy has surrendered.{nl}By the way, Natsuki...{nl}What is that robot!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1575,8 +1575,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "えっへへ、ともだちかな？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh, my friend, I guess?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1594,8 +1594,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "まあ、それのおかげで助かったみたいだけどね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I suppose it did save us.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1613,8 +1613,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "今回の目標は……{wait}{nl}……{wait}{nl}……敵戦艦の全滅よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Your target this time is...{wait}{nl}...{wait}{nl}...to wipe out the enemy battleships!{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -25,8 +25,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "葵　奈月",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki Aoi",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -38,8 +38,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "織田　雪菜",
-   "en": "",
-   "status": "todo",
+   "en": "Yukina Oda",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -51,8 +51,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "葵　美月",
-   "en": "",
-   "status": "todo",
+   "en": "Mizuki Aoi",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -64,8 +64,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "葵　華月",
-   "en": "",
-   "status": "todo",
+   "en": "Kagetsu Aoi",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -77,8 +77,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "中本数魔将補",
-   "en": "",
-   "status": "todo",
+   "en": "Admiral Nakamoto",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -90,8 +90,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "葵　月影",
-   "en": "",
-   "status": "todo",
+   "en": "Getsuei Aoi",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -103,8 +103,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "佐々木艦長",
-   "en": "",
-   "status": "todo",
+   "en": "Captain Sasaki",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -116,8 +116,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "板橋艦長",
-   "en": "",
-   "status": "todo",
+   "en": "Captain Itabashi",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -129,8 +129,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "村尾艦隊司令",
-   "en": "",
-   "status": "todo",
+   "en": "Commander Murao",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -142,8 +142,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ＶＲＳ隊員　日咲",
-   "en": "",
-   "status": "todo",
+   "en": "VRS Hizaki",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -155,8 +155,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ＶＲＳ隊員　芦川",
-   "en": "",
-   "status": "todo",
+   "en": "VRS Ashikawa",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -168,8 +168,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ＶＲＳ隊員　永野",
-   "en": "",
-   "status": "todo",
+   "en": "VRS Nagano",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -181,8 +181,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ＶＲＳ隊員　大野",
-   "en": "",
-   "status": "todo",
+   "en": "VRS Ohno",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -194,8 +194,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ガイチ上級少将",
-   "en": "",
-   "status": "todo",
+   "en": "General Gaichi",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -207,8 +207,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ブルーマリンズ",
-   "en": "",
-   "status": "todo",
+   "en": "Blue Marines",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -220,8 +220,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "第５８飛行隊隊員",
-   "en": "",
-   "status": "todo",
+   "en": "58th Squadron",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -233,8 +233,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ＶＲＳ隊員",
-   "en": "",
-   "status": "todo",
+   "en": "VRS Pilot",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -246,8 +246,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ＺＡＸ隊員",
-   "en": "",
-   "status": "todo",
+   "en": "ZAX Pilot",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -259,8 +259,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "Ｖフォース隊隊員",
-   "en": "",
-   "status": "todo",
+   "en": "V-Force Pilot",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -272,8 +272,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "イクト",
-   "en": "",
-   "status": "todo",
+   "en": "Ikuto",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -285,8 +285,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "帝聖モラレイ",
-   "en": "",
-   "status": "todo",
+   "en": "Emperor Moralei",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -298,8 +298,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ゲイブ総司令",
-   "en": "",
-   "status": "todo",
+   "en": "Commander Gabe",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -311,8 +311,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ゲルーヌ元帥",
-   "en": "",
-   "status": "todo",
+   "en": "Marshal Gerune",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -324,8 +324,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "フォッカス元帥",
-   "en": "",
-   "status": "todo",
+   "en": "Marshal Fokkas",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -337,8 +337,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ＺＡＸ艦艦長",
-   "en": "",
-   "status": "todo",
+   "en": "ZAX Captain",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -350,8 +350,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ギモス中将",
-   "en": "",
-   "status": "todo",
+   "en": "General Gimos",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -363,8 +363,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ステラ少将",
-   "en": "",
-   "status": "todo",
+   "en": "General Stella",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -376,8 +376,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ダイン大佐",
-   "en": "",
-   "status": "todo",
+   "en": "Colonel Dain",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -389,8 +389,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ライザー少尉",
-   "en": "",
-   "status": "todo",
+   "en": "Lieutenant Raiser",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -402,8 +402,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ツルギ大尉",
-   "en": "",
-   "status": "todo",
+   "en": "Captain Tsurugi",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -415,8 +415,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ゼイドック偵察兵",
-   "en": "",
-   "status": "todo",
+   "en": "Zeidoc Scout",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -428,8 +428,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ゼイドック一般兵",
-   "en": "",
-   "status": "todo",
+   "en": "Zeidoc Soldier",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -441,8 +441,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ゼイドック制空兵",
-   "en": "",
-   "status": "todo",
+   "en": "Zeidoc Fighter",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -454,8 +454,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ゼイドック突撃兵",
-   "en": "",
-   "status": "todo",
+   "en": "Zeidoc Assault",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -467,8 +467,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ゼイドック爆撃兵",
-   "en": "",
-   "status": "todo",
+   "en": "Zeidoc Bomber",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -480,8 +480,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ジャライア一般兵",
-   "en": "",
-   "status": "todo",
+   "en": "Jalaia Soldier",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -493,8 +493,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ジャライア制空兵",
-   "en": "",
-   "status": "todo",
+   "en": "Jalaia Fighter",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -506,8 +506,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "バスク一般兵",
-   "en": "",
-   "status": "todo",
+   "en": "Bask Soldier",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -519,8 +519,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "バスク制空兵",
-   "en": "",
-   "status": "todo",
+   "en": "Bask Fighter",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -532,8 +532,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "バスク突撃兵",
-   "en": "",
-   "status": "todo",
+   "en": "Bask Assault",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -545,8 +545,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "シアゾ制空兵",
-   "en": "",
-   "status": "todo",
+   "en": "Siazo Fighter",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -558,8 +558,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "シアゾ突撃兵",
-   "en": "",
-   "status": "todo",
+   "en": "Siazo Assault",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -571,8 +571,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "ガスク精鋭兵",
-   "en": "",
-   "status": "todo",
+   "en": "Gask Elite",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -584,8 +584,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "モラレイ隊近衛兵",
-   "en": "",
-   "status": "todo",
+   "en": "Moralei Guard",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -597,8 +597,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "モラレイ隊制空兵",
-   "en": "",
-   "status": "todo",
+   "en": "Moralei Fighter",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {
@@ -610,8 +610,8 @@
    "box": "pilot_name",
    "max": 0,
    "jp": "モラレイ隊突撃兵",
-   "en": "",
-   "status": "todo",
+   "en": "Moralei Assault",
+   "status": "done",
    "notes": "18-byte NUL-padded name field (do not touch bytes 0x12+)"
   },
   {

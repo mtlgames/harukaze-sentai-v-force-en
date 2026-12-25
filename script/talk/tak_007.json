@@ -17,8 +17,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "……奈月、雪菜、{nl}無事でいてくれよ……！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...Natsuki, Yukina,{nl}you'd better be safe...!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "くそう！{nl}艦隊旗艦がこんなことで、どうするのだ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Damn it all!{nl}What good is a flagship that{nl}ends up like this!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "わたしがいなくなったら、{nl}あの子たちの面倒はだれが見るの！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "If I'm gone, who's going to{nl}look after those girls!?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "やはりレグルスが半分になった{nl}状態では無理があったようですね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "It seems it was too much to ask with{nl}only half our Regulus units.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ここが金星か……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "So this is Venus...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}あの遺跡……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Those ruins...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ずいぶんボロボロになっているけど、なぜか見覚えがあるわ……？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "They're all falling apart, but for some{nl}reason they look familiar...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}とにかく、そろそろ着陸しなくちゃ……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Anyway, I'd better land soon...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "結局、敵が来ちまったな。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The enemy showed up after all, huh?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "しょうがないでしょ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "It can't be helped!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}エチュードが戻ってくるのを待たないで、わたしたちまで金星に行ってしまったら、誰が報告をするの？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}If we'd gone off to Venus too, without{nl}waiting for the Etude to come back,{nl}who would have made the report?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "まあな。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, I guess.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "とにかく、レグルスには艦隊の援護を{nl}してもらうわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, the Regulus team will be{nl}supporting the fleet.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}ほかの敵戦艦は違う部隊にまかせて{nl}あるから、わたしたちはこの戦艦を{nl}集中攻撃する作戦よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Other units are handling the other{nl}enemy battleships, so the plan is for us{nl}to focus our attack on this one!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}これはＺＡＸの宇宙基地よ！{nl}ここに立ち寄れば、戦艦以外は{nl}補給と修理が受けられるわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}This is a ZAX space station!{nl}If you stop here, anything{nl}but a battleship can{nl}resupply and get repairs!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ところで、えり子！{nl}奈月たちとは、まだ連絡をとれない{nl}のか？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "By the way, Eriko!{nl}Still no word from Natsuki and Yukina?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "金星に着陸したところまでは確認{nl}できたんだけど、今はレグルスを{nl}離れているみたいで……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "We've confirmed they landed on Venus,{nl}but they seem to be away from their{nl}Regulus units right now...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "そうか……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "I see...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "あの子たちのぶんまで{nl}がんばりましょう！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Let's fight hard enough for{nl}the both of them!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}この戦艦を集中攻撃する作戦よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}The plan is to focus our{nl}attack on this battleship!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}これはＺＡＸの宇宙基地よ！{nl}ここに立ち寄れば、戦艦以外は{nl}補給と修理が受けられるわ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}This is a ZAX space station!{nl}If you stop here, anything{nl}but a battleship can{nl}resupply and get repairs!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}だれの機体の装備を変更しますか？",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Whose loadout do you want to change?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_unit_select",
    "max": 0,
    "jp": "美月 ﾚｸﾞﾙｽ{nl}華月 ﾚｸﾞﾙｽ",
-   "en": "",
-   "status": "todo",
+   "en": "Mizuki Regulus{nl}Kagetsu Regulus",
+   "status": "done",
    "notes": "choice list separated by {nl}"
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ほう。{nl}このダイン様の艦隊に発見されるとは非常に不運な奴等だ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Well, well.{nl}You must be terribly unlucky{nl}to have been found by the{nl}fleet of the great Dain!{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}良いだろう。{nl}相手をしてやる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Very well.{nl}I shall deign to fight you.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "      STAGE  8",
-   "en": "",
-   "status": "todo",
+   "en": "            STAGE 8",
+   "status": "done",
    "notes": ""
   },
   {
@@ -511,8 +511,8 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "{clr}　　　ダインの宙域",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}         Dain's Domain",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "おつかれ。{nl}敵は撤退するわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Good work.{nl}The enemy is withdrawing.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -549,8 +549,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "奈月たちと連絡は……{pause}{nl}まだつかないみたいだな。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Any word from Natsuki and Yukina...{pause}?{nl}Still nothing, looks like.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,8 +568,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "デルタライバーにでも乗って遠くに{nl}行っているのかしら？{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe they went off somewhere on{nl}their Delta Libers?{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "その可能性は、あるわね。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "That could be it.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}これからレグルスは燃料を補給して、{nl}金星基地に降りるように指令が来て{nl}いるわ。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}We have orders to refuel the Regulus{nl}units and land at the Venus base.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -625,8 +625,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}その間にもう一度、雪菜たちに通信を{nl}入れてみるから。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Meanwhile, I'll try calling{nl}Yukina and Natsuki again.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "あの２人は世話がやけるな。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Those two sure are a handful.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -663,8 +663,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "今回の目標は……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Your target this time is...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "この戦艦よ！{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "This battleship!{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

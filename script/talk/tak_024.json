@@ -17,8 +17,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "古来より、海軍を支援してきた巨大財団。",
-   "en": "",
-   "status": "todo",
+   "en": "A giant foundation that has supported{nl}the navy since times of old.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}奈月たちの父である月影は、葵財閥の会長である。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Getsuei, father of Natsuki and her sisters, is the{nl}chairman of the Aoi Conglomerate.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}葵財団はグラスターズと協力しレグルスを開発する。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}The Aoi Foundation works with{nl}Grastars to develop the Regulus.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -74,8 +74,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "大型ワープ航行装置。",
-   "en": "",
-   "status": "todo",
+   "en": "A large-scale warp navigation device.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -93,8 +93,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}バスクキール帝国軍が太陽系に侵攻するために、{nl}金星に設置した。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}The Baskiel Empire's forces set it up at Venus in order{nl}to invade the solar system.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -112,8 +112,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}これにより外宇宙のバスクキール帝国と、太陽系は{nl}直結された。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}It connected the Baskiel Empire in outer space{nl}directly to the solar system.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "精神波増幅装置。",
-   "en": "",
-   "status": "todo",
+   "en": "A device that amplifies psychic waves.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -150,8 +150,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}モラレイ・オイスターが搭乗していた旗艦ズートニック・モラレイは精神力で操縦するため、この装置が{nl}使用されていた。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}The Zutnik Moralei, the flagship that carried{nl}Moralei Oyster, is steered by the power of{nl}the mind, so it used this device.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "２０００年前の金星王家側の人間。",
-   "en": "",
-   "status": "todo",
+   "en": "The people on the side of the Venusian{nl}royal family 2,000 years ago.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -188,8 +188,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}全天候型思考兵器ＨＮ－０１イクトを投入し、ゴア・デルに勝利をする。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}They sent the all-environment thinking weapon HN-01{nl}Ikuto into battle and won the war against Goa Del.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "世界での織田電器産業の呼び名。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "The name Oda Electric goes by around the world.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "イクトの兵器としての名称。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Ikuto's designation as a weapon.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "グラスターズと技術提携がある、民間企業。",
-   "en": "",
-   "status": "todo",
+   "en": "A private company in a technical{nl}partnership with Grastars.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}織田電器産業エレンの会長夫妻が、雪菜を養女として引き取る。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}The chairman of Oda Electric (Ellen) and his wife take{nl}in Yukina as their adopted daughter.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}そのため雪菜はグラスターズの中本数魔と幼い頃から面識があった。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Because of this, Yukina has known Kazuma Nakamoto{nl}of Grastars since she was small.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "電波妨害で敵ミサイルのレーダーを撹乱し、命中率を下げる。",
-   "en": "",
-   "status": "todo",
+   "en": "Jams the radar of enemy missiles with radio{nl}interference, lowering their accuracy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}【効果】",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}[Effect]",
+   "status": "done",
    "notes": ""
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}１ターンの間ミサイル回避率が９０％ＵＰする。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Raises missile evasion by 90% for one turn.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "各種弾薬を格納した弾薬補給用コンテナ。",
-   "en": "",
-   "status": "todo",
+   "en": "A container packed with all kinds of{nl}ammunition, used for resupply.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -378,8 +378,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}【効果】",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}[Effect]",
+   "status": "done",
    "notes": ""
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}隣接するユニット１体の弾薬補給をする。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Resupplies one adjacent unit's ammo.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "装備中のビーム兵器のエネルギーを、一気に充填{nl}できる。",
-   "en": "",
-   "status": "todo",
+   "en": "Can recharge the energy of equipped{nl}beam weapons all at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}エネルギージェネレーター。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}An energy generator.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}【効果】",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}[Effect]",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}装備中のビーム兵器のエネルギーが回復する。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Recharges the energy of equipped beam weapons.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "発射された追尾マーカーが敵を追跡し、味方の攻撃の",
-   "en": "",
-   "status": "todo",
+   "en": "Fires a homing marker that tracks the enemy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -511,8 +511,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}ために誘導ビーコンを発信する。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}and sends out a beacon to guide allied attacks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}【効果】",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}[Effect]",
+   "status": "done",
    "notes": ""
   },
   {
@@ -549,8 +549,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}次の攻撃を必ず命中させる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}The next attack is sure to hit.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -568,8 +568,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "おとりマーカーが自機に似せたレーダー波反射",
-   "en": "",
-   "status": "todo",
+   "en": "A decoy marker sends out a radar reflection",
+   "status": "done",
    "notes": ""
   },
   {
@@ -587,8 +587,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}パターンを発信し、敵に誤認させる。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}pattern that mimics this unit, fooling the enemy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}【効果】",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}[Effect]",
+   "status": "done",
    "notes": ""
   },
   {
@@ -625,8 +625,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}１ターンの間すべての攻撃回避率が５０％ＵＰする。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Raises evasion of all attacks by 50% for one turn.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -644,8 +644,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "特殊な電磁場を生成して、向かってくるビーム粒子を",
-   "en": "",
-   "status": "todo",
+   "en": "Generates a special electromagnetic field that",
+   "status": "done",
    "notes": ""
   },
   {
@@ -663,8 +663,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}拡散させる。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}scatters incoming beam particles.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}【効果】",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}[Effect]",
+   "status": "done",
    "notes": ""
   },
   {
@@ -701,8 +701,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}１ターンの間ビームのダメージが半減する。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Halves beam damage for one turn.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -720,8 +720,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "母艦に搭載された、短時間で修理と補給をおこなう{nl}機構。",
-   "en": "",
-   "status": "todo",
+   "en": "A mechanism built into carriers that repairs and{nl}resupplies in a short time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,8 +739,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}【効果】",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}[Effect]",
+   "status": "done",
    "notes": ""
   },
   {
@@ -758,8 +758,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}隣接するユニット１体の補給と修理をする。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Resupplies and repairs one adjacent unit.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -777,8 +777,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "ロボットアームが僚機の被弾箇所に装甲を補強する。",
-   "en": "",
-   "status": "todo",
+   "en": "A robot arm that patches up the{nl}damaged parts of an allied unit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -796,8 +796,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}特殊樹脂を充填して応急修理をする。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Makes emergency repairs by filling them with a special{nl}resin that reinforces the armor.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -815,8 +815,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}【効果】",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}[Effect]",
+   "status": "done",
    "notes": ""
   },
   {
@@ -834,8 +834,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}隣接するユニット１体の修理をする。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Repairs one adjacent unit.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -853,8 +853,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "被弾箇所に装甲を補強する特殊樹脂を充填して",
-   "en": "",
-   "status": "todo",
+   "en": "A mechanism that makes emergency repairs by",
+   "status": "done",
    "notes": ""
   },
   {
@@ -872,8 +872,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}応急修理をする機構。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}filling damaged parts with an armor-reinforcing resin.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}【効果】",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}[Effect]",
+   "status": "done",
    "notes": ""
   },
   {
@@ -910,8 +910,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}自機の耐久値を回復できる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Can restore this unit's HP.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -929,8 +929,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "バスクキール帝国軍最大の機動要塞。",
-   "en": "",
-   "status": "todo",
+   "en": "The largest mobile fortress of the{nl}Baskiel Empire's forces.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -948,8 +948,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}絶対的な防御力を誇り、帝聖モラレイ、総合司令官{nl}ゲイブ・ルーマンなどが立てこもる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Boasts absolute defenses. Holy Emperor{nl}Moralei, Supreme Commander Gabe{nl}Ruman, and others hole up inside.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -967,8 +967,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "民間の複合巨大企業。",
-   "en": "",
-   "status": "todo",
+   "en": "A giant private conglomerate.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -986,8 +986,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}その開発力、開発規模を認められ、地球連邦政府に{nl}協力を要請される。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}In recognition of its ability to develop on a{nl}massive scale, the Earth Federation{nl}government asked it for help.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1005,8 +1005,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}兵器開発に着手したグラスターズは、同じく軍と{nl}協力関係にあった葵財団と手を組み、レグルスを{nl}完成させる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}When Grastars began developing weapons, it joined{nl}hands with the Aoi Foundation, another partner of the{nl}military, and completed the Regulus.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1024,8 +1024,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "２０００年前の金星エル・ドラル政府が発足した環境管理機関。",
-   "en": "",
-   "status": "todo",
+   "en": "An environmental management agency founded 2,000{nl}years ago by the El Doral government of Venus.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1043,8 +1043,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}飛来するいん石やすい星、外敵から金星を守るために兵器開発を手がける。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Developed weapons to protect Venus from meteorites,{nl}comets, and enemies from outside.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}兵器開発に脅威を感じ始めたエル・ドラル政府はゴア・デルの粛正に入り、戦争へと突入してしまう。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}The El Doral government came to see its{nl}weapons as a threat and set out to purge Goa{nl}Del, and the two plunged into war.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1081,8 +1081,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "地球連邦宇宙軍の名称。",
-   "en": "",
-   "status": "todo",
+   "en": "The name of the Earth Federation's space forces.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}ＺＡＸと書いてザックスと読む。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Spelled ZAX, pronounced 'Zacks'.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1119,8 +1119,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "バスクキール帝国軍の無人要塞、ガスクを守るための機動衛星。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "A mobile satellite that protects Gask, the unmanned{nl}fortress of the Baskiel Empire's forces.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1138,8 +1138,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "バスクキール帝国軍第４軍統率下にある１艦隊。",
-   "en": "",
-   "status": "todo",
+   "en": "A fleet under the command of the{nl}Baskiel Empire's 4th Army.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1157,8 +1157,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}ガイチ・カスバ上級少将がこの艦隊の司令を務める{nl}強行機動艦隊。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}A mobile assault fleet led by Senior{nl}Major General Gaichi Kasuba.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1176,8 +1176,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}士官学校のエリートたちを集めた部隊だが、実戦経験のある者はほとんどいない。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}It gathers the elite of the officer academy, but hardly{nl}any of them have combat experience.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1195,8 +1195,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "海軍訓練生部隊ブルーマリンズの母艦。",
-   "en": "",
-   "status": "todo",
+   "en": "The mother ship of the Blue Marines,{nl}the navy's trainee unit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1214,8 +1214,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}主にブルーマリンズ中学クラスが使用している。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Used mainly by the middle school{nl}class of the Blue Marines.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1233,8 +1233,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}レグルスも搬入されている。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}The Regulus is also kept aboard.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1252,8 +1252,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "帝聖モラレイが搭乗している旗艦。",
-   "en": "",
-   "status": "todo",
+   "en": "The flagship that carries Holy Emperor Moralei.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1271,8 +1271,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}モラレイの脳がこの艦に直結され、精神力で操作している。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Moralei's brain is wired directly into the ship, and he{nl}steers it with the power of his mind.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1290,8 +1290,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "第１軍配下の、ギモス率いる強行機動艦隊。",
-   "en": "",
-   "status": "todo",
+   "en": "A mobile assault fleet under the{nl}1st Army, led by Gimos.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,8 +1309,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}アクアプルーブを金星へ運んだ後、地球攻略への先陣をきる。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}After carrying the Aquaprobe to Venus, it{nl}spearheads the attack on Earth.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1328,8 +1328,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "２０００年前、エル・ドラルの民が地球に移民した{nl}ときに使用した宇宙母艦。",
-   "en": "",
-   "status": "todo",
+   "en": "The space carrier used by the people of El Doral when{nl}they migrated to Earth 2,000 years ago.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1347,8 +1347,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}現在の南米にあたる位置に着陸し、地中深く埋もれ{nl}今まで発見されなかった。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}It landed in what is now South America, where it lay{nl}buried deep underground, undiscovered until now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1366,8 +1366,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}究極の兵器、時空砲を装備している。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}It is armed with the ultimate{nl}weapon, the Chrono Cannon.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1385,8 +1385,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "汎用可変戦闘バイク。",
-   "en": "",
-   "status": "todo",
+   "en": "A multipurpose transforming combat bike.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1404,8 +1404,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}戦闘時には、ライダーを保護するスーツタイプに{nl}変形する。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}In battle, it transforms into a suit{nl}that protects the rider.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1423,8 +1423,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "バスクキール帝国軍の本拠地のある惑星。",
-   "en": "",
-   "status": "todo",
+   "en": "The planet where the Baskiel Empire's{nl}forces have their headquarters.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1442,8 +1442,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}４つの衛星、デラ、リグ、カンタス、アスカを持っている。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}It has four moons: Dela, Rig, Cantus, and Asuka.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1461,8 +1461,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}地球から遠く離れた外宇宙に存在する。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}It lies in outer space, far, far away from Earth.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1480,8 +1480,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "ハイパーホールを使用したワープ航行のこと。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "Warp navigation using a Hyperhole.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1499,8 +1499,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "ワープ航路。",
-   "en": "",
-   "status": "todo",
+   "en": "A warp route.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1518,8 +1518,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}外宇宙のバスクキール帝国軍が、太陽系に侵攻する{nl}ために使用した。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}The Baskiel Empire's forces used it to invade the solar{nl}system from outer space.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1537,8 +1537,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}航路といってもワープなので道はなく、実際には{nl}ワープの出入口のことを指す。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Though it is called a route, a warp has no{nl}path. The word really refers to the{nl}entrance and exit of the warp.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1556,8 +1556,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "惑星ナイローゼに首都を置く軍事帝国。",
-   "en": "",
-   "status": "todo",
+   "en": "A military empire with its capital{nl}on the planet Nairose.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1575,8 +1575,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}２０００年前に、外宇宙に離脱したゴア・デル側の{nl}金星人たちが、帝聖モラレイを頭に築き上げた。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Built up under Holy Emperor Moralei by the{nl}Venusians of the Goa Del side, who left for{nl}outer space 2,000 years ago.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1594,8 +1594,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}モラレイの下には総合司令官ゲイブ・ルーマンと、{nl}４元帥がいる。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Below Moralei are Supreme Commander Gabe Ruman{nl}and the Four Marshals.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1613,8 +1613,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}４元帥は惑星ナイローゼの衛星であるデラ、リグ、{nl}カンタス、アスカを統治している。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}The Four Marshals rule Dela, Rig, Cantus, and Asuka,{nl}the moons of the planet Nairose.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1632,8 +1632,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "帝聖モラレイが生み出す生体兵器。",
-   "en": "",
-   "status": "todo",
+   "en": "Bioweapons that Holy Emperor Moralei brings forth.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1651,8 +1651,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}モラレイの分身であるがその能力はオリジナルよりも劣り、形状もかなり異なる。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}They are part of Moralei himself, but weaker than the{nl}original, and very different in shape.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1670,8 +1670,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}それでも宇宙空間での生存が可能で、戦闘機以上の{nl}戦闘力を持っている。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Even so, they can survive in outer space and are more{nl}powerful than a fighter.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1689,8 +1689,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}また、同じくモラレイの分身でありながら、ファージとは異なった性質を持った”シング”という生体兵器も存在する。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}There is also a bioweapon called 'Thing',{nl}likewise a part of Moralei but with a{nl}different nature from the Phage.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1708,8 +1708,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "海軍の訓練生部隊名。",
-   "en": "",
-   "status": "todo",
+   "en": "The name of the navy's trainee unit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1727,8 +1727,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}奈月や雪菜は、ブルーマリンズの中等部に所属して{nl}いる。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Natsuki and Yukina belong to the middle{nl}school division of the Blue Marines.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1746,8 +1746,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}美月とえり子は高等部に、華月は大学部にそれぞれ{nl}所属している。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Mizuki and Eriko are in the high school division, and{nl}Kagetsu is in the university division.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1765,8 +1765,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "奈月が金星遺跡の奥で手に入れたもの。",
-   "en": "",
-   "status": "todo",
+   "en": "What Natsuki found deep inside the ruins on Venus.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1784,8 +1784,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}イクトと深い関わりがある。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}It has deep ties to Ikuto.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1803,8 +1803,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "王妃フレイアの娘。",
-   "en": "",
-   "status": "todo",
+   "en": "Daughter of Queen Freya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1822,8 +1822,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}２０００年前フレイアは赤ん坊のラビスを戦火から{nl}守るために地球のアオイ卿のもとへ送った。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}2,000 years ago, Freya sent the infant Labis to Lord{nl}Aoi on Earth to protect her from the flames of war.{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1841,8 +1841,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "正式名称レグルス６型プロトタイプ。",
-   "en": "",
-   "status": "todo",
+   "en": "Official name: Regulus Type 6 Prototype.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1860,8 +1860,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}ザックスの新鋭機。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}The newest fighter of ZAX.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1879,8 +1879,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}専用の耐Ｇスーツの開発が間に合わず、常人には乗りこなせない。",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Its special anti-G suit was not finished in time, so no{nl}ordinary person can handle it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1898,8 +1898,8 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}全部で４機作製された。{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Four were built in all.{wait}",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -17,8 +17,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{c5}サンプルのトーク  ",
-   "en": "",
-   "status": "todo",
+   "en": "{c5}Sample Talk  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -36,8 +36,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{cF}ＢＧＭストップ{nl}イベントチェック{nl}パワーアップ{nl}ミッション説明ＯＮ／ＯＦＦ{nl}現在ステージターン数{nl}ステージ／ユーザー情報{nl}ビット情報{nl}UNIT RESET{nl}STAGE RESET{nl}流しっぱなしオートデモ{nl}デモ用ゲーム／ステージ２{nl}製品版裏技",
-   "en": "",
-   "status": "todo",
+   "en": "{cF}BGM Stop{nl}Event Check{nl}Power Up{nl}Briefing ON/OFF{nl}Current Stage Turns{nl}Stage/User Info{nl}Bit Info{nl}UNIT RESET{nl}STAGE RESET{nl}Looping Auto Demo{nl}Demo Game: Stage 2{nl}Retail Cheat",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -55,8 +55,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "ミッション説明あり{nl}ミッション説明なし",
-   "en": "",
-   "status": "todo",
+   "en": "Briefing on{nl}Briefing off",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -131,8 +131,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}イベントチェック　",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}Event Check ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -207,8 +207,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "○増やす／×減らす{nl}やめる",
-   "en": "",
-   "status": "todo",
+   "en": "○: more / ×: fewer{nl}Quit",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -226,8 +226,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}{c5}　　　　　　　　　状態表示",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}{c5}         Status",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -245,8 +245,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}{c4}ステージ　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}{c4}Stage     ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -264,8 +264,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}{nl}{c6}ステージターン数　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}{nl}{c6}Stage turns ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -283,8 +283,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "　トータルターン数　",
-   "en": "",
-   "status": "todo",
+   "en": " Total turns ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -302,8 +302,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}{c4}味方ユニット数　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}{c4}Allied units  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -321,8 +321,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "　敵ユニット数　　　",
-   "en": "",
-   "status": "todo",
+   "en": " Enemy units   ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -340,8 +340,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}{nl}{c6}ユーザースコア（面クリア時に加算）{nl}＊生き残ったユニットの撃墜数　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}{nl}{c6}User score (added at stage clear){nl}*Kills by surviving units ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -359,8 +359,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}{c4}敗北ユニット数　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}{c4}Units lost  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -397,8 +397,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}撃墜数　奈月　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Kills  Natsuki  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -416,8 +416,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}　　　　美月　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}    Mizuki  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -435,8 +435,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}　　　　華月　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}    Kagetsu  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -454,8 +454,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}　　　　雪菜　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}    Yukina  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -473,8 +473,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}{nl}{c4}レグルスのユーザーカスタム改造タイプ{cF}{nl}　奈月機-",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}{nl}{c4}Custom type of each Regulus{cF}{nl} Natsuki-",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -492,8 +492,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}　美月機-",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Mizuki-",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -511,8 +511,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}　華月機-",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Kagetsu-",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -530,8 +530,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}　雪菜機-",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Yukina-",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -549,8 +549,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "未改造",
-   "en": "",
-   "status": "todo",
+   "en": "Not modified",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -568,8 +568,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "武器追加",
-   "en": "",
-   "status": "todo",
+   "en": "Extra weapons",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -587,8 +587,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "装甲追加",
-   "en": "",
-   "status": "todo",
+   "en": "Extra armor",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -606,8 +606,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "移動力上昇",
-   "en": "",
-   "status": "todo",
+   "en": "Higher movement",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -720,8 +720,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "奈月{nl}美月{nl}華月{nl}雪菜",
-   "en": "",
-   "status": "todo",
+   "en": "Natsuki{nl}Mizuki{nl}Kagetsu{nl}Yukina",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -739,8 +739,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}{c5}　　　　　　　　ビット情報",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}{c5}         Bit Info",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -929,8 +929,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}ステージ３クリア　　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Stage 3 clear   ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -986,8 +986,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}ステージ１０クリア　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Stage 10 clear  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1062,8 +1062,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}{c4}スリヴァン残機　　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}{c4}Slivans left   ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1081,8 +1081,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}４面被害重度　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Stage 4 heavy damage    ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1100,8 +1100,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}アヴァイール未登場　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Avail not yet out ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1119,8 +1119,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}ＶＲＳ残機　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}VRS units left     ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1138,8 +1138,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}爆弾係　　　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}Bomb carrier       ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1214,8 +1214,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "状態表示{nl}味方全員耐久値１{nl} 敵 全員耐久値１{nl}STAGE CLEAR",
-   "en": "",
-   "status": "todo",
+   "en": "Status{nl}All allies HP 1{nl} All enemies HP 1{nl}STAGE CLEAR",
+   "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },
   {
@@ -1233,8 +1233,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{clr}{c5}　　　　　　　　　状態表示",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}{c5}         Status",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1252,8 +1252,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}{c4}ステージ　　　　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}{c4}Stage     ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1271,8 +1271,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}{nl}{c6}ステージターン数　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}{nl}{c6}Stage turns ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1290,8 +1290,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "　トータルターン数　",
-   "en": "",
-   "status": "todo",
+   "en": " Total turns ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1309,8 +1309,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}{c4}味方ユニット数　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}{c4}Allied units  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1328,8 +1328,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "　敵ユニット数　　　",
-   "en": "",
-   "status": "todo",
+   "en": " Enemy units   ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1347,8 +1347,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}{c4}敗北ユニット数　　",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}{c4}Units lost  ",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1366,8 +1366,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}{nl}{c4}レグルスのユーザーカスタム改造タイプ{cF}{nl}　奈月機-",
-   "en": "",
-   "status": "todo",
+   "en": "{nl}{nl}{c4}Custom type of each Regulus{cF}{nl} Natsuki-",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1385,8 +1385,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}　美月機-",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Mizuki-",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1404,8 +1404,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}　華月機-",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Kagetsu-",
+   "status": "done",
    "notes": "developer debug menu script"
   },
   {
@@ -1423,8 +1423,8 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "{nl}　雪菜機-",
-   "en": "",
-   "status": "todo",
+   "en": "{nl} Yukina-",
+   "status": "done",
    "notes": "developer debug menu script"
   }
  ]

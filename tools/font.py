@@ -17,6 +17,7 @@ Layout of GLYPHS_8 (height 8, cap height 6 on rows 1..6, row 7 reserved for 1px 
 from __future__ import annotations
 
 import argparse
+from functools import cache
 from pathlib import Path
 
 VWF12_HEIGHT = 12
@@ -1438,6 +1439,7 @@ def _pack_rows(rows: list[str], height: int, adv: int, name: str) -> bytes:
     return bytes(out)
 
 
+@cache  # every width call needs the table
 def build_vwf12_tables() -> tuple[bytes, bytes, dict[str, int]]:
     """Return (widths_256B, bitmaps_2048B, width_dict) for 12px VWF."""
     widths = bytearray(256)
@@ -1456,6 +1458,7 @@ def build_vwf12_tables() -> tuple[bytes, bytes, dict[str, int]]:
     return bytes(widths), bytes(bitmaps), wmap
 
 
+@cache
 def build_vwf8_tables() -> tuple[bytes, bytes, dict[str, int]]:
     """Return (widths_256B, bitmaps_1024B, width_dict) for 8px VWF."""
     widths = bytearray(256)

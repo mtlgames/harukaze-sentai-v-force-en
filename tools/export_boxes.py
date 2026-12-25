@@ -74,6 +74,10 @@ EXE_GROUP_MAP: dict[str, str] = {
     "exe_80011AEC": "exe_memcard_hdr",    # 96 px at 0x8002D230
     "exe_80011B18": "exe_memcard_slot",   # 176 px at 0x8002D340
     "exe_80011B3C": "exe_memcard_slot",
+    # Carried only by enemy units that never open the equip screen: drawn in the 12 px font alone (MACH.BIN +0x20)
+    "weapon_63": "weapon_name_enemy",
+    "weapon_64": "weapon_name_enemy",
+    "weapon_65": "weapon_name_enemy",
 }
 
 # Worst-case variable substitutions for width measurement (matching references/pipeline.md §Checks)
@@ -129,11 +133,13 @@ def export_text_tsv(script_dir: Path, out_path: Path, lang: str = "en") -> int:
     for e in entries:
         grp = box_group(e)
         jp = _expand_vars(e["jp"], e["id"])
-        en = _expand_vars(e.get(lang, ""), e["id"]) if e.get(lang) else ""
-        lines.append(f"{e['id']}\t{grp}\t{jp}\t{en}")
+        # {clr} empties the box: one row per page, since only a page is on screen at once
+        pages = [_expand_vars(p, e["id"]) for p in (e.get(lang) or "").split("{clr}")]
+        for n, en in enumerate([p for p in pages if p] or [""], 1):
+            lines.append(f"{e['id']}{f'~{n}' if n > 1 else ''}\t{grp}\t{jp}\t{en}")
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
-    return len(lines)
+    return len(entries)
 
 
 def check_px_budgets(text_path: Path, boxes_path: Path) -> list[str]:
