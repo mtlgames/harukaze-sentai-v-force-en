@@ -60,7 +60,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
       - `Harukaze_Sentai_V-Force_EN_v1.0_Disc1.xdelta` (376,542 B; carries 0.6 MB, `patchaudit.py` ok; patched Disc 1 CRC32 `BE8A3179`, SHA-1 `c8d311231775ee728ba08bfb374aef7b1ee0e4ae`)
       - `Harukaze_Sentai_V-Force_EN_v1.0_Disc2.xdelta` (373,123 B; carries 0.6 MB, `patchaudit.py` ok; patched Disc 2 CRC32 `699D5290`, SHA-1 `4c79a774e21190a152a0d2314669bdd1dbc4d718`)
       - `Harukaze_Sentai_V-Force_EN_v1.0_Disc3.xdelta` (369,977 B; carries 0.6 MB, `patchaudit.py` ok; patched Disc 3 CRC32 `A9DD19AD`, SHA-1 `e97db70e819121b5ade228704f0d515197ccbf1d`)
-- **Next:** Awaiting owner approval to publish v1.0 release (`gh release create` and repo visibility are owner-only per D9).
+  - v1.0 published 2026-12-25 on the owner's go-ahead (D10): https://github.com/mtlgames/harukaze-sentai-v-force-en/releases/tag/v1.0
+- **Next:** fix player reports from GitHub issues. Human QA: `python -X utf8 tools/run_skill.py humanqa.py serve --orca --rom build/vforce_en_disc1.cue --play-arg=--strings=build/strings.tsv --play-arg=--hook=tools/debug/textcover_hook.lua`.
 - **Not checked:** dump hashes against Redump (no entry found); "Ving Best" re-release (SLPS-02340..02342) and Saturn version are out of scope.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing that stops work. Would help:

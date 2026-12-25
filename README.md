@@ -9,6 +9,11 @@ This repository holds no copyrighted game data or pre-patched ROMs; you need you
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a
 PlayStation memory card save (`.mcd`) or savestate helps most.
 
+| | |
+|---|---|
+| ![Title screen](docs/screenshots/01_title.png) | ![Battle dialogue](docs/screenshots/02_dialogue.png) |
+| ![Animated battle](docs/screenshots/03_battle.png) | ![Map command menu](docs/screenshots/04_map.png) |
+
 ## Translation status
 
 | Part | Status |

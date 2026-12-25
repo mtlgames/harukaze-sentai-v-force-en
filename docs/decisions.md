@@ -17,3 +17,4 @@ D1-D9 are the owner's standing answers for unattended runs (harness prompt), not
 | D7 | 2026-12-25 | Existing saves or states | provide, none | None; build the debug tool. |
 | D8 | 2026-12-25 | Review agent | agent:model:effort | `claude:claude-opus-5-6:high`, run with the skill's `review_agent.py`. |
 | D9 | 2026-12-25 | Publishing | agent, owner | Owner only: no `gh release create`, no visibility change. The run ends at a verified release zip. |
+| D10 | 2026-12-25 | Publish v1.0 | publish, hold | Publish: the user approved it after the human QA session was set up (no reports filed). Covers v1.0 only; D9 still holds for later releases. |

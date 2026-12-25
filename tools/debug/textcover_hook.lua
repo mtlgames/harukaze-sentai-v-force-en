@@ -39,6 +39,8 @@ local function emit(id)
   if not seen[id] then
     seen[id] = true
     L.log(string.format("TEXT %08X", id))
+  elseif L.text then  -- humanqa only: repeat reads keep a report's recency right
+    L.text(id)
   end
 end
 
