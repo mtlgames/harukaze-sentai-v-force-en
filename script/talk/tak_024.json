@@ -112,7 +112,7 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}これにより外宇宙のバスクキール帝国と、太陽系は{nl}直結された。{wait}",
-   "en": "{nl}It connected the Baskiel Empire in outer space{nl}directly to the solar system.{wait}",
+   "en": "{nl}It connected the Baskiel Empire in deep space{nl}directly to the solar system.{wait}",
    "status": "done",
    "notes": ""
   },
@@ -1461,7 +1461,7 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}地球から遠く離れた外宇宙に存在する。{wait}",
-   "en": "{nl}It lies in outer space, far, far away from Earth.{wait}",
+   "en": "{nl}It lies in deep space, far, far away from Earth.{wait}",
    "status": "done",
    "notes": ""
   },
@@ -1518,7 +1518,7 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}外宇宙のバスクキール帝国軍が、太陽系に侵攻する{nl}ために使用した。",
-   "en": "{nl}The Baskiel Empire's forces used it to invade the solar{nl}system from outer space.",
+   "en": "{nl}The Baskiel Empire's forces used it to invade the solar{nl}system from deep space.",
    "status": "done",
    "notes": ""
   },

@@ -114,7 +114,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "こんな戦いで、お前たちを死なせたくはない。",
-   "en": "I do not want you to die in a battle like this one.",
+   "en": "I do not want you to die in so worthless a battle.",
    "status": "done",
    "notes": ""
   },
@@ -205,7 +205,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "情報など持っていないがな。",
-   "en": "So I have no information at all.",
+   "en": "So, of course, I have no such information.",
    "status": "done",
    "notes": ""
   }

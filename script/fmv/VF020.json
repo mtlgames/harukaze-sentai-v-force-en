@@ -62,7 +62,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "敵機動部隊および、敵基地攻撃のご命令を。このままでは、ガイチ様のご出世にも影響があるかと。",
-   "en": "Please order an attack on the{nl}enemy's strike force and base.{clr}This could even affect your promotion, Gaichi-sama.",
+   "en": "Please order an attack on the{nl}enemy's strike force and base.{clr}If this goes on, it could even hurt{nl}your promotion, Gaichi-sama.",
    "status": "done",
    "notes": ""
   },
@@ -88,7 +88,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "今回のこの侵攻作戦には、疑問が多いとは思わんか。",
-   "en": "Do you not think too much about this{nl}invasion is questionable?",
+   "en": "Do you not find much about this invasion questionable?",
    "status": "done",
    "notes": ""
   },

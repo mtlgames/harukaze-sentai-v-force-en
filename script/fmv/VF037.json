@@ -140,7 +140,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "この地で亡くなった先人の、残留意識が強いせいか、",
-   "en": "Perhaps the lingering will of those{nl}who died here is so strong,",
+   "en": "Perhaps it comes from the strong lingering{nl}will of those who died here,",
    "status": "done",
    "notes": ""
   },
@@ -231,7 +231,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "葵財閥の総力を挙げ、以前から回収作業が、南米において進められております。",
-   "en": "The Aoi Conglomerate has thrown everything into{nl}recovering it, in South America.",
+   "en": "The Aoi Conglomerate has long thrown everything into{nl}recovering it, in South America.",
    "status": "done",
    "notes": ""
   },
@@ -322,7 +322,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "敵艦隊が、衛星の影より出現。",
-   "en": "Enemy fleet emerging from behind the satellite!",
+   "en": "Enemy fleet emerging from behind Venus!",
    "status": "done",
    "notes": ""
   },
@@ -374,7 +374,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "衛星へ、敵艦隊を押し込む!",
-   "en": "Push the enemy fleet back to the satellite!",
+   "en": "Push the enemy fleet back!",
    "status": "done",
    "notes": ""
   },

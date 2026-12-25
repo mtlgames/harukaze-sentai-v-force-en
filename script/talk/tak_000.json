@@ -872,7 +872,7 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "奈月たちのところが１番大変だった{nl}みたいね。{nl}ほかの人たちはとっくに戻ってきて{nl}休んでいるわよ！{wait}",
-   "en": "Looks like you had it{nl}the worst, Natsuki.{nl}The others got back ages ago, and{nl}they're already taking it easy!{wait}",
+   "en": "Looks like your group had{nl}it the worst, Natsuki.{nl}The others got back ages ago, and{nl}they're already taking it easy!{wait}",
    "status": "done",
    "notes": ""
   },

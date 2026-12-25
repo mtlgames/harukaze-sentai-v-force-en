@@ -207,7 +207,7 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "わたしたちだけで残りの戦艦すべてを片付けないといけないの！？{wait}",
-   "en": "We have to take out all the battleships{nl}that are left by ourselves!?{wait}",
+   "en": "We have to take out all the{nl}remaining battleships by ourselves!?{wait}",
    "status": "done",
    "notes": ""
   },

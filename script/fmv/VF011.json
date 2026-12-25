@@ -10,7 +10,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "やっほー!やっぱ落ち着くなー!",
-   "en": "Yahoo! Yep, nothing beats this place!",
+   "en": "Yahoo! Ahh, it's always so calming here!",
    "status": "done",
    "notes": ""
   },
@@ -140,7 +140,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "私の場合、数魔お兄様の影響が大きいわね。",
-   "en": "In my case, it is mostly the{nl}influence of my brother Kazuma.",
+   "en": "For me, it is mostly Kazuma. He is like a brother to me.",
    "status": "done",
    "notes": ""
   },

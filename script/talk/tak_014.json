@@ -663,7 +663,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}バスクキールではイクトを始め{nl}生体兵器を研究していましたから。{wait}",
-   "en": "{clr}After all, Baskiel has been{nl}researching bioweapons,{nl}Ikuto among them.{wait}",
+   "en": "{clr}After all, Baskiel has been{nl}studying bioweapons,{nl}starting with Ikuto.{wait}",
    "status": "done",
    "notes": ""
   },

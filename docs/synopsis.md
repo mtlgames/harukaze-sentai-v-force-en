@@ -1,7 +1,7 @@
 # Synopsis - Harukaze Sentai V-Force
 
 Read from the script and the 58 movie transcripts (`script/fmv/`), 15 linear stages, no routes. Story order inside a
-stage: movies, pre-sortie talk, battle, after-battle talk. Each game-over line sits at the top of its stage file.
+stage: movies (order of the game's own movie viewer, TAK 021), pre-sortie talk, battle, after-battle talk. Each game-over line sits at the top of its stage file.
 
 ### Who is who
 - **Natsuki Aoi** (15, heroine), **Mizuki** (17), **Kagetsu** (20): the three Aoi sisters, trainees of the Blue Marines.
@@ -25,7 +25,7 @@ Moralei Oyster, brother of Queen Freya. The queen's son Ikuto became the weapon 
 Goa Del fled to outer space and became the Baskiel Empire; the royal side sailed to Earth, sending the infant Labis ahead.
 
 ## Stage 1 - Baskiel Empire Attacks!
-scripts: fmv/VF064.json fmv/VF070.json fmv/VF001.json fmv/VF065.json fmv/VF003.json fmv/VF004.json talk/tak_000.json fmv/VF005.json
+scripts: fmv/VF070.json fmv/VF064.json fmv/VF001.json fmv/VF065.json fmv/VF003.json fmv/VF004.json talk/tak_000.json fmv/VF005.json
 In 2008 an unknown object appears over Venus; 15 years later Baskiel invades. Natsuki, alone on patrol, meets the first
 raiders. Yukina arrives to help and to gloat.
 
@@ -52,7 +52,7 @@ Gimos attacks the Moon base, then withdraws to save his crew. Eriko's signal goe
 a fourth Regulus is mentioned.
 
 ## Stage 7 - To Venus
-scripts: fmv/VF018.json fmv/VF017.json talk/tak_006.json fmv/VF019.json
+scripts: fmv/VF017.json fmv/VF018.json talk/tak_006.json fmv/VF019.json
 Yukina arrives in the fourth Regulus and Eriko aboard the Etude 2. Tsurugi blocks the way. Natsuki, out of fuel, hears a
 voice from Venus and lands there with Yukina.
 
@@ -62,15 +62,15 @@ Above Venus, Mizuki and Kagetsu fight Dain. Below, the two girls meet Gaichi in 
 for Yukina and Natsuki (hint of the royal blood), and Natsuki takes the plate.
 
 ## Stage 9 - Regulus Destroyed
-scripts: fmv/VF023.json fmv/VF024.json fmv/VF022.json talk/tak_008.json fmv/VF025.json
+scripts: fmv/VF022.json fmv/VF023.json fmv/VF024.json talk/tak_008.json fmv/VF025.json
 Both Regulus units are wrecked. The girls run for the VRS defense line on Delta Libers, covered by Hizaki's squad.
 
 ## Stage 10 - Altamira, Launch!
-scripts: fmv/VF027.json fmv/VF026.json talk/tak_009.json fmv/VF028.json
+scripts: fmv/VF026.json fmv/VF027.json talk/tak_009.json fmv/VF028.json
 Raiser attacks the VRS base and is lured into its explosion. Natsuki and Yukina fly the new Altamira.
 
 ## Stage 11 - Gimos Returns
-scripts: fmv/VF061.json fmv/VF031.json fmv/VF030.json fmv/VF032.json talk/tak_010.json fmv/VF029.json fmv/VF033.json
+scripts: fmv/VF061.json fmv/VF029.json fmv/VF030.json fmv/VF031.json fmv/VF032.json talk/tak_010.json fmv/VF033.json
 Gimos and Dain throw everything at the fleet. Stella interferes in Gimos's battle; Natsuki is hit, and the plate wakes
 Ikuto, who destroys the enemy. Gimos dies content. Gaichi deserts to Earth.
 
@@ -84,12 +84,12 @@ scripts: fmv/VF037.json talk/tak_012.json fmv/VF038.json
 One girl plants a bomb in the fortress Gask. Getsuei arrives with the V-Force fleet and the ancient ship Zenius.
 
 ## Stage 14 - Emperor Moralei Oyster
-scripts: fmv/VF042.json fmv/VF041.json fmv/VF040.json fmv/VF039.json talk/tak_013.json fmv/VF043.json
+scripts: fmv/VF039.json fmv/VF040.json fmv/VF041.json fmv/VF042.json talk/tak_013.json fmv/VF043.json
 Moralei's psychic waves take hold of Ikuto. Tsurugi reappears. Fokkas falls; the Bask fleet is pulled into the Sun, and Ikuto
 vanishes.
 
 ## Stage 15 - The Final Battle
-scripts: fmv/VF047.json fmv/VF048.json fmv/VF045.json fmv/VF046.json fmv/VF044.json talk/tak_014.json fmv/VF049.json fmv/VF050.json fmv/VF051.json fmv/VF052.json
+scripts: fmv/VF044.json fmv/VF045.json fmv/VF046.json fmv/VF047.json fmv/VF048.json talk/tak_014.json fmv/VF049.json fmv/VF050.json fmv/VF051.json fmv/VF052.json
 Ikuto is found but Moralei is inside him, and the friends must fire on him. Moralei dies saying this was only a test.
 Ikuto is lost. The Aquaprobe is destroyed. Zai Semix plans the next war while the girls go back to bickering.
 

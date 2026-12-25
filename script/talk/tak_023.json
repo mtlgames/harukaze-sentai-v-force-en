@@ -530,7 +530,7 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}海軍訓練部隊ブルー・マリンズの訓練生。{nl}織田電器産業会長の孫娘（養女）。{nl}プライドが高く、目立ちたがり屋の新し物好き。{wait}",
-   "en": "{clr}A trainee in the Blue Marines, a navy training unit.{nl}Adopted granddaughter of the{nl}chairman of Oda Electric.{wait}{clr}Proud, loves the limelight, and always{nl}wants the newest thing.{wait}",
+   "en": "{clr}A trainee in the Blue Marines, a navy training unit.{nl}Adopted into the family of the{nl}chairman of Oda Electric.{wait}{clr}Proud, loves the limelight, and always{nl}wants the newest thing.{wait}",
    "status": "done",
    "notes": ""
   },
@@ -1290,7 +1290,7 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}巨大複合企業グラスターズの総帥。{nl}自社で設計した戦闘母艦エチュード２に搭乗。{nl}冷静沈着で正確な判断を下す。{wait}",
-   "en": "{clr}President of the giant conglomerate Grastars. Sails on{nl}the Etude 2, a battle carrier designed by his own{nl}company. Cool and composed, with precise judgment.{wait}",
+   "en": "{clr}Head of the giant conglomerate Grastars. Sails on{nl}the Etude 2, a battle carrier designed by his own{nl}company. Cool and composed, with precise judgment.{wait}",
    "status": "done",
    "notes": ""
   },

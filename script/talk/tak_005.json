@@ -264,7 +264,7 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "{clr}奈月さん、地球にいるシリウスから{nl}通信が来ていますよ。{wait}",
-   "en": "{clr}Natsuki-san, there is a message for{nl}you from the Sirius on Earth.{wait}",
+   "en": "{clr}Natsuki-san, there is a call for{nl}you from the Sirius on Earth.{wait}",
    "status": "done",
    "notes": ""
   },
@@ -1062,7 +1062,7 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "うん。{nl}数魔さんは？{wait}",
-   "en": "Yeah.{nl}What about you, Kazuma-san?{wait}",
+   "en": "Okay.{nl}What about you, Kazuma-san?{wait}",
    "status": "done",
    "notes": ""
   },

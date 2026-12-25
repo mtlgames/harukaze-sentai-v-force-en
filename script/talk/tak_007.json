@@ -74,7 +74,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "やはりレグルスが半分になった{nl}状態では無理があったようですね。{wait}",
-   "en": "It seems it was too much to ask with{nl}only half our Regulus units.{wait}",
+   "en": "As I feared, it was too much to ask{nl}with only half our Regulus units.{wait}",
    "status": "done",
    "notes": ""
   },
@@ -359,7 +359,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "あの子たちのぶんまで{nl}がんばりましょう！{wait}",
-   "en": "Let's fight hard enough for{nl}the both of them!{wait}",
+   "en": "Let's fight hard enough to{nl}make up for the two of them!{wait}",
    "status": "done",
    "notes": ""
   },

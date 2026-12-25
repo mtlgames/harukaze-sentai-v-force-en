@@ -568,7 +568,7 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "ハイパーホールでワープしようとして{nl}います！{wait}",
-   "en": "They're trying to warp out{nl}through a Hyperhole!{wait}",
+   "en": "They are trying to warp out{nl}through a Hyperhole!{wait}",
    "status": "done",
    "notes": ""
   },

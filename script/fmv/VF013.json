@@ -335,7 +335,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "君たちはレグルスで宇宙へ上がり、衛星軌道上のエチュード2と合流、補給、換装を行い、月に向かいなさい。",
-   "en": "Take Regulus up to space and join the Etude 2 in orbit.{clr}Once resupplied and refitted, head for the Moon.",
+   "en": "Take the Regulus up to space and{nl}join the Etude 2 in orbit.{clr}Once resupplied and refitted, head for the Moon.",
    "status": "done",
    "notes": ""
   },
@@ -348,7 +348,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "レグルスのAPPシステムは、まだチェックしていないんじゃなかったっけ?",
-   "en": "Didn't we still have to check Regulus's APP system?",
+   "en": "Didn't we still have to check the{nl}Regulus's APP system?",
    "status": "done",
    "notes": ""
   },

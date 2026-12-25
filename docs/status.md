@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate, not started. Last build: Phase 5 VWF engine + marker Disc 1 verified (53/53 cold-boot scenes + 95-glyph torture test + 47/47 box groups measured, 2026-12-25).
+- **Phase:** 7. Insert, fit, check, not started. Last build: English script and graphics on all 3 discs (2026-12-25); movies still play without subtitles.
 - **Done:**
   - Phase 0, setup: emulator, BIOS, disc tools fetched; self-check and smoke pass; guard and pre-commit hooks work.
   - Phase 1, research and recon: full RE documented in [docs/re/README.md](re/README.md) (`discs-and-memory.md`,
@@ -34,7 +34,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tbl/en.tbl` + `tools/insert.py` + `tools/romdiff.py` + `build.py`: inserts EXE strings (in-place or relocated to `0x801E3000+` with full `ptr` + `lui`/`addiu` verification and `romdiff --writes` check), fixed 18-byte `MACH`/`PILOT`/`WEAPON` names, and rebuilt `TAK\0` scripts in `TALK/TALK.BPE` (`56.7 KB` in marker build). Enforces all 12 verified inline-copy / `sprintf` buffer caps (incl. `exe_80011C94` <= 60 B for its 80 B stack buffer).
     - Marker build (`build/vforce_en_marker_disc1.cue`) passed cold-boot smoke (both JIT and `--debugger` R3000 interpreter), `53/53` cold-boot debug scenes, 3 viewer box proofs, 95-glyph + double-space + comma + unaligned `○×△□…♪―` torture test, and `jp_left.py` (0 missed Japanese in `MACH`/`PILOT`/`WEAPON`/`TALK.BPE` and only `DISK.ID` magic in EXE).
     - `tools/export_boxes.py` + `docs/boxes.tsv`: all 1,715 translatable strings mapped to 47 measured box groups with cold-boot marker proof shots; `boxes.py` and VWF pixel check exit 0.
-- **Next:** Phase 6, translate script batches in parallel (plus glossary & reviewer/story-pass QA) and redraw all 29 surveyed graphics-text items (G01–G29) in English.
-- **Not checked:** dump hashes against Redump (no entry found); "Ving Best" re-release (SLPS-02340..02342) and Saturn version are out of scope.
+  - Phase 6, translate: all 2,547 entries in English, reviewed line by line and chapter by chapter; graphics redrawn:
+    - Script: `script/*.json`, `script/talk/` (1,786 entries) and `script/fmv/VFnnn.json` (761 timed subtitles, credits and songs for the 57 movies with words; VF066 has none). `tools/batches.py lint` also fails on a lost `{wait}` and on untranslated `……`/`！` lines.
+    - Movies: `tools/fmv_transcribe.py` heard the Japanese (no text on the discs). Entry = one spoken line; `{clr}` splits it into cards that share its time by text length. Boxes: `fmv_sub` (288 px, 2 lines, bottom), `fmv_credit` (288 px, 5 lines, top). `tests/test_fmv.py` checks order, overlap and reading speed (22.5 characters a second at most).
+    - Which movie plays where: TAK opcode `0x2B`, first argument = movie number; order per stage in `docs/synopsis.md` (`scripts:` lines).
+    - Graphics: `tools/gfx.py` + `gfx/labels.tsv` redraw G01–G29 and are part of the build; `tests/test_gfx.py` checks every row.
+    - Reviews: 16 chapters, accuracy and story pass, by `claude:claude-opus-5-6:high`; story verdicts in `work/qa/story/verdicts/`. After any script edit: `batches.py chapters`, `qa_gate.py init`, re-review what `todo` lists.
+- **Next:** Phase 7, insert, fit, check: the runtime subtitle overlay for the movies (hooks `0x80022BDC`/`0x800232D4`, `docs/re/movies.md`) reading `script/fmv/`; one-command check; settle `docs/polish.md`.
+- **Not checked:** the English text screen by screen in the emulator (phase 8); dump hashes against Redump (no entry found); "Ving Best" re-release (SLPS-02340..02342) and Saturn version are out of scope.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing.
+- **Waiting on the user:** nothing that stops work. Would help:
+  - A Japanese speaker's ear on movie lines judged from unclear audio: VF041 (Getsuei's explanation), VF046_01, VF047_02 (Natsuki or Gaichi speaking?), VF049 (Moralei's last words), VF013_17, VF022_36, VF034_09, VF037_25, VF037_29.
+  - Credit names whose reading is a best guess: Hideyuki Usutani, Yuko Kami, Takaharu Nagasaki, Shigeki Noda, Yoyo Hatano, Tomomasa Ishikawa, Hirotsugu Nakagawa, Naohiro Washio, Kiriko Masuzu, Yu House.

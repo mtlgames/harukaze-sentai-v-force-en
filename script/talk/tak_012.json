@@ -55,7 +55,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}やっぱり上手くいきませんわ！！{wait}",
-   "en": "{clr}I knew it would not go so smoothly!{wait}",
+   "en": "{clr}I knew this would never work!{wait}",
    "status": "done",
    "notes": ""
   },
@@ -1404,7 +1404,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "でも、何とかなるもんだね！",
-   "en": "Still, these things do work out{nl}somehow, don't they!",
+   "en": "But hey, it all worked out{nl}somehow, didn't it!",
    "status": "done",
    "notes": ""
   },

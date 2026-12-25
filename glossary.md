@@ -75,6 +75,20 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ミブ | Mibu |  | Mibu Bellett |  |
 | ティーニー | Teeny |  | Teeny Kissin |  |
 | リダイア | Lydia |  | Lydia Duitner |  |
+| ギモス・フォルン | Gimos Forn |  |  |  |
+| ステラ・グラス | Stella Glass |  |  |  |
+| ダイン・アンザス | Dain Anzas |  |  |  |
+| ライザー・ハザート | Raiser Hazart |  |  |  |
+| ツルギ・ドッグレス | Tsurugi Dogless |  |  |  |
+| ゲイブ・ルーマン | Gabe Ruman |  |  |  |
+| ゲルーヌ・ヘレンズ | Gerune Helens |  |  |  |
+| フォッカス・トリノ | Fokkas Torino |  |  |  |
+| ザイ・セミックス | Zai Semix |  |  |  |
+| ミブ・ベレット | Mibu Bellett |  |  |  |
+| ティーニー・キシン | Teeny Kissin |  |  |  |
+| リダイア・ドゥイトナー | Lydia Duitner |  |  |  |
+| ラスクナ | Raskuna |  | Gaichi's mother; heard in a movie only |  |
+| マズナーク | Maznak |  | emperor in the prologue; heard in a movie only |  |
 | アオイ卿 | Lord Aoi |  |  |  |
 | バジャー | Badger |  | Hizaki's cat |  |
 

@@ -11,6 +11,9 @@
 - **`ZMOV/BTL.STR` & `ZMOV/BTL.BIN`:** Battle animation FMV clips (Disc 1 & 2 identical: 221 MB; Disc 3: 175 MB). `BTL.BIN` (4,608 B) holds sector offsets/lengths.
 - **`ZMOV/CVOICE.XA`** (3,942 KB, identical across all 3 discs): Short battle voice clips (`\ZMOV\CVOICE.XA;1`).
 
+TAK opcode `0x2B` plays a movie; its first argument is the number (verified: 170 uses in `TALK.BPE`, 58 distinct values, all of them
+existing `VF` files). Play order per stage: `scripts:` lines in `docs/synopsis.md`.
+
 ## 2. Credits & Burned-In Video Text (verified: `ffmpeg` frame inspection)
 
 - **`VF070.STR` (Opening Theme "Wind"):** Contains burned-in Japanese staff credits and title card over anime footage + `製作 VING ビング株式会社` end card.

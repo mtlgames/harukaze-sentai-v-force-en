@@ -10,7 +10,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "先ほど敵部隊が地球に侵入し、現在エリア36にて第58飛行隊と交戦中という報告が届いた。",
-   "en": "Enemy troops have entered Earth's atmosphere.{clr}They are now in combat with the{nl}58th Squadron in Area 36.",
+   "en": "An enemy force has entered Earth's atmosphere.{clr}It is now in combat with the 58th Squadron in Area 36.",
    "status": "done",
    "notes": ""
   },
@@ -23,7 +23,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "我が艦隊は訓練艦隊ではあるが、訓練生としてではなく、戦術士官としての自覚を持って臨んでほしい。",
-   "en": "Ours is a training fleet, but I want you{nl}to go in not as trainees,{clr}but as officers, fully aware that you{nl}hold a tactical command.",
+   "en": "Ours is a training fleet, but I want you{nl}to go in not as trainees,{clr}but with the mindset of tactical officers.",
    "status": "done",
    "notes": ""
   },
