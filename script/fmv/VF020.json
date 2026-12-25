@@ -88,7 +88,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "今回のこの侵攻作戦には、疑問が多いとは思わんか。",
-   "en": "Do you not find this invasion full of questions?",
+   "en": "Do you not think too much about this{nl}invasion is questionable?",
    "status": "done",
    "notes": ""
   },
@@ -244,7 +244,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "言葉はわかるんだろ?",
-   "en": "You understand me, no?",
+   "en": "You do understand our words?",
    "status": "done",
    "notes": ""
   },

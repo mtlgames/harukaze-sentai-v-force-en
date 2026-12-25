@@ -10,7 +10,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "各艦、中央作戦本部よりモラレイの救難信号をキャッチし、その数分後に反応が消えたという報告が届きました。",
-   "en": "All ships picked up Moralei's distress{nl}signal from central command.{clr}Some minutes later, we are told, it went silent.",
+   "en": "All ships and central command report that they picked{nl}up Moralei's distress signal.{clr}Some minutes later, it went silent.",
    "status": "done",
    "notes": ""
   },

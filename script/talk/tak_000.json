@@ -226,7 +226,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}あなた、なんにも考えていないんですわね。{wait}{clr}戦闘中に、町の中の基地に着陸できてしまう戦闘機がどこにありまして？{wait}",
-   "en": "{clr}You really don't think at all, do you?{wait}{clr}Where in the world is there a fighter{nl}plane that can land on a base in the{nl}middle of a city during a battle?{wait}",
+   "en": "{clr}You really do not think at all, do you?{wait}{clr}Where in the world is there a fighter{nl}plane that can land on a base in the{nl}middle of a city during a battle?{wait}",
    "status": "done",
    "notes": ""
   },
@@ -549,8 +549,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}！",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}!",
+   "status": "done",
    "notes": ""
   },
   {

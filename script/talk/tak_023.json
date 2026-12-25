@@ -112,7 +112,7 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}金星人が移民に使った巨大戦艦を改修して{nl}Ｖフォース艦隊を建造、ＺＡＸ艦隊の援護をする。{wait}",
-   "en": "{clr}Refitted the giant battleship the people of Venus used{nl}to migrate, built the V-Force fleet around it, and{nl}comes to the aid of the ZAX fleet.{wait}",
+   "en": "{clr}Refits the giant battleship the people of Venus used{nl}to migrate, builds the V-Force fleet around it, and{nl}comes to the aid of the ZAX fleet.{wait}",
    "status": "done",
    "notes": ""
   },
@@ -340,7 +340,7 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}男には頼られるが、女性士官には無視されている。{wait}",
-   "en": "{clr}Men look up to him, but the female officers ignore him.{wait}",
+   "en": "{clr}Men count on him, but the female officers ignore him.{wait}",
    "status": "done",
    "notes": ""
   },
@@ -1442,7 +1442,7 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}ザイ元帥を快く思わない一人。{nl}水面下でザイの情報を探り出そうとしているが、{nl}なかなかうまくいかない。{wait}",
-   "en": "{clr}One of those who think little of Marshal Zai. Has been{nl}trying to dig up information on Zai behind the scenes,{nl}but with little success.{wait}",
+   "en": "{clr}One of those who bear no love for Marshal Zai. Has{nl}been trying to dig up information on him behind the{nl}scenes, but with little success.{wait}",
    "status": "done",
    "notes": ""
   },

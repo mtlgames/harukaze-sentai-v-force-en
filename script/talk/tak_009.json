@@ -321,7 +321,7 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "金星は戦闘中だって、{nl}さっき言っていたわ。{wait}",
-   "en": "She said just now that{nl}there's fighting on Venus.{wait}",
+   "en": "They said a moment ago that{nl}there's fighting on Venus.{wait}",
    "status": "done",
    "notes": ""
   },
@@ -473,7 +473,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}おまけに用心深くて、{nl}最悪だそうよ！{wait}",
-   "en": "{clr}On top of that, it's cautious.{nl}They say it's the worst!{wait}",
+   "en": "{clr}On top of that, it's cautious.{nl}A total nightmare, they say!{wait}",
    "status": "done",
    "notes": ""
   },

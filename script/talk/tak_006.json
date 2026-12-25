@@ -55,7 +55,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}なんなのですぅ！？{nl}まだ宇宙に来たばかりですのにっ！！{wait}",
-   "en": "{clr}What is the meaning of this!?{nl}I have only just arrived in space!{wait}",
+   "en": "{clr}What is the meaning of thiiis!?{nl}And when I have only just{nl}arrived in space!{wait}",
    "status": "done",
    "notes": ""
   },
@@ -777,7 +777,7 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "そう、地球からエチュード２に乗って……{wait}{nl}",
-   "en": "That's right. We boarded the{nl}Etude 2 from Earth...",
+   "en": "That's right. We boarded the{nl}Etude 2 from Earth...{wait}{nl}",
    "status": "done",
    "notes": ""
   },
@@ -1062,8 +1062,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}…{pause}…{pause}{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}...{pause}...{pause}{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1176,7 +1176,7 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "今回の任務は……{wait}{nl}",
-   "en": "Your mission this time is...{nl}",
+   "en": "Your mission this time is...{wait}{nl}",
    "status": "done",
    "notes": ""
   },

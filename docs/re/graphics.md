@@ -49,6 +49,10 @@ Raw linear 4bpp chunks blitted via `0x8001B8F4(win, x, y, w, h, parts_ptr + off)
 
 ## 3. Complete Graphics-Text Inventory (In Scope per Decision D5)
 
+All 29 rows are redrawn by `tools/gfx.py` (wording and places in `gfx/labels.tsv`, which wins over "Proposed English");
+none is kept Japanese. `tests/test_gfx.py` fails if a row still holds the original pixels. Burned-in movie text (title card,
+credits) stays in the picture, with English over it from `script/fmv/` (`fmv_credit`).
+
 | ID | File & Entry / Offset | Size | Original Japanese | Proposed English | Notes |
 |---|---|---|---|---|---|
 | G01 | `WALL/WALL.BPE[001]` | 320×240 TIM | はるかぜ戦隊 Vフォース | Harukaze Sentai / V-FORCE | Title logo; official `V FORCE` emblem appears in `WALL.BPE[002]` |

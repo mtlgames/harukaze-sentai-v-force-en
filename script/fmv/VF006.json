@@ -23,7 +23,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "我が艦隊は訓練艦隊ではあるが、訓練生としてではなく、戦術士官としての自覚を持って臨んでほしい。",
-   "en": "Ours is a training fleet, but I want you{nl}to go in not as trainees,{clr}but fully aware that you are tactical officers.",
+   "en": "Ours is a training fleet, but I want you{nl}to go in not as trainees,{clr}but as officers, fully aware that you{nl}hold a tactical command.",
    "status": "done",
    "notes": ""
   },
@@ -36,7 +36,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "君たちは一番足の速いレグルスでの出撃となる。",
-   "en": "You will sortie in Regulus, the fastest craft we have.",
+   "en": "You will sortie in the Regulus, the{nl}fastest craft we have.",
    "status": "done",
    "notes": ""
   },

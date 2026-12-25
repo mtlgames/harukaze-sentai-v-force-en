@@ -264,7 +264,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "うそっ！{nl}レグルスがやられるなんて！{wait}",
-   "en": "No way!{nl}A Regulus, shot down!?{wait}",
+   "en": "No way!{nl}I got shot down in a Regulus!?{wait}",
    "status": "done",
    "notes": ""
   },
@@ -682,7 +682,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}装備中の武器は黄色で表示されるわ。{nl}同じ武器を重複していくつも装備することも自由にできるわよ。{wait}{clr}でも画面右上に表示されている、{nl}”装備可能最大数”を越えて装備する事はできないわ。{wait}{pause}",
-   "en": "{clr}Weapons you have equipped are shown{nl}in yellow. You're also free to equip{nl}several of the same weapon.{wait}{clr}But you can't go over the 'Equip' limit{nl}shown at the top right of the screen.{pause}",
+   "en": "{clr}Weapons you have equipped are shown{nl}in yellow. You're also free to equip{nl}several of the same weapon.{wait}{clr}But you can't go over the 'Equip' limit{nl}shown at the top right of the screen.{wait}{pause}",
    "status": "done",
    "notes": ""
   },
@@ -929,7 +929,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "あの加速がたまらないぜ！{wait}",
-   "en": "That acceleration is a killer!{wait}",
+   "en": "Man, I can't get enough{nl}of that acceleration!{wait}",
    "status": "done",
    "notes": ""
   },
@@ -1081,7 +1081,7 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "今回の任務は……{wait}{nl}",
-   "en": "Your mission this time is...{nl}",
+   "en": "Your mission this time is...{wait}{nl}",
    "status": "done",
    "notes": ""
   },

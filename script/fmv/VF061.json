@@ -101,7 +101,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "あの子を守ってください。",
-   "en": "Please protect that child.",
+   "en": "Please protect her.",
    "status": "done",
    "notes": ""
   },
@@ -373,8 +373,8 @@
    "speaker": "Narrator",
    "box": "fmv_sub",
    "max": 0,
-   "jp": "全環境型至高生体兵器、",
-   "en": "The ultimate bioweapon,",
+   "jp": "全環境型思考生体兵器、",
+   "en": "The all-environment thinking bioweapon,",
    "status": "done",
    "notes": ""
   },

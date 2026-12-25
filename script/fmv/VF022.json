@@ -426,7 +426,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "あの中、暑いんですもの。",
-   "en": "But it was so hot in there.",
+   "en": "But it is so hot in there.",
    "status": "done",
    "notes": ""
   },
@@ -439,7 +439,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "あんな格好で、この私が戦えるわけないでしょ?",
-   "en": "You cannot expect me to fight looking like this!",
+   "en": "You cannot expect me, of all people,{nl}to fight looking like that!",
    "status": "done",
    "notes": ""
   },

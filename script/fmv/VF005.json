@@ -62,7 +62,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "ま、葵のお嬢様は、何をしたって二番なんだからしょうがないわね。",
-   "en": "Well, an Aoi lady is second best at{nl}everything. It cannot be helped.",
+   "en": "Well, our little Aoi lady comes second in all{nl}she does. It cannot be helped.",
    "status": "done",
    "notes": ""
   },
@@ -192,7 +192,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "高等部じゃ、みんなこうだぜ。",
-   "en": "All the seniors do it.",
+   "en": "High schoolers all dress this way.",
    "status": "done",
    "notes": ""
   },

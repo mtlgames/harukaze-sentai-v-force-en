@@ -10,7 +10,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "諸君、いよいよビーナスへ到着する。",
-   "en": "Men, we are about to arrive at Venus.",
+   "en": "Everyone, we are about to arrive at Venus.",
    "status": "done",
    "notes": ""
   },
@@ -75,7 +75,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "くそ、なんということだ!我々はこのような敵に勝てるのか!",
-   "en": "Damn, what a sight. Can we even{nl}beat an enemy like this!?",
+   "en": "Damn it, how could this happen!? Can we{nl}even beat an enemy like this!?",
    "status": "done",
    "notes": ""
   },
@@ -140,7 +140,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "ツルギ艦隊は、前方の目障りな奴らを消滅させろ。",
-   "en": "Tsurugi's fleet will clear away those eyesores ahead.",
+   "en": "Tsurugi's fleet, wipe out those eyesores ahead.",
    "status": "done",
    "notes": ""
   }

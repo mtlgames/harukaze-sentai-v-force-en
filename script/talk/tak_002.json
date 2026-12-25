@@ -112,7 +112,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "管制室も、もうダメだわ！{wait}",
-   "en": "The control room can't take any more!{wait}",
+   "en": "The control room's done for, too!{wait}",
    "status": "done",
    "notes": ""
   },
@@ -929,7 +929,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ブルーマリンズの諸君！{nl}借りを返しに来たぞ！",
-   "en": "Blue Marines!{nl}We're here to pay you back!",
+   "en": "Blue Marines!{nl}We're here to return the favor!",
    "status": "done",
    "notes": ""
   },
@@ -967,7 +967,7 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "敵は撤退しようとしているわ。{nl}深追いはだめよ、帰艦して！{wait}",
-   "en": "The enemy's trying to withdraw.{nl}Don't chase them too{nl}far. Come on back!{wait}",
+   "en": "The enemy's trying to withdraw.{nl}Don't chase them too far.{nl}Come on back!{wait}",
    "status": "done",
    "notes": ""
   },
@@ -986,7 +986,7 @@
    "box": "tak_objective",
    "max": 0,
    "jp": "今回の任務は……{wait}{nl}",
-   "en": "Your mission this time is...{nl}",
+   "en": "Your mission this time is...{wait}{nl}",
    "status": "done",
    "notes": ""
   },

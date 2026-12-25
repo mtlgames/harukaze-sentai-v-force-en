@@ -270,7 +270,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "よし、このまま一気にあの衛星を制圧するぞ!",
-   "en": "Good. Then we take that satellite in one stroke!",
+   "en": "Good. Then we take that moon in one stroke!",
    "status": "done",
    "notes": ""
   },
@@ -283,7 +283,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "現在、月面において敵部隊と交戦中との連絡が入った。",
-   "en": "Word has come in: they are fighting{nl}the enemy on the Moon.",
+   "en": "Word is in: our forces are fighting{nl}the enemy on the Moon.",
    "status": "done",
    "notes": ""
   },

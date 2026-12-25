@@ -188,7 +188,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "しょうがないでしょ！{wait}",
-   "en": "It can't be helped!{wait}",
+   "en": "Well, what choice did we have!?{wait}",
    "status": "done",
    "notes": ""
   },
@@ -549,7 +549,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "奈月たちと連絡は……{pause}{nl}まだつかないみたいだな。{wait}",
-   "en": "Any word from Natsuki and Yukina...{pause}?{nl}Still nothing, looks like.{wait}",
+   "en": "Any word from Natsuki and Yukina...?{pause}{nl}Still nothing, looks like.{wait}",
    "status": "done",
    "notes": ""
   },
@@ -568,7 +568,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "デルタライバーにでも乗って遠くに{nl}行っているのかしら？{wait}",
-   "en": "Maybe they went off somewhere on{nl}their Delta Libers?{wait}",
+   "en": "I wonder if they've gone somewhere{nl}far off on their Delta Libers.{wait}",
    "status": "done",
    "notes": ""
   },

@@ -75,7 +75,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "宇宙軍専任技術大佐、石津健也。",
-   "en": "Kenya Ishizu, space force technical colonel,",
+   "en": "Kenya Ishizu, Space Force technical colonel,",
    "status": "done",
    "notes": ""
   },
@@ -309,7 +309,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "トラストの技術では、今の機体が限界でね。",
-   "en": "but this craft is the limit of what TRUST can do.",
+   "en": "but our current craft is the limit{nl}of what TRUST can do.",
    "status": "done",
    "notes": ""
   },
@@ -634,7 +634,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "宇宙戦の率を考えると、それがこれからの開発課題ですね。",
-   "en": "With how often we'll fight in space,{nl}that's the next thing to solve.",
+   "en": "With space combat in mind, that's{nl}the next thing to solve.",
    "status": "done",
    "notes": ""
   },

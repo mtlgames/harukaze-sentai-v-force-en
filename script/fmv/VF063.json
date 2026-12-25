@@ -88,7 +88,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "はっ!これは、ミブ・ベレット元帥閣下。",
-   "en": "Sire! Is that you, Marshal Mibu?",
+   "en": "Sir! Marshal Mibu, Your Excellency!",
    "status": "done",
    "notes": ""
   },
@@ -153,7 +153,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "ミブ様、ご心配なく。このステラがいる限り、失敗などございません。",
-   "en": "Have no fear, Mibu-sama. With Stella{nl}here, there can be no failure.",
+   "en": "Have no fear, Mibu-sama. As long as I, Stella, am here,{nl}there can be no failure.",
    "status": "done",
    "notes": ""
   },
@@ -192,7 +192,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "はっ、この命に賭けても!",
-   "en": "Yes, sire! On my life!",
+   "en": "Yes, sir! On my life!",
    "status": "done",
    "notes": ""
   },
@@ -400,7 +400,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "二千年間生きた苦痛以上に、",
-   "en": "Yet more than by the pain of living 2,000 years,",
+   "en": "Yet stronger than the pain of living 2,000 years",
    "status": "done",
    "notes": ""
   },
@@ -413,7 +413,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "モラレイ様は、あの星にこだわり続けている。",
-   "en": "Moralei-sama is bound by that planet.",
+   "en": "is Moralei-sama's obsession with that planet.",
    "status": "done",
    "notes": ""
   },
@@ -556,7 +556,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "まだ新兵ですので、ガイチ様が所属されていたブルーラ親衛隊のようには参りません。",
-   "en": "They are still recruits. You cannot expect the Blura{nl}squad you once led, Gaichi-sama.",
+   "en": "They are still recruits. You cannot expect the Blura{nl}Guard you once served in, Gaichi-sama.",
    "status": "done",
    "notes": ""
   },

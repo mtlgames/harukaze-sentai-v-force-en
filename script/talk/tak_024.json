@@ -1119,7 +1119,7 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "バスクキール帝国軍の無人要塞、ガスクを守るための機動衛星。{wait}",
-   "en": "A mobile satellite that protects Gask, the unmanned{nl}fortress of the Baskiel Empire's forces.{wait}",
+   "en": "An unmanned fortress of the Baskiel Empire's forces:{nl}a mobile satellite built to protect Gask.{wait}",
    "status": "done",
    "notes": ""
   },

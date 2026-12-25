@@ -130,7 +130,7 @@ def needs_english(entry):
     if entry.get("status") == "data" or entry.get("en"):
         return False
     text = TOKEN.sub("", entry.get("jp") or "")
-    return bool(JAPANESE.search(text)) or entry.get("box") in CENTRE and bool(text.strip(BLANK))
+    return bool(JAPANESE.search(text)) or bool(re.search("[！？…]", text)) or entry.get("box") in CENTRE and bool(text.strip(BLANK))
 
 
 def group_of(entry):
@@ -377,6 +377,8 @@ def problems(entry, en, terms):
     have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
+    if jp.count("{wait}") > en.count("{wait}"):  # more pages are free, fewer presses clear a page unread
+        out.append("a {wait} button press was lost")
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)
     if (fmt := [c[-1] for c in PRINTF.findall(jp)]) and fmt != [c[-1] for c in PRINTF.findall(en)]:
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")

@@ -23,7 +23,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "さっき、雪菜と一緒にアルタミラで発進したそうよ。",
-   "en": "She took off a moment ago with{nl}Yukina. They're in the Altamira.",
+   "en": "She and Yukina took off a moment ago.{nl}They're flying Altamiras.",
    "status": "done",
    "notes": ""
   },
@@ -114,7 +114,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "ブースターユニットの装着で、このプロトタイプの42.52%、出力がアップしてるみたいだし。",
-   "en": "Then again, with the booster unit on,{clr}this prototype seems to have{nl}gained 42.52% more output.",
+   "en": "With the booster unit attached,{clr}it seems to have 42.52% more{nl}output than this prototype.",
    "status": "done",
    "notes": ""
   },

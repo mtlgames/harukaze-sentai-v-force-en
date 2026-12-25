@@ -36,7 +36,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "海軍ブルーマリンズ所属、葵華月准尉、他2名。試作機の搬入を終了し、ただいま着任いたしました。",
-   "en": "Warrant Officer Kagetsu Aoi of the Navy's Blue{nl}Marines, and two others.{clr}The prototypes are aboard. We report for duty.",
+   "en": "Warrant Officer Kagetsu Aoi of the Navy's Blue{nl}Marines, and two others.{clr}The prototypes are delivered. We report for duty.",
    "status": "done",
    "notes": ""
   },
@@ -62,7 +62,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "15年前に出現したあの巨大物体より、",
-   "en": "From that object which appeared 15 years ago",
+   "en": "From that giant object which appeared 15 years ago",
    "status": "done",
    "notes": ""
   },
@@ -140,7 +140,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "明朝に支援艦隊が金星に向け出発する予定である。",
-   "en": "a support fleet leaves for Venus at dawn.",
+   "en": "a support fleet leaves for Venus tomorrow morning.",
    "status": "done",
    "notes": ""
   },
@@ -166,7 +166,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "しかし、私たちは宇宙軍所属ではなく、宇宙戦の訓練もしたことがないのですが。",
-   "en": "But we don't belong to the space force, and we've{nl}never trained for space combat.",
+   "en": "But we don't belong to the Space Force, and we've{nl}never trained for space combat.",
    "status": "done",
    "notes": ""
   },

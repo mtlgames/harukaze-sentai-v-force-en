@@ -283,7 +283,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "推定ですが、時空兵器が使用可能との報告が入っています。",
-   "en": "and by our estimate its{nl}spacetime weapon can be used.",
+   "en": "and reports estimate that its{nl}chrono weapon can be used.",
    "status": "done",
    "notes": ""
   },
@@ -413,7 +413,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "シーガル205のパイロットと、何らかの関係があるらしいので、",
-   "en": "It has some sort of bond with the pilot of Seagull 205.",
+   "en": "It seems to have some sort of bond{nl}with the pilot of Seagull 205.",
    "status": "done",
    "notes": ""
   },

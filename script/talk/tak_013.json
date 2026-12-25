@@ -150,7 +150,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "最後の希望、ゼニウスでさえ{nl}このありさまなのか！{wait}",
-   "en": "Our last hope, the Zenius... even{nl}it has come to this!?{wait}",
+   "en": "Even the Zenius, our last hope,{nl}is in this state!?{wait}",
    "status": "done",
    "notes": ""
   },
@@ -264,8 +264,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "…………{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "......{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,7 +454,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "事態が好転するとは思えないけどね。{wait}",
-   "en": "I can't say I see things turning{nl}around for us, though.{wait}",
+   "en": "Doubt it'll turn things{nl}around for us, though.{wait}",
    "status": "done",
    "notes": ""
   },

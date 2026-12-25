@@ -188,7 +188,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "雪菜、あなたに元バスクキールの{nl}ガイチさんから通信が入っているわ。{wait}",
-   "en": "Yukina, there's a message for{nl}you from Gaichi-san, who used{nl}to be with Baskiel.{wait}",
+   "en": "Yukina, there's a call for you{nl}from Gaichi-san, who used{nl}to be with Baskiel.{wait}",
    "status": "done",
    "notes": ""
   },

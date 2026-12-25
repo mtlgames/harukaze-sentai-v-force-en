@@ -49,7 +49,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "お兄ちゃんが痛いって泣いてるの。でも奈月、何もできなくて。",
-   "en": "He's crying 'cause it hurts. But{nl}Natsuki couldn't do anything.",
+   "en": "There's a big boy crying 'cause it hurts. But{nl}Natsuki couldn't do anything.",
    "status": "done",
    "notes": ""
   },
@@ -257,7 +257,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "敵部隊が降下して、現在そちらへ向かって進行中。また、別働隊と思われる航空兵力も、10分ほど前に大気圏を突破してるわ。",
-   "en": "An enemy force has landed and it's heading your way.{clr}And a separate air group broke through the{nl}atmosphere ten minutes ago.",
+   "en": "An enemy force has come down from orbit{nl}and it's heading your way.{clr}And what looks like a separate air group broke{nl}through the atmosphere about ten minutes ago.",
    "status": "done",
    "notes": ""
   },
@@ -283,7 +283,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "ええ、かなりでかいやつよ。気をつけて。",
-   "en": "Yes, they're really huge. Be careful.",
+   "en": "Yes, a really big one. Be careful.",
    "status": "done",
    "notes": ""
   }

@@ -1195,7 +1195,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ゲイブ様！{nl}やつらの進入を許してしまいました！{wait}",
-   "en": "Gabe-sama!{nl}We've let them get inside!{wait}",
+   "en": "Gabe-sama!{nl}We've let them break through!{wait}",
    "status": "done",
    "notes": ""
   },
@@ -1423,8 +1423,8 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...{wait}",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1461,8 +1461,8 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "……{wait}",
-   "en": "",
-   "status": "todo",
+   "en": "...{wait}",
+   "status": "done",
    "notes": ""
   },
   {

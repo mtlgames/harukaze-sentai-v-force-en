@@ -226,7 +226,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "なあ、華月姉？{wait}",
-   "en": "Hey, Sis?{wait}",
+   "en": "Hey, Kagetsu?{wait}",
    "status": "done",
    "notes": ""
   },
@@ -663,7 +663,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}敵戦闘機が出現したから、奈月たちはデルタライバーで応戦して！{wait}",
-   "en": "{clr}Enemy fighters have appeared, so{nl}Natsuki's team will take them on with{nl}the Delta Libers!{wait}",
+   "en": "{clr}Enemy fighters have appeared!{nl}Natsuki, your team takes them on{nl}with the Delta Libers!{wait}",
    "status": "done",
    "notes": ""
   },
@@ -986,7 +986,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "うーん、わたしは……{wait}{nl}",
-   "en": "Hmm, I'd like...{nl}",
+   "en": "Hmm, I'd like...{wait}{nl}",
    "status": "done",
    "notes": ""
   },
@@ -1024,7 +1024,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "そうだな、オレは当然……{wait}{nl}",
-   "en": "Well, for me, obviously...{nl}",
+   "en": "Well, for me, obviously...{wait}{nl}",
    "status": "done",
    "notes": ""
   },
@@ -1062,7 +1062,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "私の希望は……{wait}{nl}",
-   "en": "My request would be...{nl}",
+   "en": "My request would be...{wait}{nl}",
    "status": "done",
    "notes": ""
   },

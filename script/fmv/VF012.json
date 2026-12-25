@@ -23,7 +23,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "地上戦なんて初めてだから戸惑っちゃったけど、なんとかね。こんなところまで侵入してくるなんて、金星での状況はかなり悪いわね。",
-   "en": "Never fought on the ground before, so{nl}I got flustered, but yeah.{clr}If they've pushed in this far, things on{nl}Venus must be really bad.",
+   "en": "Never fought on the ground before, so I got flustered,{nl}but I'm hanging in there.{clr}If they've pushed in this far, things on{nl}Venus must be really bad.",
    "status": "done",
    "notes": ""
   },
@@ -49,7 +49,7 @@
    "box": "fmv_sub",
    "max": 0,
    "jp": "そうね。いつも単発的な攻撃だし、強力な大型火器だってあるみたいだものね。でも、そのうちきっと大きな動きがあるはずよ。",
-   "en": "Yeah. They only ever strike in ones and twos,{clr}and I hear they've got big, powerful weapons.{clr}I bet they'll make a major move before long.",
+   "en": "Yeah. It's always one-off attacks, even though they{nl}seem to have big guns.{clr}I bet they'll make a major move before long.",
    "status": "done",
    "notes": ""
   }

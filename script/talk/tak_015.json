@@ -188,8 +188,8 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{clr}！",
-   "en": "",
-   "status": "todo",
+   "en": "{clr}!",
+   "status": "done",
    "notes": "retail preview/demo script"
   },
   {

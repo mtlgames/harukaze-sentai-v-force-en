@@ -1,5 +1,6 @@
 """The redrawn graphics keep the formats and buffers of the originals and change only what they mean to."""
 from pathlib import Path
+import re
 import struct
 import sys
 import unittest
@@ -47,6 +48,19 @@ class Graphics(unittest.TestCase):
         for off, (w, h) in gfx.PARTS_SIZE.items():
             free[off:off + w * h // 2] = False
         self.assertTrue((old[free] == new[free]).all())
+
+    def test_every_row_of_the_survey_is_redrawn(self):
+        archives = {n: [bpe.unpack_archive(d[n])[0] for d in (self.old, self.new)] for n in self.new if n != "ETC/PARTS.DAT"}
+        parts = [d["ETC/PARTS.DAT"] for d in (self.old, self.new)]
+        rows = re.findall(r"^\| (G\d+) \| `([\w/.]+)(?:\[(\d+)\])?`(?: `0x(\w+)`)? ", (ROOT / "docs/re/graphics.md").read_text(encoding="utf-8"), re.M)
+        self.assertEqual([r[0] for r in rows], [f"G{n:02}" for n in range(1, 30)])
+        for gid, path, entry, off in rows:
+            if off:
+                w, h = gfx.PARTS_SIZE[int(off, 16)]
+                old, new = (p[int(off, 16):int(off, 16) + w * h // 2] for p in parts)
+            else:
+                old, new = (a[int(entry)] for a in archives[path])
+            self.assertNotEqual(old, new, gid)
 
 
 if __name__ == "__main__":
