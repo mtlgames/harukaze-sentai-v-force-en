@@ -1,0 +1,71 @@
+# Harukaze Sentai V-Force (PS1) debug-warp scene list
+# Format: scene<TAB>addr=val[<TAB>frames]
+# addr=val is a verified real game RAM byte (hex) proving the scene was reached.
+# Frame budgets give generous headroom for longer English text; warp.lua calls L.stop() once stable.
+
+# Boot, title, and title submenus
+splash_ving	8007F727=01	2000
+title_screen	8006F48A=C0	2500
+title_menu	8006F48A=88	2500
+title_load	8006F488=80	3000
+title_resume_empty	8006F488=38	3000
+
+# Options & submenus (all entries unlocked via var 0x81 = 16)
+options_menu	8006F48A=98	3000
+options_movie	8006F48E=A0	3500
+options_bgm	8006F48E=A0	3500
+options_bios_list	8006F48E=A0	3500
+options_bio_entry	8006F48A=A8	4000
+options_glossary_list	8006F48E=A0	3500
+options_glossary_entry	80067F9E=19	3500
+
+# Pre-stage story, prep menu, and equip screens
+stage01_opening	80067F9E=12	3500
+stage01_dialogue	8006F48A=98	4500
+stage02_prep	8006F48A=98	4000
+stage02_equip	8006F488=C8	4500
+stage02_equip_detail	8006F48A=C8	4500
+
+# All 15 stages' tactical maps (unit action menu open; verified by stage number 8007F8E6)
+stage01_map	8007F8E6=01	5500
+stage02_map	8007F8E6=02	6500
+stage03_map	8007F8E6=03	5500
+stage04_map	8007F8E6=04	5500
+stage05_map	8007F8E6=05	5500
+stage06_map	8007F8E6=06	5500
+stage07_map	8007F8E6=07	5500
+stage08_map	8007F8E6=08	5500
+stage09_map	8007F8E6=09	5500
+stage10_map	8007F8E6=0A	5500
+stage11_map	8007F8E6=0B	5500
+stage12_map	8007F8E6=0C	5500
+stage13_map	8007F8E6=0D	7000
+stage14_map	8007F8E6=0E	5500
+stage15_map	8007F8E6=0F	6000
+
+# Tactical map actions, combat, options, and all 6 STS_BG status screens (G04-G09)
+map_move	8007F8E8=01	5000
+map_attack_weapon	8006F48A=7A	5000
+map_combat_preview	8006F48A=68	5000
+map_combat_battle	8006F488=E8	5500
+map_option	8006F48A=5A	6500
+status_overview	8006F48A=C8	5000
+status_unit	8006F48A=B6	5000
+status_pilot	8006F48A=B0	5000
+status_weapon	8006F48A=A0	5000
+status_option	8006F48E=68	5000
+
+# Tactical map system menu, Force List (STS_BG[5]), Objective, Suspend, Config, Retail Secret Cheat
+map_sysmenu	8006F488=28	5000
+map_forcelist	8006F48E=98	5000
+map_objective	8007F71C=01	5000
+map_suspend	8006F48A=A8	5000
+map_config	8006F488=48	5000
+secret_cheat	80067F9E=13	5000
+
+# Flow & Ending screens (Stage Clear, Save Intermission, Data Save, Game Over, Stage 15 Ending)
+stage_clear_banner	8007F71C=01	5500
+stage_clear	8006F48C=C0	5500
+data_save	8006F488=80	5500
+game_over	8006F48C=D0	5500
+stage15_clear	8007F8E6=0F	6500

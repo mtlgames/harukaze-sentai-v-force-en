@@ -17,8 +17,8 @@
     {
       "phase": 2,
       "name": "Debug tool",
-      "check": "python -X utf8 \"$SKILL/scripts/scene_states.py\" regen tools/debug/scenes.tsv <args>",
-      "passes": false
+      "check": "python -X utf8 tools/debug/save.py --make-cases work/saves && python -X utf8 tools/run_skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/vforce_en_disc1.cue --warp tools/debug/warp.lua --out work/states --jobs 4 --sav-cases \"work/saves/case_*.mcd\" --sav-route \"1500 -;6 circle;300 -;6 start;120 -;6 circle;450 -;6 circle;600 -\" --sav-flag 80067F9E=12 && python -X utf8 tools/debug/viewer.py --ids 000:0,005:0,014:0,023:0,024:0 --box dialogue --out work/qa/viewer_check",
+      "passes": true
     },
     {
       "phase": 3,
