@@ -2,7 +2,7 @@ rom/
 build/
 work/
 dist/
-release/
+/release/
 .venv/
 __pycache__/
 tools/*/

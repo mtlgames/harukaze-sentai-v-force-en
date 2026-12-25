@@ -17,8 +17,7 @@ PY = [sys.executable, "-X", "utf8"]
 GAME = "Harukaze_Sentai_V-Force_EN"
 ORIGINAL = [f"rom/Harukaze Sentai V-Force (Japan) (Disc {d}).bin" for d in (1, 2, 3)]
 BUILT = [f"build/vforce_en_disc{d}.bin" for d in (1, 2, 3)]
-ZIP_README = "README.md"      # the README that goes in the zip (filled in, like the repo's); {VERSION}, {BASE},
-                              # {PATCHED} in it become the version and the original's and the build's size, CRC32, SHA-1
+ZIP_README = "docs/release/README.md"  # lands as README.md in the zip; {VERSION}, {BASE}, {PATCHED} are filled
 XDELTA = "xdelta3"            # for discs, NDS and images over 16 MiB: path from the repo root, or on PATH;
                               # "xdelta3" also finds fetch_emu.py's tools/xdelta3/xdelta3-<version>.exe
 MAX_CARRY_MB = 16             # what a patch may carry of its own (patchaudit.py); raise it only for content the
@@ -28,12 +27,12 @@ MAX_CARRY_MB = 16             # what a patch may carry of its own (patchaudit.py
 STEPS = {
     "build": PY + ["build.py"],
     "tests": PY + ["tools/check.py"],
-    "smoke": PY + ["{scripts}/emu.py", "build/vforce_en_disc1.cue", "--out", "work/qa/release-smoke", "--route", "tools/routes/boot.txt", "--smoke"],
-    "jp_left": None,    # PY + ["{scripts}/jp_left.py", BUILT, "--orig", ORIGINAL, "--tbl", "tbl/jp.tbl", "--known", "docs/jp_kept.txt"]
-    "textcover": None,  # PY + ["{scripts}/textcover.py", "work/qa/cover", "build/strings.tsv", "--waive", "docs/text_unshown.tsv"]
-    "boxes": None,      # PY + ["{scripts}/boxes.py", "build/text.tsv", "docs/boxes.tsv"]
-    "debug_off": None,  # a command that exits 1 when the debug tool is compiled into BUILT
-    "finalize": [],     # SNES: PY + ["{scripts}/bps.py", "snes-checksum", BUILT] (checksum in the release, not the build)
+    "smoke": PY + ["tools/release_checks.py", "smoke"],
+    "jp_left": PY + ["tools/release_checks.py", "jp_left"],
+    "textcover": PY + ["{scripts}/textcover.py", "work/qa/cover", "build/strings.tsv"],
+    "boxes": PY + ["tools/release_checks.py", "boxes"],
+    "debug_off": PY + ["tools/release_checks.py", "debug_off"],
+    "finalize": [],
 }
 # ---- end of CONFIG ----
 
