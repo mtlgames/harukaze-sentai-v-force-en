@@ -1,0 +1,6 @@
+# Cold boot to the title menu (disc 1). Circle skips the opening movie; Start opens the menu.
+1500 -
+6 circle
+300 -
+6 start
+200 -

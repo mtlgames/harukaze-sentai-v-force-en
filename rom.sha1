@@ -1,2 +1,4 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+cddeecf1258874e3e4e97a59e716c754a2400389  rom/Harukaze Sentai V-Force (Japan) (Disc 1).bin
+b77926cffdcb949165c4cbefd6ce5791ff8a004c  rom/Harukaze Sentai V-Force (Japan) (Disc 2).bin
+09e65bd0fda9c1480f10b82df916904270377369  rom/Harukaze Sentai V-Force (Japan) (Disc 3).bin
