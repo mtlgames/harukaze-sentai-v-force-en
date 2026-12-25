@@ -77,7 +77,9 @@ local function inject_string(buf_addr, raw_bytes)
   while #s > 0 and s:byte(#s) == 0x5F and (#s < 2 or s:byte(#s - 1) ~= 0x26) do
     s = s:sub(1, #s - 1)
   end
-  -- Count unescaped '_' page breaks and ',' pauses (skipping Shift-JIS 2-byte chars & '&' escapes)
+  -- Count unescaped '_' page breaks and ','/'|' pauses (skipping Shift-JIS 2-byte chars & '&' escapes)
+  -- Original JP uses ',' (0x2C) for 30-frame pause; EN engine remapped pause to '|' (0x7C).
+  local pause_byte = (PAUSE_BYTE or 0x7C)
   local mid_waits = 0
   local pauses = 0
   local i = 1
@@ -90,7 +92,7 @@ local function inject_string(buf_addr, raw_bytes)
     elseif b == 0x5F then
       mid_waits = mid_waits + 1
       i = i + 1
-    elseif b == 0x2C then
+    elseif b == pause_byte then
       pauses = pauses + 1
       i = i + 1
     else
@@ -153,7 +155,8 @@ local buf_addr = 0
 L.on_frame(function(n)
   -- Phase 0..4: boot cleanly into the requested box (dialogue or glossary)
   if phase == 0 then
-    if is_valid_disc() and peek16(WIN_X) == 0x60 and peek16(WIN_Y) == 0xC0 then
+    local wx = peek16(WIN_X)
+    if is_valid_disc() and (wx == 0x60 or wx == 0x80) and peek16(WIN_Y) == 0xC0 then
       if BOX == "glossary" then poke16(GVAR_BASE + 2, 16) end
       L.press("-", 15); L.press("start", 6)
       phase = 1; pf = n

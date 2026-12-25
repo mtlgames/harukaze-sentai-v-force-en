@@ -264,7 +264,7 @@
    "box": "tak_center",
    "max": 0,
    "jp": "{nl}      {pause}…{pause}…{pause}ナ{pause}ツ{pause}キ{pause}…{pause}…{pause}…{pause}…{pause}{wait}",
-   "en": "{nl}      ...{pause}...{pause}...{pause}Na{pause}tsu{pause}ki{pause}...{pause}...{pause}...{pause}...{pause}{wait}",
+   "en": "{nl}      .{pause}.{pause}.{pause}Na{pause}tsu{pause}ki{pause}.{pause}.{pause}.{pause}{wait}",
    "status": "done",
    "notes": ""
   },
@@ -340,7 +340,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "フッ{pause}…{pause}…{nl}今回も単なる前哨戦{pause}…{pause}…{pause}{pause}{pause}ぐわっ！！{wait}",
-   "en": "Heh...{pause}...{pause}{nl}Once again, a mere prelude to...{pause}...{pause}{pause}{pause}gwaah!{wait}",
+   "en": "Heh.{pause}.{pause}.{pause}{nl}Once again, a mere prelude to.{pause}.{pause}.{pause}{pause}{pause}gwaah!{wait}",
    "status": "done",
    "notes": ""
   },
@@ -435,7 +435,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "くっ！！{nl}こうなったら{pause}…{pause}…{pause}…{pause}…{pause}",
-   "en": "Ngh...!{nl}If that's how it is...{pause}...{pause}...{pause}...{pause}",
+   "en": "Ngh...!{nl}If that's how it is.{pause}.{pause}.{pause}{pause}",
    "status": "done",
    "notes": ""
   },
@@ -701,7 +701,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "ギモス…………！{wait}",
-   "en": "Gimos............!{wait}",
+   "en": "Gimos...!{wait}",
    "status": "done",
    "notes": ""
   },
@@ -777,7 +777,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}{pause}…{pause}…{pause}すば{pause}ら{pause}しい{pause}…{pause}…{pause}！！！！{wait}",
-   "en": "{clr}{pause}...{pause}...{pause}Mag{pause}nif{pause}icent{pause}...{pause}...{pause}!{wait}",
+   "en": "{clr}{pause}.{pause}.{pause}.{pause}Mag{pause}nif{pause}icent{pause}.{pause}.{pause}.{pause}!{wait}",
    "status": "done",
    "notes": ""
   },
@@ -796,7 +796,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "？{nl}…{pause}…{pause}だれかが、呼んでいる気がする……！？{wait}",
-   "en": "?{nl}...{pause}...{pause}I feel like someone's calling me...!?{wait}",
+   "en": "?{nl}.{pause}.{pause}.{pause}I feel like someone's calling me...!?{wait}",
    "status": "done",
    "notes": ""
   },
@@ -891,7 +891,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "…{pause}…{pause}{nl}あんたには……{nl}わからないだろうね……{wait}",
-   "en": "...{pause}...{pause}{nl}You...{nl}You'd never understand...{wait}",
+   "en": ".{pause}.{pause}.{pause}{nl}You...{nl}You'd never understand...{wait}",
    "status": "done",
    "notes": ""
   },

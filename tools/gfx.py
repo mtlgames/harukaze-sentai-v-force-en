@@ -191,7 +191,7 @@ def labels(sts, parts):
                 px[y:y + h, x:x + w] = 8
             else:
                 keep = px[y:y + h, x:x + w]
-                keep[(keep == 6) | (keep == 8) | (keep == 5)] = 2
+                keep[(keep == 6) | (keep == 8)] = 2
             glyphs(px, *at, en, ink, None if boxed else 8, size)
     for off, px in shots.items():
         raw = pack4(px)

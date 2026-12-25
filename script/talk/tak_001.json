@@ -815,7 +815,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}行くぜ！！{nl}奈月！{wait}",
-   "en": "{clr}Let's do this,{nl}Natsuki!{wait}",
+   "en": "{clr}Let's do this, Natsuki!{wait}",
    "status": "done",
    "notes": ""
   },

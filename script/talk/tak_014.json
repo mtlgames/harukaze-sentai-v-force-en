@@ -378,7 +378,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "えっ！？{nl}イクト{pause}…{pause}…{pause}{wait}",
-   "en": "What!?{nl}Ikuto...{pause}...{pause}...{pause}{wait}",
+   "en": "What!?{nl}Ikuto.{pause}.{pause}.{pause}{wait}",
    "status": "done",
    "notes": ""
   },
@@ -397,7 +397,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{pause}…{pause}…{pause}いきますわよ。{wait}",
-   "en": "{pause}...{pause}...{pause}Let us go.{wait}",
+   "en": "{pause}.{pause}.{pause}.{pause}Let us go.{wait}",
    "status": "done",
    "notes": ""
   },
@@ -606,7 +606,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "生物……{nl}戦闘機……？{wait}",
-   "en": "A living...{nl}fighter...?{wait}",
+   "en": "A living... fighter...?{wait}",
    "status": "done",
    "notes": ""
   },
@@ -910,7 +910,7 @@
    "box": "tak_stage_title",
    "max": 0,
    "jp": "{clr}　　　最後の戦い",
-   "en": "{clr}       The Final Battle",
+   "en": "{clr}        The Final Battle",
    "status": "done",
    "notes": ""
   },
@@ -948,7 +948,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "…{pause}…{pause}うん。{nl}{pause}でも…{pause}…{pause}{wait}",
-   "en": "...{pause}...{pause}Yeah.{nl}{pause}But...{pause}...{pause}{wait}",
+   "en": ".{pause}.{pause}.{pause}Yeah.{nl}{pause}But.{pause}.{pause}.{pause}{wait}",
    "status": "done",
    "notes": ""
   },
@@ -967,7 +967,7 @@
    "box": "tak_dialogue_top",
    "max": 0,
    "jp": "…{pause}…{pause}{nl}奈月{pause}…{pause}…{pause}{wait}",
-   "en": "...{pause}...{pause}{nl}Natsuki...{pause}...{pause}{wait}",
+   "en": ".{pause}.{pause}.{pause}{nl}Natsuki.{pause}.{pause}.{pause}{wait}",
    "status": "done",
    "notes": ""
   },

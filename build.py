@@ -21,6 +21,7 @@ if str(ROOT / "tools") not in sys.path:
     sys.path.append(str(ROOT / "tools"))
 import check_rom
 import disc as disc_io
+import export_boxes
 import insert as insert_mod
 
 DISCS = (1, 2, 3)
@@ -96,8 +97,22 @@ def build(
         if patch_fn is not None:
             patch_fn(stage_dir, disc, lang)
         else:
-            writes_out = (Path(out_dir) if out_dir is not None else ROOT / "build") / f"writes_{tag}_disc{disc}.txt"
-            insert_mod.patch_tree(stage_dir, disc, lang, marker=marker, overrides=overrides, writes_out=writes_out)
+            out_base = Path(out_dir) if out_dir is not None else ROOT / "build"
+            writes_out = out_base / f"writes_{tag}_disc{disc}.txt"
+            strings_out = (out_base / "strings.tsv") if (disc == 1 and not marker) else None
+            tak_meta_out = (out_base / "tak_meta.lua") if (disc == 1 and not marker) else None
+            insert_mod.patch_tree(
+                stage_dir,
+                disc,
+                lang,
+                marker=marker,
+                overrides=overrides,
+                writes_out=writes_out,
+                strings_out=strings_out,
+                tak_meta_out=tak_meta_out,
+            )
+            if disc == 1 and not marker:
+                export_boxes.export_qa_text_tsv(ROOT / "script", out_base / "text.tsv", lang=lang)
 
     out_bin = target(disc, lang=tag, out_dir=out_dir)
     out_cue = out_bin.with_suffix(".cue")

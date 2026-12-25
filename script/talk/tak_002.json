@@ -188,7 +188,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}{pause}うーむ……{pause}……{pause}……{pause}……{wait}",
-   "en": "{clr}{pause}Hmmmm...{pause}...{pause}...{pause}{wait}",
+   "en": "{clr}{pause}Hmmmm.{pause}.{pause}.{pause}{wait}",
    "status": "done",
    "notes": ""
   },

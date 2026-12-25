@@ -195,6 +195,36 @@ local SCENES = {
   data_save            = { kind = "stage", stage = 1,  stop_at = "data_save" },
   game_over            = { kind = "stage", stage = 1,  stop_at = "game_over" },
   stage15_clear        = { kind = "stage", stage = 15, stop_at = "stage15_clear" },
+
+  -- Phase 8 QA extended tours (multi-page lists, buffs, critical battle, FMVs, stress saves)
+  options_movie_pages    = { kind = "options", sub = 0, tour_pages = 6 },
+  options_bgm_pages      = { kind = "options", sub = 1, tour_pages = 2 },
+  options_bios_pages     = { kind = "options", sub = 2, tour_pages = 3 },
+  options_glossary_pages = { kind = "options", sub = 3, tour_pages = 4 },
+  map_buff_badges        = { kind = "stage", stage = 1,  stop_at = "map_buff_badges" },
+  map_combat_critical    = { kind = "stage", stage = 1,  stop_at = "map_combat_critical" },
+  map_option_all         = { kind = "stage", stage = 2,  stop_at = "map_option_all", opt_set = 1 },
+  map_option_all2        = { kind = "stage", stage = 2,  stop_at = "map_option_all", opt_set = 2 },
+  map_option_all3        = { kind = "stage", stage = 2,  stop_at = "map_option_all", opt_set = 3 },
+  map_config_cycle       = { kind = "stage", stage = 1,  stop_at = "map_config_cycle" },
+  map_forcelist_pages    = { kind = "stage", stage = 14, stop_at = "map_forcelist_pages" },
+  map_suspend_confirm    = { kind = "stage", stage = 1,  stop_at = "map_suspend_confirm" },
+  stage14_equip_detail   = { kind = "stage", stage = 14, stop_at = "equip_detail" },
+  stress_load_pages      = { kind = "title_sub", downs = 0, tour_sav_pages = 3 },
+  stress_load_other      = { kind = "title_sub", downs = 0, tour_sav_pages = 2 },
+  stress_save_pages      = { kind = "stage", stage = 1,  stop_at = "data_save", tour_sav_pages = 3, from_sav = true },
+  stress_unformatted     = { kind = "title_sub", downs = 2, unformatted = true },
+  disc_swap_prompt       = { kind = "load_stage", stop_at = "disc_swap" },
+  table_sweep            = { kind = "stage", stage = 1,  stop_at = "table_sweep" },
+  terrain_sweep          = { kind = "stage", stage = 1,  stop_at = "terrain_sweep" },
+  stress_max_overview    = { kind = "load_stage", stop_at = "status", dir = nil },
+  stress_max_pilot       = { kind = "load_stage", stop_at = "status", dir = "right" },
+  stress_max_weapon      = { kind = "load_stage", stop_at = "status", dir = "up" },
+  stress_min_pilot       = { kind = "load_stage", stop_at = "status", dir = "right" },
+  fmv_vf070_op           = { kind = "fmv_op" },
+  fmv_vf064_s1           = { kind = "stage", stage = 1,  stop_at = "fmv_opening" },
+  fmv_disc2_p2           = { kind = "fmv_prologue" },
+  fmv_vf052_ed           = { kind = "fmv_ed" },
 }
 
 local is_sav_mode = (SCENE == nil or SCENE == "")
@@ -210,13 +240,30 @@ local phase_frame = 0
 local ok_streak = 0
 local last_ok = nil
 
+-- Optional terrain_sweep override: stepped by phase 56 on 0x8002FB44 (lw $s0, ($v0))
+local TERRAIN_PTRS = {
+  0x80053910, 0x80053914, 0x80053918, 0x8005391C, 0x80053920, 0x80053924,
+  0x80053930, 0x80053934, 0x80053938, 0x8005393C, 0x80053950, 0x80053954,
+  0x80053958, 0x80053960, 0x80053964, 0x80053968, 0x8005396C, 0x80053970,
+  0x80053978,
+}
+local terrain_idx = 0
+if cfg and cfg.stop_at == "terrain_sweep" and L.on_exec then
+  L.on_exec(0x8002FB60, function()
+    if terrain_idx >= 1 and terrain_idx <= #TERRAIN_PTRS then
+      PCSX.getRegisters().GPR.n.s0 = peek32(TERRAIN_PTRS[terrain_idx])
+    end
+  end)
+end
+
 local function is_valid_disc()
   local d = peek(DISC_NUM)
   return d >= 1 and d <= 3
 end
 
 local function is_title_screen()
-  return is_valid_disc() and peek16(WIN_X) == 0x60 and peek16(WIN_Y) == 0xC0
+  local wx = peek16(WIN_X)
+  return is_valid_disc() and (wx == 0x60 or wx == 0x80) and peek16(WIN_Y) == 0xC0
 end
 
 local function is_title_menu()
@@ -265,6 +312,27 @@ local function step_scene(n)
     return
   end
 
+  -- 1b. Opening Theme VF070 (Disc 1): boot to Movie Theater -> item 0 ("Opening Theme: Wind") -> shoot credits + lyrics!
+  if k == "fmv_op" then
+    if phase == 0 then
+      if is_title_screen() then
+        poke16(GVAR_BASE + 2, 16)
+        L.press("-", 15); L.press("start", 6)
+        phase = 1; phase_frame = n
+      elseif is_valid_disc() and (n % 45 == 0) and L.route_done() then
+        L.press("circle", 6)
+      end
+      return
+    elseif phase == 1 then
+      if is_title_menu() then
+        poke16(GVAR_BASE + 2, 16)
+        L.press("-", 15); push_moves("down", 4, 18); L.press("circle", 6)
+        phase = 74; phase_frame = n
+      end
+      return
+    end
+  end
+
   -- Common boot skip: pulse circle every 45f once disc is verified until Title Screen appears
   if phase == 0 then
     if is_title_screen() then
@@ -274,7 +342,7 @@ local function step_scene(n)
         return
       end
       -- Unlock all Options entries before opening title menu if needed
-      if k == "options" then
+      if k == "options" or k == "fmv_ed" then
         poke16(GVAR_BASE + 2, 16)
       end
       L.press("-", 15); L.press("start", 6)
@@ -292,6 +360,17 @@ local function step_scene(n)
         phase = 99; phase_frame = n
         mark_warped(n)
         return
+      elseif k == "fmv_prologue" then
+        -- Option 1 on Title Menu: Prologue 1/2/3 (plays Disc 2 VF062/VF063 on Disc 2!)
+        L.press("-", 15); push_moves("down", 1, 18); L.press("circle", 6)
+        phase = 72; phase_frame = n
+        return
+      elseif k == "fmv_ed" then
+        -- Disc 3 Options -> Movie Theater -> last movie (VF052 Ending Credits & Epilogue)
+        poke16(GVAR_BASE + 2, 16)
+        L.press("-", 15); push_moves("down", 4, 18); L.press("circle", 6)
+        phase = 74; phase_frame = n
+        return
       elseif k == "title_sub" then
         L.press("-", 15)
         push_moves("down", cfg.downs, 18)
@@ -305,9 +384,16 @@ local function step_scene(n)
         L.press("circle", 6)
         phase = 10; phase_frame = n
         return
-      elseif k == "stage" then
-        -- Pick New Game (index 0 when card is empty; check 0x80081994..9D just in case)
+      elseif k == "load_stage" then
+        -- Populated .mcd opens Title Menu directly on Load Game (index 2): press Circle to open slot list
         L.press("-", 15)
+        L.press("circle", 6)
+        phase = 95; phase_frame = n
+        return
+      elseif k == "stage" then
+        -- Pick New Game (index 0; when a populated .mcd is inserted cursor starts on Load Game index 2 -> up x2)
+        L.press("-", 15)
+        if cfg.from_sav then push_moves("up", 2, 18) end
         L.press("circle", 6)
         phase = 20; phase_frame = n
         return
@@ -316,11 +402,23 @@ local function step_scene(n)
     return
   end
 
-  -- Title submenus (Load / Resume): wait for memory card check to finish
+  -- Title submenus (Load / Resume / Unformatted card): wait for memory card check to finish
   if phase == 90 then
-    if cfg.downs == 2 then
+    if cfg.unformatted then
+      -- Blank unformatted card -> wait for "not formatted / Format it?" prompt, shoot, confirm Yes to test formatting
+      local dt = n - phase_frame
+      if dt == 480 then L.shot("unfmt_1.png"); L.press("circle", 6)
+      elseif dt == 620 then L.shot("unfmt_2.png"); mark_warped(n); phase = 99; phase_frame = n
+      end
+      return
+    end
+    if cfg.downs == 2 or cfg.tour_sav_pages then
       -- Data Load finishes memcard check and opens slot list (WIN_X=0x80, WIN_Y=0x78)
       if L.route_done() and peek16(WIN_X) == 0x80 and peek16(WIN_Y) == 0x78 then
+        if cfg.tour_sav_pages then
+          phase = 92; phase_frame = n
+          return
+        end
         mark_warped(n)
         phase = 99; phase_frame = n
       end
@@ -330,6 +428,44 @@ local function step_scene(n)
         mark_warped(n)
         phase = 99; phase_frame = n
       end
+    end
+    return
+  end
+
+  -- Load Slot 1 from a populated stress .mcd, then proceed through 017.bin (or capture disc_swap prompt)
+  if phase == 95 then
+    if L.route_done() and peek16(WIN_X) == 0x80 and peek16(WIN_Y) == 0x78 then
+      L.press("-", 20); L.press("circle", 6)
+      if cfg.stop_at == "disc_swap" then
+        phase = 96; phase_frame = n
+      else
+        phase = 21; phase_frame = n
+      end
+    end
+    return
+  end
+  if phase == 96 then
+    if n - phase_frame == 260 then
+      L.shot("disc_swap.png")
+      mark_warped(n); phase = 99; phase_frame = n
+    end
+    return
+  end
+
+  -- Multi-page Save/Load slot flip (pages 1..tour_sav_pages via Right)
+  if phase == 92 then
+    local dt = n - phase_frame
+    local maxp = cfg.tour_sav_pages or 3
+    if dt == 30 then
+      L.shot("sav_p1.png")
+      if maxp == 1 then mark_warped(n); phase = 99; phase_frame = n else L.press("right", 6) end
+    elseif dt == 95 and maxp >= 2 then
+      L.shot("sav_p2.png")
+      if maxp == 2 then mark_warped(n); phase = 99; phase_frame = n else L.press("right", 6) end
+    elseif dt == 160 and maxp >= 3 then
+      L.shot("sav_p3.png")
+      mark_warped(n)
+      phase = 99; phase_frame = n
     end
     return
   end
@@ -357,6 +493,10 @@ local function step_scene(n)
     poke16(GVAR_BASE + 2, 16)
     -- Wait for list window (10,38,120,a0); Movie Player fades BGM first (~60 extra frames)
     if L.route_done() and peek16(WIN_X) == 0x10 and peek16(WIN_Y) == 0x38 then
+      if cfg.tour_pages then
+        phase = 14; phase_frame = n
+        return
+      end
       if not cfg.open_entry then
         mark_warped(n)
         phase = 99; phase_frame = n
@@ -364,6 +504,26 @@ local function step_scene(n)
       end
       L.press("-", 20); L.press("circle", 6)
       phase = 12; phase_frame = n
+    end
+    return
+  end
+
+  -- Multi-page Options list flip (Right advances page)
+  if phase == 14 then
+    poke16(GVAR_BASE + 2, 16)
+    local dt = n - phase_frame
+    local step = 55
+    local pg = math.floor(dt / step)
+    if dt > 0 and (dt % step == 35) then
+      if pg < cfg.tour_pages then
+        L.shot(string.format("opt_p%02d.png", pg + 1))
+        if pg + 1 < cfg.tour_pages then
+          L.press("right", 6)
+        else
+          mark_warped(n)
+          phase = 99; phase_frame = n
+        end
+      end
     end
     return
   end
@@ -420,12 +580,86 @@ local function step_scene(n)
         mark_warped(n)
         phase = 99; phase_frame = n
         return
+      elseif cfg.stop_at == "fmv_opening" then
+        -- Option 0 ("Watch the opening") -> plays Stage 1 opening FMV VF064!
+        L.press("circle", 6)
+        phase = 71; phase_frame = n
+        return
       else
         -- Pick option 1 ("出撃直前から始める") -> skips intro movie, goes straight to prep/map!
         L.press("down", 6); L.press("-", 18); L.press("circle", 6)
         phase = 23; phase_frame = n
         return
       end
+    end
+    return
+  end
+
+  -- FMV Stage 1 opening (VF064) shots
+  if phase == 71 then
+    local dt = n - phase_frame
+    if dt == 360 or dt == 750 or dt == 1150 or dt == 1650 or dt == 2100 or dt == 2550 then
+      L.shot(string.format("fmv_s1_%04d.png", dt))
+    elseif dt >= 2700 then
+      mark_warped(n); phase = 99; phase_frame = n
+    end
+    return
+  end
+
+  -- FMV Disc 2 Prologue 2 shots
+  if phase == 72 then
+    local dt = n - phase_frame
+    if dt == 450 or dt == 850 or dt == 1300 or dt == 1750 or dt == 2200 or dt == 2650 then
+      L.shot(string.format("fmv_p2_%04d.png", dt))
+    elseif dt >= 2800 then
+      mark_warped(n); phase = 99; phase_frame = n
+    end
+    return
+  end
+
+  -- FMV Disc 3 Ending Credits & Epilogue (VF052 via Movie Theater: page 6, last item!)
+  if phase == 74 then
+    poke16(GVAR_BASE + 2, 16)
+    if L.route_done() and peek16(WIN_X) == 0x60 and peek16(WIN_Y) == 0x98 and (n - phase_frame >= 380) then
+      L.press("circle", 6)
+      phase = 75; phase_frame = n
+    end
+    return
+  end
+  if phase == 75 then
+    poke16(GVAR_BASE + 2, 16)
+    if L.route_done() and peek16(WIN_X) == 0x10 and peek16(WIN_Y) == 0x38 then
+      if k == "fmv_op" then
+        -- Item 0 on Page 1/6 is VF070 Opening Theme ("Wind")
+        L.press("-", 20); L.press("circle", 6)
+        phase = 77; phase_frame = n
+        return
+      end
+      -- 55 movies (10/page -> 6 pages; Right x5 reaches Page 6/6, Down x4 picks VF052 Ending!)
+      L.press("-", 20)
+      push_moves("right", 5, 28)
+      push_moves("down", 4, 18)
+      L.press("circle", 6)
+      phase = 76; phase_frame = n
+    end
+    return
+  end
+  if phase == 76 then
+    local dt = n - phase_frame
+    if dt == 500 or dt == 1000 or dt == 1600 or dt == 2200 or dt == 2800 or dt == 3400 then
+      L.shot(string.format("fmv_ed_%04d.png", dt))
+    elseif dt >= 3600 then
+      mark_warped(n); phase = 99; phase_frame = n
+    end
+    return
+  end
+  if phase == 77 then
+    local dt = n - phase_frame
+    -- VF070 OP credits + simultaneous 2-line lyrics (~400..4200 frames)
+    if dt == 600 or dt == 1100 or dt == 1600 or dt == 2100 or dt == 2600 or dt == 3100 or dt == 3600 or dt == 4100 then
+      L.shot(string.format("fmv_op_%04d.png", dt))
+    elseif dt >= 4300 then
+      mark_warped(n); phase = 99; phase_frame = n
     end
     return
   end
@@ -437,7 +671,8 @@ local function step_scene(n)
       phase = 30; phase_frame = n
       return
     end
-    local has_prep = (cfg.stage >= 2)
+    local cur_stg = cfg.stage or peek(STAGE_NUM)
+    local has_prep = (cur_stg >= 2)
     if has_prep and peek(ALLY_CNT) > 0 and peek(TAK_RUN) == 1 and peek16(WIN_X) == 0x60 and peek16(WIN_Y) == 0x98 then
       phase = 26; phase_frame = n
       return
@@ -539,6 +774,52 @@ local function step_scene(n)
       L.press("circle", 6); L.press("-", 50)
       L.press("circle", 6)
       phase = 36; phase_frame = n
+    elseif s == "map_combat_critical" then
+      clear_flag(0x206)
+      teleport_enemy_next_to_cur_unit()
+      push_moves("down", 1, 16)
+      L.press("circle", 6); L.press("-", 45)
+      L.press("circle", 6); L.press("-", 45)
+      L.press("circle", 6); L.press("-", 50)
+      L.press("circle", 6)
+      phase = 37; phase_frame = n
+    elseif s == "map_buff_badges" then
+      -- Step unit+0x3A through ECM (0x80), Decoy (0x40), Barrier (0x20), Chaser (0x10) on map HUD
+      L.press("cross", 6) -- cancel action menu to see full map HUD + unit bar
+      phase = 38; phase_frame = n
+    elseif s == "map_option_all" then
+      -- Option slots at u+0x24..u+0x27 are 4 one-byte option IDs (1..10)
+      local u = peek32(CUR_UNIT)
+      if u >= 0x80010000 and u < 0x801FF000 then
+        local sets = { {1, 2, 3, 4}, {5, 6, 7, 8}, {10, 4, 8, 10} }
+        local ids = sets[cfg.opt_set or 1]
+        for i, oid in ipairs(ids) do
+          poke(u + 0x24 + (i - 1), oid)
+        end
+        poke(0x8007F8EC, 1)
+      end
+      push_moves("down", 3, 16)
+      L.press("circle", 6)
+      phase = 39; phase_frame = n
+    elseif s == "map_config_cycle" then
+      L.press("cross", 6); L.press("-", 30)
+      L.press("triangle", 6)
+      phase = 47; phase_frame = n
+    elseif s == "map_forcelist_pages" then
+      L.press("cross", 6); L.press("-", 30)
+      L.press("triangle", 6)
+      phase = 48; phase_frame = n
+    elseif s == "map_suspend_confirm" then
+      L.press("cross", 6); L.press("-", 30)
+      L.press("triangle", 6)
+      phase = 49; phase_frame = n
+    elseif s == "table_sweep" then
+      push_moves("down", 2, 16)
+      L.press("circle", 6)
+      phase = 55; phase_frame = n
+    elseif s == "terrain_sweep" then
+      L.press("cross", 6)
+      phase = 56; phase_frame = n
     elseif s == "map_option" then
       -- Give active unit Option 1 (Repair Arm) and enable option flag (0x8007F8EC = 1)
       local u = peek32(CUR_UNIT)
@@ -644,6 +925,190 @@ local function step_scene(n)
     return
   end
 
+  -- Phase 37: Force CRITICAL flag (0x80068138=1) and shoot combat popups every 30 frames across full hit
+  if phase == 37 then
+    poke(0x80068138, 1)
+    local dt = n - phase_frame
+    if L.route_done() and dt >= 220 and dt <= 580 and (dt % 30 == 0) then
+      L.shot(string.format("crit_%03d.png", dt))
+    end
+    if L.route_done() and dt >= 600 then
+      mark_warped(n); phase = 99; phase_frame = n
+    end
+    return
+  end
+
+  -- Phase 38: Buff HUD labels (ECM/Decoy/Barrier/Chaser): poke u+0x3A then wiggle cursor right/left to redraw HUD
+  if phase == 38 then
+    local u = peek32(CUR_UNIT)
+    local dt = n - phase_frame
+    if u >= 0x80010000 and u < 0x801FF000 then
+      if dt == 20 then poke16(u + 0x3A, 0x80); L.press("right", 6); L.press("-", 16); L.press("left", 6)
+      elseif dt == 70 then L.shot("buff_ecm.png"); poke16(u + 0x3A, 0x40); L.press("right", 6); L.press("-", 16); L.press("left", 6)
+      elseif dt == 120 then L.shot("buff_decoy.png"); poke16(u + 0x3A, 0x20); L.press("right", 6); L.press("-", 16); L.press("left", 6)
+      elseif dt == 170 then L.shot("buff_barrier.png"); poke16(u + 0x3A, 0x10); L.press("right", 6); L.press("-", 16); L.press("left", 6)
+      elseif dt == 220 then L.shot("buff_chaser.png"); mark_warped(n); phase = 99; phase_frame = n
+      end
+    end
+    return
+  end
+
+  -- Phase 39: Step through option rows in map_option
+  if phase == 39 then
+    local dt = n - phase_frame
+    local max_n = 4
+    if dt >= 60 then
+      local k = dt - 60
+      local step = 30
+      local idx = math.floor(k / step)
+      if k % step == 15 then
+        if idx < max_n then
+          L.shot(string.format("opt_s%d_%02d.png", cfg.opt_set or 1, idx + 1))
+          if idx < max_n - 1 then L.press("down", 6) else mark_warped(n); phase = 99; phase_frame = n end
+        end
+      end
+    end
+    return
+  end
+
+  -- Phase 47 -> 52: Config menu cycle (open Config -> Sound, Battle Anim, Grid)
+  if phase == 47 then
+    local wx = peek16(WIN_X)
+    if L.route_done() and (wx == 0x28 or wx == 0x18) and peek16(WIN_Y) == 0x48 then
+      L.press("-", 15); push_moves("down", 3, 18); L.press("circle", 6)
+      phase = 52; phase_frame = n
+    end
+    return
+  end
+  if phase == 52 then
+    local dt = n - phase_frame
+    if dt == 140 then L.shot("cfg_1_sound.png"); L.press("circle", 6)
+    elseif dt == 190 then L.shot("cfg_1_sound_sub.png"); L.press("circle", 6); L.press("-", 25); L.press("down", 6)
+    elseif dt == 260 then L.shot("cfg_2_anim.png"); L.press("circle", 6)
+    elseif dt == 310 then L.shot("cfg_2_anim_sub.png"); L.press("circle", 6); L.press("-", 25); L.press("down", 6)
+    elseif dt == 380 then L.shot("cfg_3_grid.png"); L.press("circle", 6)
+    elseif dt == 430 then L.shot("cfg_3_grid_sub.png"); mark_warped(n); phase = 99; phase_frame = n
+    end
+    return
+  end
+
+  -- Phase 48 -> 53: Force List multi-page flip (all V-Force + Bask Army pages)
+  if phase == 48 then
+    local wx = peek16(WIN_X)
+    if L.route_done() and (wx == 0x28 or wx == 0x18) and peek16(WIN_Y) == 0x48 then
+      L.press("-", 15); L.press("circle", 6)
+      phase = 53; phase_frame = n
+    end
+    return
+  end
+  if phase == 53 then
+    local dt = n - phase_frame
+    if dt >= 100 then
+      local k = dt - 100
+      local step = 55
+      local pg = math.floor(k / step)
+      if k % step == 25 then
+        if pg < 6 then
+          L.shot(string.format("fl_p%02d.png", pg + 1))
+          if pg < 5 then L.press("right", 6) else mark_warped(n); phase = 99; phase_frame = n end
+        end
+      end
+    end
+    return
+  end
+
+  -- Phase 49 -> 54: Suspend confirmation (open Suspend -> Circle Yes -> shoot Memory Card & return-to-title prompt)
+  if phase == 49 then
+    local wx = peek16(WIN_X)
+    if L.route_done() and (wx == 0x28 or wx == 0x18) and peek16(WIN_Y) == 0x48 then
+      L.press("-", 15); push_moves("down", 2, 18); L.press("circle", 6)
+      phase = 54; phase_frame = n
+    end
+    return
+  end
+  if phase == 54 then
+    local dt = n - phase_frame
+    if dt == 120 then L.shot("susp_1.png"); L.press("circle", 6)
+    elseif dt == 620 then L.shot("susp_2.png"); mark_warped(n); phase = 99; phase_frame = n
+    end
+    return
+  end
+
+  -- Phase 55: Full MACH.BIN (84), PILOT.BIN (46), WEAPON.BIN (93) + Altitude sweep in live Status screens!
+  if phase == 55 then
+    local dt = n - phase_frame
+    if dt < 80 then return end
+    local step_f = 28
+    local k = dt - 80
+    local idx = math.floor(k / step_f)
+    local sub = k % step_f
+    local u = peek32(CUR_UNIT)
+    local mb = peek32(0x800680F8)
+    local pb = peek32(0x80068158)
+    if sub == 0 then
+      if idx < 93 then
+        local moff = mb + idx * 44
+        if peek(moff) ~= 0x5F and peek(moff) ~= 0 then
+          local function poke32(a, v)
+            poke(a, v % 256); poke(a + 1, math.floor(v / 256) % 256)
+            poke(a + 2, math.floor(v / 65536) % 256); poke(a + 3, math.floor(v / 16777216) % 256)
+          end
+          poke32(u, moff)
+          poke32(u + 4, pb + ((idx % 46) + 1) * 32)
+          -- Press left (status_unit: mach + altitude) then down (status_overview: pilot + mach)
+          L.press("left", 4); L.press("-", 6); L.press("down", 4)
+        end
+      elseif idx < 117 then
+        local w0 = (idx - 93) * 4 + 1
+        for slot = 0, 3 do
+          local wid = w0 + slot
+          poke(u + 0x1C + slot, wid <= 93 and wid or 0)
+        end
+        -- From status_overview: up opens status_weapon (draws all 4 weapons!), then down returns to status_overview
+        L.press("up", 4)
+      else
+        mark_warped(n); phase = 99; phase_frame = n
+      end
+    elseif sub == 14 and idx >= 93 and idx < 117 then
+      L.shot(string.format("tbl_wp_%03d.png", idx - 93))
+      L.press("down", 4)
+    elseif sub == 24 and idx < 93 then
+      local moff = mb + idx * 44
+      if peek(moff) ~= 0x5F and peek(moff) ~= 0 then
+        if idx % 3 == 0 then L.shot(string.format("tbl_mp_%03d.png", idx)) end
+      end
+    end
+    return
+  end
+
+  -- Phase 56: Sweep all 19 terrain strings via TERRAIN_PTRS on map free cursor (step over empty tiles!)
+  if phase == 56 then
+    local dt = n - phase_frame
+    if dt < 40 then return end
+    if dt == 40 then
+      -- Move 2 tiles right away from ally unit so cursor is on empty map tiles (shows Terrain box, not Unit bar!)
+      L.press("right", 8); L.press("-", 16); L.press("right", 8)
+      return
+    end
+    if dt < 90 then return end
+    local k = dt - 90
+    local step_f = 28
+    local idx = math.floor(k / step_f) + 1
+    local sub = k % step_f
+    if sub == 0 then
+      if idx <= #TERRAIN_PTRS then
+        terrain_idx = idx
+        L.press((idx % 2 == 1) and "right" or "left", 8)
+      else
+        terrain_idx = 0
+        mark_warped(n); phase = 99; phase_frame = n
+      end
+    elseif sub == 22 and idx <= #TERRAIN_PTRS then
+      L.shot(string.format("terr_%02d.png", idx))
+    end
+    return
+  end
+
   -- Phase 40: Stage Clear banner (ev 0xE6: w=60,98,d0,40, tak=1) -> Save Intermission (w=10,18,c0,30)
   if phase == 40 then
     if cfg.stop_at == "stage_clear_banner" then
@@ -673,6 +1138,10 @@ local function step_scene(n)
   if phase == 41 then
     -- Data Save screen checks memory card (~220 frames), then opens slot list
     if L.route_done() and (n - phase_frame >= 260) then
+      if cfg.tour_sav_pages then
+        phase = 92; phase_frame = n
+        return
+      end
       mark_warped(n)
       phase = 99; phase_frame = n
     end

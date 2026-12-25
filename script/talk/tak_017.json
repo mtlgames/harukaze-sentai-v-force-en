@@ -36,7 +36,7 @@
    "box": "tak_prestage",
    "max": 0,
    "jp": "{clr}このステージのオープニングを見ますか？{nl}　　　　　　　",
-   "en": "{clr}Watch the opening of this stage?{nl}       ",
+   "en": "{clr}Watch the opening of this stage?{nl}                ",
    "status": "done",
    "notes": ""
   },

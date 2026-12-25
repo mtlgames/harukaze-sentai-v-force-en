@@ -264,7 +264,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "{clr}ス、{pause}ステラ少将！{pause}{nl}増援を要請します！！{pause}{pause}{nl}地球軍の戦闘機にやられ{pause}…{pause}…{pause}{nl}ぐはっ！！{wait}",
-   "en": "{clr}G-General Stella!{pause}{nl}Requesting reinforcements!{pause}{pause}{nl}The Earth fighters got us{pause}...{pause}...{pause}{nl}Gwaah!{wait}",
+   "en": "{clr}G-General Stella!{pause}{nl}Requesting reinforcements!{pause}{pause}{nl}The Earth fighters got us{pause}.{pause}.{pause}.{pause}{nl}Gwaah!{wait}",
    "status": "done",
    "notes": ""
   },

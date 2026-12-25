@@ -19,37 +19,18 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 from skill import SKILL as _SKILL  # noqa: E402
+import tak as tak_mod  # noqa: E402
 
 SKILL = Path(_SKILL)
 
 
 def parse_tak_strings(tak_bytes: bytes) -> list[tuple[int, int, bytes]]:
-    """Return [(index, offset, raw_string_bytes)] for all op 0x1C strings in a TAK script."""
-    if len(tak_bytes) < 0x208 or tak_bytes[:4] != b"TAK\x00":
-        raise ValueError("not a TAK\\0 script")
-    sz = struct.unpack_from("<H", tak_bytes, 4)[0]
-    pos = 0x208
+    """Return [(index, offset, raw_string_bytes)] for all string-bearing ops (0x1C, 0x1F, 0x4B) in a TAK script."""
+    parsed = tak_mod.parse(tak_bytes)
     out = []
-    idx = 0
-    while pos < sz:
-        op = tak_bytes[pos]
-        if op == 0:
-            pos += 1
-            continue
-        ln = tak_bytes[pos + 1]
-        if op == 0x1C:
-            argc = tak_bytes[pos + 2] & 0x1F
-            mb = (argc + 7) // 8
-            bmask = tak_bytes[pos + 3 + mb : pos + 3 + 2 * mb]
-            p = pos + 3 + 2 * mb
-            for a in range(argc - 1):
-                p += 1 if (bmask[a >> 3] & (0x80 >> (a & 7))) else 2
-            end = tak_bytes.find(0, p, pos + ln)
-            if end < 0:
-                end = pos + ln
-            out.append((idx, pos, tak_bytes[p:end]))
-            idx += 1
-        pos += ln
+    for idx, ins in enumerate(parsed.string_insns()):
+        assert ins.string_bytes is not None
+        out.append((idx, ins.offset, ins.string_bytes))
     return out
 
 
@@ -218,13 +199,13 @@ def main(argv=None) -> int:
             sc_s, idx_s = spec.strip().split(":")
             sc, idx = int(sc_s), int(idx_s)
             rows = get_strings(sc)
-            _, off, raw = rows[idx]
-            hex_id = f"{(sc << 16) | off:06X}"
+            _, _off, raw = rows[idx]
+            hex_id = f"{0x01000000 | (sc << 12) | idx:08X}"
             items.append((hex_id, f"t{sc:03d}_{idx:03d}", raw))
     elif a.script is not None:
         rows = get_strings(a.script)
-        for idx, off, raw in rows[a.start : a.start + a.count]:
-            hex_id = f"{(a.script << 16) | off:06X}"
+        for idx, _off, raw in rows[a.start : a.start + a.count]:
+            hex_id = f"{0x01000000 | (a.script << 12) | idx:08X}"
             items.append((hex_id, f"t{a.script:03d}_{idx:03d}", raw))
 
     for i, txt in enumerate(a.text):

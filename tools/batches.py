@@ -52,7 +52,7 @@ import tbl  # noqa: E402
 TOKEN = re.compile(r"\{[^}\n]*\}|#%c")  # control codes and placeholders; must survive translation
 # {fw}/{sp8} switch the JP font's digit and space width: the English VWF needs neither
 # {clr}/{wait}/{pause}: English may turn a page or breathe where it needs to; finish() supplies the outer {clr} and {wait}
-FREE = {"{nl}", "{fw}", "{fw_off}", "{sp8}", "{sp8_off}", "{clr}", "{wait}", "{pause}"}
+FREE = {"{nl}", "{fw}", "{fw_off}", "{sp8}", "{sp8_off}", "{clr}", "{clreol}", "{wait}", "{pause}"}
 PAGE = "¶"  # translators' shorthand for {wait}{clr}: button press, then a new page
 VARIABLE = r"%-?\d*d"  # a number the game draws: "1st" comes out as "1th"
 PRINTF = re.compile(r"%[-+0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order

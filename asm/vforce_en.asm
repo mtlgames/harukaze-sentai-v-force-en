@@ -21,6 +21,7 @@ VWF8_GLYPHS    equ (0x801E1200)
 CODE_BASE      equ (0x801E1600)
 CODE_LIMIT     equ (0x801E2FE0)  ; 0x801E2FE0..0x801E2FFF reserved for FMV state & table ptr
 FMV_MOVIE_ID   equ (0x801E2FE0)  ; u32: 1..70 when playing \ZMOV\VFnnn.STR, else 0
+EQUIP_VWF8_MODE equ (0x801E2FE4) ; u32: 1 while printing equip weapon-grid names (3px space + VWF8 digits/hyphen)
 FMV_SUBS_PTR   equ (0x801E2FFC)  ; u32: RAM address of packed SUBS table (0 = disabled)
 
 ; Native game functions & globals (verified against SLPS_005.78 / .79 / .80)
@@ -80,6 +81,12 @@ space_hook:
     ori     $v0, $zero, 8
     bne     $t0, $v0, _sp_4       ; font_size == 12 -> 4px proportional word space
     nop
+    ; font_size == 8 in equip weapon grid -> compact 3px word space (no 8px digit gap)
+    lui     $v0, hi(EQUIP_VWF8_MODE)
+    lw      $v0, lo(EQUIP_VWF8_MODE)($v0)
+    nop
+    bnez    $v0, _sp_3
+    nop
     ; font_size == 8: preserve 8px right-aligned sprintf padding when next char is ' ' or '0'..'9'
     lbu     $v1, 0($s1)
     nop
@@ -92,6 +99,10 @@ space_hook:
     nop
 _sp_4:
     ori     $a1, $zero, 4
+    j       _sp_draw
+    move    $a2, $t0
+_sp_3:
+    ori     $a1, $zero, 3
     j       _sp_draw
     move    $a2, $t0
 _sp_8:
@@ -146,8 +157,26 @@ _chk_vwf8:
     addu    $t2, $t2, $t0
     lbu     $t3, 0($t2)           ; w = vwf8_widths[code]
     nop
-    beqz    $t3, _chk_native_unaligned
+    bnez    $t3, _vwf8_go
     nop
+    ; In equip weapon grid, also use VWF8 bitmaps for '-' (4px) and '0'..'9' (5px)
+    lui     $v0, hi(EQUIP_VWF8_MODE)
+    lw      $v0, lo(EQUIP_VWF8_MODE)($v0)
+    nop
+    beqz    $v0, _chk_native_unaligned
+    nop
+    ori     $v0, $zero, 0x2D      ; '-'
+    beq     $t0, $v0, _vwf8_eq_dash
+    nop
+    addiu   $v0, $t0, -0x30       ; '0'..'9'
+    sltiu   $v0, $v0, 10
+    beqz    $v0, _chk_native_unaligned
+    nop
+    j       _vwf8_go
+    ori     $t3, $zero, 5
+_vwf8_eq_dash:
+    ori     $t3, $zero, 4
+_vwf8_go:
     sll     $t4, $t0, 3           ; code * 8
     lui     $t2, hi(VWF8_GLYPHS)
     addiu   $t2, $t2, lo(VWF8_GLYPHS)
@@ -879,6 +908,37 @@ _fmv_draw_line:
     jal     FN_DRAWSYNC
     move    $a0, $zero
 
+    ; On VF052 (Ending Credits), scrolling burned-in Japanese credits pass through the top zone:
+    ; dim only the top credit strip (strip_y < 140) to 25% brightness so white English credits stay crisp.
+    lui     $v0, hi(FMV_MOVIE_ID)
+    lw      $v0, lo(FMV_MOVIE_ID)($v0)
+    nop
+    ori     $v1, $zero, 52
+    bne     $v0, $v1, _fmv_dim_skip
+    nop
+    lhu     $v0, 0x12($sp)        ; rect.y (strip_y + 0 or 240)
+    nop
+    sltiu   $v1, $v0, 240
+    bnez    $v1, _fmv_dim_yok
+    nop
+    addiu   $v0, $v0, -240
+_fmv_dim_yok:
+    sltiu   $v1, $v0, 140
+    beqz    $v1, _fmv_dim_skip
+    nop
+    ori     $t6, $zero, 14
+    multu   $s4, $t6
+    move    $a0, $s3
+    mflo    $a1                   ; total bytes = stride * 14
+_fmv_dim_loop:
+    lbu     $v0, 0($a0)
+    addiu   $a1, $a1, -1
+    srl     $v0, $v0, 2           ; 25% brightness translucent dark backdrop
+    sb      $v0, 0($a0)
+    bnez    $a1, _fmv_dim_loop
+    addiu   $a0, $a0, 1
+_fmv_dim_skip:
+
     ; ---- Pass 1: Rounded 2px dark outline + (+2,+2) drop shadow across entire line ----
     lw      $s0, 0x2C($sp)        ; $s0 = text_ptr
     lw      $s1, 0x1C($sp)        ; $s1 = remaining chars
@@ -1088,6 +1148,25 @@ _fmv_dl_ret:
     jr      $ra
     addiu   $sp, $sp, 0x60
 
+; ----------------------------------------------------------------------------
+; equip_grid_print_hook: wraps win_printf at 0x80029E58 so equip weapon-grid
+; labels render with 3px spaces and proportional VWF8 digits/hyphen.
+; ----------------------------------------------------------------------------
+equip_grid_print_hook:
+    addiu   $sp, $sp, -0x18
+    sw      $ra, 0x10($sp)
+    lui     $v0, hi(EQUIP_VWF8_MODE)
+    ori     $v1, $zero, 1
+    sw      $v1, lo(EQUIP_VWF8_MODE)($v0)
+    jal     0x8001CAC0
+    nop
+    lui     $v0, hi(EQUIP_VWF8_MODE)
+    sw      $zero, lo(EQUIP_VWF8_MODE)($v0)
+    lw      $ra, 0x10($sp)
+    nop
+    jr      $ra
+    addiu   $sp, $sp, 0x18
+
 .if . > CODE_LIMIT
     .error "Engine code exceeded CODE_LIMIT (0x801E2FE0)"
 .endif
@@ -1161,13 +1240,41 @@ _fmv_dl_ret:
     nop
     nop
 
-; --- Hook 9: Widen narrow Japanese menus for full English labels (Decision D4) ---
+; --- Hook 9: Widen narrow Japanese menus & fix English layout coordinates (Decision D4) ---
+; Unit info panel Move / Attack×N (0x800268E4 / 0x80026928): shift left (168->164, 232->220) so full "Attack×N" keeps 14px right margin
+.org 0x800268E4
+    addiu   $a0, $s4, 0xA4
+.org 0x80026928
+    addiu   $a0, $s4, 0xDC
+
+; Title screen "Push START" (0x80027F54 / 0x80028170): x 96 -> 128 px (centred on 320px screen)
+.org 0x80027F54
+    ori     $a0, $zero, 0x80
+.org 0x80028170
+    ori     $a0, $zero, 0x80
 ; Map Option list (0x8002967C): w 80 -> 104 px
 .org 0x8002967C
     ori     $a2, $zero, 0x68
-; Unit Action menu (0x8002F89C): w 40 -> 64 px
+; Option description "Uses (%2d/%2d)" X offset (0x800291B0 / 935C / 99AC): +80 -> +108 px (clear of "Weapon Container")
+.org 0x800291B0
+    addiu   $s3, $s3, 0x6C
+.org 0x8002935C
+    addiu   $a0, $a0, 0x6C
+.org 0x800299AC
+    addiu   $a0, $a0, 0x6C
+; Equip weapon-icon grid labels (0x80029DB0 / 0x80029E58): font_size 12 -> 8 + compact VWF8 mode
+.org 0x80029DB0
+    ori     $a2, $zero, 8
+.org 0x80029E58
+    jal     equip_grid_print_hook
+; Unit Action menu (0x8002F87C / 0x8002F89C): right-side x 256 -> 232 px (fits on 320px screen), w 40 -> 64 px
+.org 0x8002F87C
+    ori     $a0, $zero, 0xE8
 .org 0x8002F89C
     ori     $a2, $zero, 0x40
+; Config submenu (0x8002FBE4): x 72 -> 96 px (clear of widened Map System menu's right edge)
+.org 0x8002FBE4
+    ori     $a0, $zero, 0x60
 ; Map System menu (0x8002FD74/7C): x 40 -> 24, w 24 -> 72 px
 .org 0x8002FD74
     ori     $a0, $zero, 0x18
@@ -1176,6 +1283,13 @@ _fmv_dl_ret:
 ; TAK win[6] unit select (0x80053B14): x 200 -> 176, w 96 -> 120 px ("Kagetsu Reliable View" is 114 px)
 .org 0x80053B14
     .dh     176, 72, 120
+
+; Option list disabled-entry color (0x800294A4 / CLUT[0x0B] 0x80053712): use unused slot 0x0B with coral-red (31,11,11)
+; so 1px VWF red stays legible over the translucent blue option box while keeping CLUT[0x0A] pure red for Force List HP bars.
+.org 0x800294A4
+    ori     $a1, $zero, 0x0B
+.org 0x80053712
+    .dh     0x2D7F
 
 ; --- Hook 10: Battle preview "vs Vulcan/Missile/Beam" spacing (x 0x68 -> 0x6C, 4px gap) ---
 .org 0x8002AE5C

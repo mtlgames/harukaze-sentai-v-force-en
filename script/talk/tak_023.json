@@ -625,7 +625,7 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}帝聖モラレイの息子。{nl}王子としての扱いは受けず、身を軍に置いている。{wait}",
-   "en": "{clr}Son of Holy Emperor Moralei. He is not treated as a{nl}prince and has made the military his home.{wait}",
+   "en": "{clr}Son of Emperor Moralei. He is not treated as a{nl}prince and has made the military his home.{wait}",
    "status": "done",
    "notes": ""
   },
@@ -853,7 +853,7 @@
    "box": "tak_bio",
    "max": 0,
    "jp": "{clr}搭乗艦は旗艦エグザース・ラーズ級ザンバ。{nl}浮遊要塞ガスクの護衛艦隊に参加。{wait}",
-   "en": "{clr}Her flagship is the Zamba, of the Exars Lars class.{nl}Joins the fleet that guards the floating fortress Gask.{wait}",
+   "en": "{clr}Her flagship is the Zamba, of the Exars Lars class.{nl}Joins the fleet that guards the mobile fortress Gask.{wait}",
    "status": "done",
    "notes": ""
   },

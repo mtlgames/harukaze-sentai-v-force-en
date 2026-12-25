@@ -318,6 +318,8 @@ def patch_tree(
     tbl_path: Path | None = None,
     writes_out: Path | None = None,
     slots_out: Path | None = None,
+    strings_out: Path | None = None,
+    tak_meta_out: Path | None = None,
 ) -> dict:
     """Patch all text, VWF fonts, and MIPS engine hooks inside a staged disc directory (stage_dir/tree/).
 
@@ -455,11 +457,14 @@ def patch_tree(
 
     # 4. Insert fixed-length 18-byte name tables (MACH.BIN, PILOT.BIN, WEAPON.BIN)
     fixed_written = 0
+    string_rows: list[tuple[str, int]] = [(eid, addr) for addr, eid in slot_addrs]
+    fixed_bases = {"ETC/MACH.BIN": 0x02000000, "ETC/PILOT.BIN": 0x03000000, "ETC/WEAPON.BIN": 0x04000000}
     for rel_path, json_name, rec_size in FIXED_TABLES:
         fpath = tree / rel_path
         orig_tbl = fpath.read_bytes()
         out_tbl = bytearray(orig_tbl)
         doc = json.loads((sdir / json_name).read_text(encoding="utf-8"))
+        base_id = fixed_bases[rel_path]
         for entry in doc["entries"]:
             text = _resolve_text(entry, lang, marker, ov, table)
             if text is None:
@@ -469,8 +474,10 @@ def patch_tree(
                 raise ValueError(f"{entry['id']}: encoded {len(encoded)} B exceeds 17-byte name field")
             if b"\x00" in encoded:
                 raise ValueError(f"{entry['id']}: embedded NUL byte")
-            rec_off = int(entry["record"]) * rec_size
+            rec = int(entry["record"])
+            rec_off = rec * rec_size
             out_tbl[rec_off : rec_off + 18] = encoded + b"\x00" * (18 - len(encoded))
+            string_rows.append((entry["id"], base_id | rec))
             fixed_written += 1
         # Assert stat/flag bytes 0x12..rec_size-1 are 100% untouched
         for r in range(len(orig_tbl) // rec_size):
@@ -486,11 +493,13 @@ def patch_tree(
     dec_entries, _ = bpe.unpack_bpe_archive(orig_talk_bpe)
     replacements: dict[int, bytes] = {}
     tak_written = 0
+    tak_str_meta: dict[int, list[tuple[int, int]]] = {}  # script_idx -> [(rebuilt_str_off, hex_id)]
 
     for jpath in sorted((sdir / "talk").glob("tak_*.json")):
         doc = json.loads(jpath.read_text(encoding="utf-8"))
         idx = int(doc["script"])
         str_overrides: dict[int, bytes] = {}
+        orig_entries_by_off: dict[int, str] = {}
         for entry in doc["entries"]:
             text = _resolve_text(entry, lang, marker, ov, table)
             if text is None:
@@ -498,12 +507,48 @@ def patch_tree(
             encoded = table.encode(text)
             insn_off = int(entry["offset"], 16)
             str_overrides[insn_off] = encoded
+            orig_entries_by_off[insn_off] = entry["id"]
             tak_written += 1
         if str_overrides:
             orig_tak = dec_entries[idx]
             assert orig_tak is not None
             parsed = tak_mod.parse(orig_tak)
-            replacements[idx] = tak_mod.rebuild(parsed, str_overrides)
+            rebuilt_tak = tak_mod.rebuild(parsed, str_overrides)
+            replacements[idx] = rebuilt_tak
+            rebuilt_parsed = tak_mod.parse(rebuilt_tak)
+            orig_sins = parsed.string_insns()
+            new_sins = rebuilt_parsed.string_insns()
+            meta_list: list[tuple[int, int]] = []
+            for s_idx, (oins, nins) in enumerate(zip(orig_sins, new_sins)):
+                eid = orig_entries_by_off.get(oins.offset)
+                if eid is not None:
+                    hid = 0x01000000 | (idx << 12) | s_idx
+                    string_rows.append((eid, hid))
+                    assert nins.str_offset is not None
+                    meta_list.append((nins.str_offset, hid))
+            tak_str_meta[idx] = meta_list
+
+    if strings_out is not None:
+        strings_out.parent.mkdir(parents=True, exist_ok=True)
+        strings_out.write_text(
+            "# id\thex_id\n" + "\n".join(f"{eid}\t{hid:08X}" for eid, hid in string_rows) + "\n",
+            encoding="utf-8",
+            newline="\n",
+        )
+    if tak_meta_out is not None:
+        tak_meta_out.parent.mkdir(parents=True, exist_ok=True)
+        lines = ["return {"]
+        lines.append("  exe = {")
+        for addr, _eid in slot_addrs:
+            lines.append(f"    [0x{addr:08X}] = true,")
+        lines.append("  },")
+        lines.append("  tak = {")
+        for sc_idx in sorted(tak_str_meta):
+            entries_s = ", ".join(f"[{off}] = 0x{hid:08X}" for off, hid in tak_str_meta[sc_idx])
+            lines.append(f"    [{sc_idx}] = {{ {entries_s} }},")
+        lines.append("  },")
+        lines.append("}")
+        tak_meta_out.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
     if replacements:
         new_talk_bpe = bpe.patch_bpe_archive(orig_talk_bpe, replacements, limit=TALK_BPE_EXPANDED_LIMIT)

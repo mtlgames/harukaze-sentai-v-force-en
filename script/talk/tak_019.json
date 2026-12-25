@@ -17,7 +17,7 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{cE}　葵三姉妹・三女　{nl}　　{cF}葵　奈月（あおい　なつき）　",
-   "en": "{cE} Youngest of the three Aoi sisters{nl}  {cF}Natsuki Aoi ",
+   "en": "{cE} Youngest of the three Aoi sisters{nl} {cF}Natsuki Aoi ",
    "status": "done",
    "notes": "retail preview/demo script"
   },
@@ -131,7 +131,7 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{cE}　葵三姉妹・次女　{nl}　　{cF}葵　美月（あおい　みづき）　",
-   "en": "{cE} Second of the three Aoi sisters{nl}  {cF}Mizuki Aoi ",
+   "en": "{cE} Second of the three Aoi sisters{nl} {cF}Mizuki Aoi ",
    "status": "done",
    "notes": "retail preview/demo script"
   },
@@ -226,7 +226,7 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{cE}　葵三姉妹・長女　{nl}　　{cF}葵　華月（あおい　かげつ）　",
-   "en": "{cE} Eldest of the three Aoi sisters{nl}  {cF}Kagetsu Aoi ",
+   "en": "{cE} Eldest of the three Aoi sisters{nl} {cF}Kagetsu Aoi ",
    "status": "done",
    "notes": "retail preview/demo script"
   },
@@ -454,7 +454,7 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{cE}　バスクキール帝国第４軍上級少将　{nl}　{cF}ガイチ・カスバ　",
-   "en": "{cE} Senior Major General of{nl}Baskiel's 4th Army{nl} {cF}Gaichi Kasuba ",
+   "en": "{cE} Senior Major General of{nl} Baskiel's 4th Army{nl} {cF}Gaichi Kasuba ",
    "status": "done",
    "notes": "retail preview/demo script"
   },
@@ -549,7 +549,7 @@
    "box": "tak_demo",
    "max": 0,
    "jp": "{nl}　ふしぎの海のナディア（マリー）",
-   "en": "{nl} Nadia: The Secret of{nl}Blue Water (Marie)",
+   "en": "{nl} Nadia: The Secret of{nl} Blue Water (Marie)",
    "status": "done",
    "notes": "retail preview/demo script"
   },

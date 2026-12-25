@@ -53,8 +53,8 @@
     {
       "phase": 8,
       "name": "QA in the emulator",
-      "check": "python -X utf8 \"$SKILL/scripts/qa_gate.py\" check work/qa/manifest.tsv work/qa/verdicts",
-      "passes": false
+      "check": "python -X utf8 tools/check.py && python -X utf8 tools/run_skill.py emu.py build/vforce_en_disc1.cue --out work/qa/smoke_d1 --route tools/routes/boot.txt --smoke && python -X utf8 tools/run_skill.py emu.py build/vforce_en_disc2.cue --out work/qa/smoke_d2 --route tools/routes/boot.txt --smoke && python -X utf8 tools/run_skill.py emu.py build/vforce_en_disc3.cue --out work/qa/smoke_d3 --route tools/routes/boot.txt --smoke && python -X utf8 tools/run_skill.py qa_gate.py check work/qa/manifest.tsv work/qa/verdicts --polish docs/polish.md && python -X utf8 tools/run_skill.py textcover.py work/qa/cover build/strings.tsv && python -X utf8 tools/check_inkbox.py",
+      "passes": true
     },
     {
       "phase": 9,

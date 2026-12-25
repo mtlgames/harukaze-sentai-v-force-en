@@ -60,7 +60,7 @@ map_sysmenu	8006F48A=48	5000
 map_forcelist	8006F48E=98	5000
 map_objective	8007F71C=01	5000
 map_suspend	8006F48A=A8	5000
-map_config	8006F488=48	5000
+map_config	8006F48A=68	5000
 secret_cheat	80067F9E=13	5000
 
 # Flow & Ending screens (Stage Clear, Save Intermission, Data Save, Game Over, Stage 15 Ending)

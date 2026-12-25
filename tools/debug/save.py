@@ -252,10 +252,77 @@ def make_cases(base_path: Path, out_dir: Path) -> None:
     print(f"wrote 3 edited save cases to {out_dir}")
 
 
+def make_stress_saves(base_path: Path, out_dir: Path) -> None:
+    """Generate Phase 8 stress saves (work/saves/stress_*.mcd):
+    - stress_all9slots.mcd : all 9 slots populated across all 3 pages with widest stage titles & regions
+    - stress_maxstats.mcd  : Stage 4 mid-game, all 14 pilots Lv 99, 999 kills, all options unlocked
+    - stress_minstats.mcd  : Stage 1 start, all 14 pilots Lv 1, 0 kills (tests 0/1 numbers)
+    - stress_late_stage.mcd: Stage 14 (widest unit/pilot/weapon names: Reliable View, Commander Murao, etc.)
+    """
+    ensure_base_save(base_path)
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    # 1. All 9 slots populated with widest stage titles & regions (Fortress / Baskiel Empire Attacks! / Emperor Moralei Oyster)
+    s_all = VForceSave.load(base_path)
+    stages = [15, 1, 14, 4, 13, 11, 5, 10, 12]
+    for idx, stg in enumerate(stages, start=1):
+        if idx > 1:
+            s_all.copy_slot(1, idx)
+        s_all.set_stage(idx, stg)
+        s_all.set_flag(idx, 0x64, True)
+        s_all.set_pilot_levels(idx, 99 if idx == 1 else min(99, stg * 6))
+        s_all.set_pilot_kills(idx, 999 if idx == 1 else stg * 10)
+    s_all.set_max_stage(16)
+    s_all.save(out_dir / "stress_all9slots.mcd")
+
+    # 2. Max stats (Lv 99, 999 kills) at Stage 4
+    s_max = VForceSave.load(base_path)
+    s_max.set_stage(1, 4)
+    s_max.set_flag(1, 0x64, True)
+    s_max.set_pilot_levels(1, 99)
+    s_max.set_pilot_kills(1, 999)
+    s_max.set_max_stage(16)
+    s_max.save(out_dir / "stress_maxstats.mcd")
+
+    # 3. Min stats (Lv 1, 0 kills) at Stage 1
+    s_min = VForceSave.load(base_path)
+    s_min.set_stage(1, 1)
+    s_min.set_flag(1, 0x64, True)
+    s_min.set_pilot_levels(1, 1)
+    s_min.set_pilot_kills(1, 0)
+    s_min.set_max_stage(16)
+    s_min.save(out_dir / "stress_minstats.mcd")
+
+    # 4. Late stage (Stage 14) with maxed pilots (Lv 99, EXP 99) for widest late-game mechs/pilots/weapons
+    s_late = VForceSave.load(base_path)
+    s_late.set_stage(1, 14)
+    s_late.set_flag(1, 0x64, True)
+    s_late.set_pilot_levels(1, 99)
+    s_late.set_pilot_kills(1, 99)
+    s_late.set_max_stage(16)
+    s_late.save(out_dir / "stress_late_stage.mcd")
+
+    # 5. Remaining 6 stages (2, 3, 6, 7, 8, 9 - including Moon region) so all 15 stage titles & all 4 regions render
+    s_oth = VForceSave.load(base_path)
+    for idx, stg in enumerate([2, 3, 6, 7, 8, 9], start=1):
+        if idx > 1:
+            s_oth.copy_slot(1, idx)
+        s_oth.set_stage(idx, stg)
+        s_oth.set_flag(idx, 0x64, True)
+        s_oth.set_pilot_levels(idx, stg * 5)
+    s_oth.set_max_stage(16)
+    s_oth.save(out_dir / "stress_stages_other.mcd")
+
+    # 6. Unformatted blank 128 KB card (tests real PS1 unformatted-card & format prompts)
+    (out_dir / "stress_unformatted.mcd").write_bytes(b"\x00" * MCD_SIZE)
+    print(f"wrote 6 stress saves to {out_dir}")
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--inspect", help="inspect a .mcd save file and verify checksums")
     ap.add_argument("--make-cases", help="generate standard edited .mcd test cases in DIR")
+    ap.add_argument("--make-stress", help="generate Phase 8 stress .mcd saves in DIR")
     ap.add_argument("--in", dest="src", default=str(DEFAULT_BASE), help="base game-written .mcd")
     ap.add_argument("--out", dest="dst", help="output .mcd path")
     ap.add_argument("--slot", type=int, default=1, help="target save slot 1..9 (default 1)")
@@ -272,6 +339,9 @@ def main(argv=None) -> int:
         return inspect_file(a.inspect)
     if a.make_cases:
         make_cases(Path(a.src), Path(a.make_cases))
+        return 0
+    if a.make_stress:
+        make_stress_saves(Path(a.src), Path(a.make_stress))
         return 0
     if not a.dst:
         ap.error("specify --inspect, --make-cases, or --out")

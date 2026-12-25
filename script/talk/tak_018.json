@@ -1214,7 +1214,7 @@
    "box": "tak_debug",
    "max": 0,
    "jp": "状態表示{nl}味方全員耐久値１{nl} 敵 全員耐久値１{nl}STAGE CLEAR",
-   "en": "Status{nl}All allies HP 1{nl} All enemies HP 1{nl}STAGE CLEAR",
+   "en": "Status{nl}All allies HP 1{nl}All enemies HP 1{nl}STAGE CLEAR",
    "status": "done",
    "notes": "developer debug menu script; choice list separated by {nl}"
   },

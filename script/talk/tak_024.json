@@ -948,7 +948,7 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}絶対的な防御力を誇り、帝聖モラレイ、総合司令官{nl}ゲイブ・ルーマンなどが立てこもる。{wait}",
-   "en": "{nl}Boasts absolute defenses. Holy Emperor{nl}Moralei, Supreme Commander Gabe{nl}Ruman, and others hole up inside.{wait}",
+   "en": "{nl}Boasts absolute defenses. Emperor Moralei, Supreme{nl}Commander Gabe Ruman, and others hole up inside.{wait}",
    "status": "done",
    "notes": ""
   },
@@ -1252,7 +1252,7 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "帝聖モラレイが搭乗している旗艦。",
-   "en": "The flagship that carries Holy Emperor Moralei.",
+   "en": "The flagship that carries Emperor Moralei.",
    "status": "done",
    "notes": ""
   },
@@ -1575,7 +1575,7 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "{nl}２０００年前に、外宇宙に離脱したゴア・デル側の{nl}金星人たちが、帝聖モラレイを頭に築き上げた。",
-   "en": "{nl}Built up under Holy Emperor Moralei by the{nl}Venusians of the Goa Del side, who left for{nl}outer space 2,000 years ago.",
+   "en": "{nl}Built up under Emperor Moralei by the{nl}Venusians of the Goa Del side, who left for{nl}outer space 2,000 years ago.",
    "status": "done",
    "notes": ""
   },
@@ -1632,7 +1632,7 @@
    "box": "tak_glossary",
    "max": 0,
    "jp": "帝聖モラレイが生み出す生体兵器。",
-   "en": "Bioweapons that Holy Emperor Moralei brings forth.",
+   "en": "Bioweapons that Emperor Moralei brings forth.",
    "status": "done",
    "notes": ""
   },

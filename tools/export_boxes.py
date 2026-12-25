@@ -101,7 +101,7 @@ def _expand_vars(text: str, entry_id: str) -> str:
         s = s.replace(k, v)
     if "%s" in s:
         if entry_id == "exe_80011C94":
-            s = s.replace("%s", "Attack*2")
+            s = s.replace("%s", "Attack×2")
         elif entry_id == "exe_80011CCC":
             s = s.replace("%s", "Fortress")
         elif entry_id == "exe_80011B18":
@@ -177,16 +177,39 @@ def check_px_budgets(text_path: Path, boxes_path: Path) -> list[str]:
     return errs
 
 
+def export_qa_text_tsv(script_dir: Path, out_path: Path, lang: str = "en") -> int:
+    """Export one row per string ID with header 'id\\tgroup\\tjp\\ten' for qa_gate.py --export scoping."""
+    lines: list[str] = ["id\tgroup\tjp\ten"]
+    count = 0
+    for p in sorted(script_dir.rglob("*.json")):
+        doc = json.loads(p.read_text(encoding="utf-8"))
+        for e in doc["entries"]:
+            if e.get("status") == "data":
+                continue
+            grp = box_group(e)
+            jp = (e.get("jp") or "").replace("\t", " ").replace("\r", "").replace("\n", "\\n")
+            en = (e.get(lang) or "").replace("\t", " ").replace("\r", "").replace("\n", "\\n")
+            lines.append(f"{e['id']}\t{grp}\t{jp}\t{en}")
+            count += 1
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+    return count
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Export TEXT.tsv for boxes.py and check VWF pixel budgets.")
     ap.add_argument("--script", type=Path, default=ROOT / "script")
     ap.add_argument("--lang", default="en")
     ap.add_argument("--out", type=Path, default=ROOT / "work/qa/text.tsv")
+    ap.add_argument("--qa-out", type=Path, default=None, help="also write qa_gate.py --export TSV (with id/en header)")
     ap.add_argument("--check", type=Path, default=None, help="also run VWF pixel-width lint against docs/boxes.tsv")
     args = ap.parse_args(argv)
 
     count = export_text_tsv(args.script, args.out, lang=args.lang)
     print(f"exported {count} text entries -> {args.out}")
+    if args.qa_out:
+        qcount = export_qa_text_tsv(args.script, args.qa_out, lang=args.lang)
+        print(f"exported {qcount} qa text entries -> {args.qa_out}")
     if args.check:
         errs = check_px_budgets(args.out, args.check)
         for e in errs[:30]:

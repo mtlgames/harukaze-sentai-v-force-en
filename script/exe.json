@@ -1060,7 +1060,7 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "隣接するユニット１体の弾薬補給をする",
-   "en": "Resupplies one adjacent unit's ammo.",
+   "en": "Resupplies one adjacent unit's ammo.{clreol}",
    "status": "done",
    "notes": ""
   },
@@ -1101,7 +1101,7 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "隣接するユニット１体の補給と修理をする",
-   "en": "Resupplies and repairs one adjacent unit.",
+   "en": "Resupplies and repairs one adjacent unit.{clreol}",
    "status": "done",
    "notes": ""
   },
@@ -1142,7 +1142,7 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "隣接するユニット１体の修理をする",
-   "en": "Repairs one adjacent unit.",
+   "en": "Repairs one adjacent unit.{clreol}",
    "status": "done",
    "notes": ""
   },
@@ -1162,7 +1162,7 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "自機の耐久値を回復する",
-   "en": "Restores this unit's HP.",
+   "en": "Restores this unit's HP.{clreol}",
    "status": "done",
    "notes": ""
   },
@@ -1202,7 +1202,7 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "追尾マーカーを発射し、次の攻撃を必ず命中させる",
-   "en": "Fires a homing marker. The next attack is sure to hit.",
+   "en": "Fires a homing marker. The next attack is sure to hit.{clreol}",
    "status": "done",
    "notes": ""
   },
@@ -1222,7 +1222,7 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "１ターンの間ビームのダメージが半減する",
-   "en": "Halves beam damage for one turn.",
+   "en": "Halves beam damage for one turn.{clreol}",
    "status": "done",
    "notes": ""
   },
@@ -1242,7 +1242,7 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "１ターンの間すべての攻撃回避率が５０％ＵＰする",
-   "en": "Raises evasion of all attacks by 50% for one turn.",
+   "en": "Raises evasion of all attacks by 50%% for one turn.{clreol}",
    "status": "done",
    "notes": ""
   },
@@ -1262,7 +1262,7 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "１ターンの間ミサイル回避率が９０％ＵＰする",
-   "en": "Raises missile evasion by 90% for one turn.",
+   "en": "Raises missile evasion by 90%% for one turn.{clreol}",
    "status": "done",
    "notes": ""
   },
@@ -1282,7 +1282,7 @@
    "box": "exe_option_desc",
    "max": 0,
    "jp": "装備中のビーム兵器のエネルギーが回復する",
-   "en": "Recharges the energy of equipped beam weapons.",
+   "en": "Recharges the energy of equipped beam weapons.{clreol}",
    "status": "done",
    "notes": ""
   },
@@ -1625,7 +1625,7 @@
    "box": "exe_equip_ui",
    "max": 0,
    "jp": "{c6}攻撃*{cF}{fw}%d",
-   "en": "{c6}Attack*{cF}%d",
+   "en": "{c6}Attack×{cF}%d",
    "status": "done",
    "notes": ""
   },
@@ -1817,7 +1817,7 @@
    "box": "exe_title_menu",
    "max": 0,
    "jp": "オプション",
-   "en": "Options",
+   "en": "   Options",
    "status": "done",
    "notes": ""
   },
@@ -4688,7 +4688,7 @@
    "box": "exe_equip_ui",
    "max": 0,
    "jp": "命中率{fw}%4d{fw_off}％",
-   "en": "Hit Rate %4d%%",
+   "en": "  Hit Rate %4d%%",
    "status": "done",
    "notes": ""
   },
@@ -5655,7 +5655,7 @@
    "box": "exe_battle_menu",
    "max": 0,
    "jp": "{nl}空中　{fw}%2d{fw_off}％",
-   "en": "{nl}Air %2d%%",
+   "en": "{nl}Air{fw}  {fw_off}%2d%%",
    "status": "done",
    "notes": ""
   },
@@ -6195,7 +6195,7 @@
    "box": "exe_battle_popup",
    "max": 0,
    "jp": "{clr}{cA}ﾀﾞﾒｰｼﾞ{cF}%3d",
-   "en": "{clr}{cA}DAMAGE{cF}%3d",
+   "en": "{clr}{cA}DAMAGE {cF}%3d",
    "status": "done",
    "notes": ""
   },
@@ -7816,7 +7816,7 @@
    "box": "exe_equip_ui",
    "max": 0,
    "jp": "攻撃*%d",
-   "en": "Attack*%d",
+   "en": "Attack×%d",
    "status": "done",
    "notes": ""
   },

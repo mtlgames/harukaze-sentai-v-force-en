@@ -264,7 +264,7 @@
    "box": "tak_dialogue_bot",
    "max": 0,
    "jp": "…………{wait}",
-   "en": "......{wait}",
+   "en": "...{wait}",
    "status": "done",
    "notes": ""
   },
