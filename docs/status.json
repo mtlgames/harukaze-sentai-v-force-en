@@ -29,8 +29,8 @@
     {
       "phase": 4,
       "name": "Extract",
-      "check": "<roundtrip test command>",
-      "passes": false
+      "check": "python -X utf8 -m unittest tests/test_extract.py",
+      "passes": true
     },
     {
       "phase": 5,

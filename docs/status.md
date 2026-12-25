@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started. Last build: byte-identical unpack/repack of all 3 discs (2026-12-25).
+- **Phase:** 5. Engine spike and marker build, not started. Last build: byte-identical unpack/repack of all 3 discs (2026-12-25).
 - **Done:**
   - Phase 0, setup: emulator, BIOS, disc tools fetched; self-check and smoke pass; guard and pre-commit hooks work.
   - Phase 1, research and recon: full RE documented in [docs/re/README.md](re/README.md) (`discs-and-memory.md`,
@@ -23,7 +23,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/disc.py` + `build.py`: replaced placeholder copy with real `dumpsxiso`/`mkpsxiso` unpack/stage/repack (`--lang`, `--disc`, `--out`, `--fresh`, `--identity`), enforcing relative `source="tree"` in `layout.xml`, `.rom_sha1` unpack caching, and copy-on-write hardlink staging via `write_staged_file()`.
     - `tools/bpe.py`: Philip Gage `"BPEver@\0"` compressor/decompressor (verifying magic, rotated header checksum, sizes, and the PS1 decoder's 64-byte stack limit) plus `.BPE`/`.PAC` archive packer supporting both 4-byte alignment and `WALL2.BPE`'s `0x800` sector alignment, `patch_bpe_archive()`, and fixed load-cap checks (`ARCHIVE_LIMITS`).
     - `tests/test_identity.py`: builds all 3 discs fresh in a temp dir under `work/`, verifies byte-identical SHA-1s matching `rom.sha1` (`cddeecf1...`, `b77926cf...`, `09e65bd0...`), proves staged patches land in rebuilt `.bin` without mutating the unpack, proves byte-identical container roundtrip on all 7 `.BPE` archives + `ETC/EFFECT.PAC`, and verifies BPE decompression/recompression roundtrip (all 207/207 BPE + 16/16 PAC entries also verified via `tools/bpe.py verify`).
-- **Next:** Phase 4, extract. Extract all text from `SLPS_005.78`, `TALK/TALK.BPE` (25 `"TAK\0"` scripts), `ETC/MACH.BIN`, `ETC/PILOT.BIN`, and `ETC/WEAPON.BIN` to `script/` using `tbl/`, with exact `encode(decode())` roundtrip and full range-coverage tests.
+  - Phase 4, extract: complete text extraction to `script/` via `tbl/jp.tbl` with exact roundtrip, `TAK\0` relocating rebuilder, and 100% range-coverage tests (`6/6` tests in `tests/test_extract.py`, `19/19` total in `tools/check.py`):
+    - `tools/tbl.py` + `tbl/jp.tbl`: Shift-JIS (all 3,489 `FONT12.DAT` glyphs via `0x80053630`, unique 1-to-1) + JIS X 0201 half-width katakana (`0xA1..0xDF`) + printable ASCII + V-Force control codes (`{end}`, `{clr}`, `{home}`, `{cr}`, `{clreol}`, `{clrln}`, `{bg:XX}`, `{sh:XX}`, `{c0}`..`{cF}`, `{esc:XX}`, `{pause}`, `{nl}`, `{sp8}`, `{sp8_off}`, `{wait}`, `{fw}`, `{fw_off}`, with bare `#` fallback for `#%c`). Zero hex escapes on any game text string.
+    - `tools/tak.py`: `TAK\0` parser and relocating rebuilder covering all 16 jump/call opcodes and `entry_offsets[256]`; verified byte-identical `rebuild(parse(orig)) == orig` and length-changing relocation across all 25 scripts in `TALK/TALK.BPE`.
+    - `tools/extract.py`: non-clobbering extractor producing 26 JSON files (`script/exe.json`, `script/mach.json`, `script/pilot.json`, `script/weapon.json`, `script/talk/tak_000.json`..`tak_028.json`), totaling **1,786 entries (1,715 text, 71 data)** with full EXE `ptr`/`lui`/`gp` xrefs, box groups, and TAK `win`/`face`/`speaker` metadata. Caught GCC `-G 8` `.sdata` strings starting at `0x80067CC0` (`山`) and `0x80067DF4..0x80067DFC` (`海`/`空`/`地`).
+    - `tests/test_extract.py`: verifies exact `encode(decode())` roundtrip on all 1,786 entries, byte-identical `TAK\0` rebuild + relocation, 0 uncovered non-zero bytes in EXE `.rdata` text ranges, 0 missing pointer-table targets, 0 unexplained Japanese runs outside extracted text (confirmed with `jp_left.py --sjis --kanji-runs --min 2 --halfwidth`), non-clobbering dump, and 3-disc text source identity.
+- **Next:** Phase 5, engine spike and marker build. Decide font/VWF + comma/pause handling, build the marker ROM (`[id] ...`) and boot/tour it, measure every box group in-game into `docs/boxes.tsv`, and pass `boxes.py` (width gate) + glyph torture line.
 - **Not checked:** dump hashes against Redump (no entry found); "Ving Best" re-release (SLPS-02340..02342) and Saturn version are out of scope.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing.

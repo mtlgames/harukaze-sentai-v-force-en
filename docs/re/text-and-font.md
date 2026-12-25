@@ -46,7 +46,7 @@ Also note: `0x8001D188` (menu choice selector) splits a string on `@` (`0x40`) i
 ### A. `SLPS_005.78` (EXE — identical across all 3 discs)
 Two string regions, referenced via MIPS `lui`/`addiu` pairs and pointer tables:
 1. **`.rdata` (`0x800101BC..0x80011F5F`, ~244 strings):** CD/disc-swap messages (note: `0x800101CC` is the magic `DISK.ID` comparison string — do NOT translate!), 15 stage titles, option/item descriptions, title/options menu labels, 55 movie titles, 15 BGM titles, character/glossary index lists, memory card prompts, in-battle command menus, combat popups (`$C#Fｸﾘﾃｨｶﾙ!`, `$C#Aﾀﾞﾒｰｼﾞ#F%3d`, etc.).
-2. **`.sdata` (`0x80067CC4..0x80067F62`, ~40 translatable strings):** Terrain names (`湖`, `遺跡`, `平地`, `宇宙`, `ｸﾚｰﾀｰ`, etc.), map regions (`地球`, `月面`, `金星`, `要塞`), option short names (`ﾘﾍﾟｱｱｰﾑ`, `ﾁｪｲｻｰ`, `ﾊﾞﾘｱ`, `ﾃﾞｺｲ`, `ECM`), faction/glossary headers (`イクト`, `ラビス`, `シアゾ`, `ガスク`, `エレン`, `葵財閥`), `攻撃*%d`. Also contains `sprintf` format strings (`%3d/%3d`, `%-16s`, `bu00:`, `;1`) that must stay intact.
+2. **`.sdata` (`0x80067CC0..0x80067F62`, ~43 translatable strings):** Terrain names (`山`, `湖`, `遺跡`, `平地`, `宇宙`, `ｸﾚｰﾀｰ`, etc.), map regions (`地球`, `月面`, `金星`, `要塞`), altitude/domain labels (`地`, `空`, `海` via `0x80053E94..0x80053E9C`), option short names (`ﾘﾍﾟｱｱｰﾑ`, `ﾁｪｲｻｰ`, `ﾊﾞﾘｱ`, `ﾃﾞｺｲ`, `ECM`), faction/glossary headers (`イクト`, `ラビス`, `シアゾ`, `ガスク`, `エレン`, `葵財閥`), `攻撃*%d`, `EXP+%d`, ` MISS!`. Also contains `sprintf` format strings (`%3d/%3d`, `%-16s`, `bu00:`, `;1`) that must stay intact.
 
 ### B. `TALK/TALK.BPE` (25 `"TAK\0"` scripts, 1,198 string instructions — verified: 100% bytecode walk)
 Every non-empty entry in `TALK.BPE` is a `"TAK\0"` bytecode file:
@@ -84,8 +84,8 @@ Every non-empty entry in `TALK.BPE` is a `"TAK\0"` bytecode file:
 ### C. Fixed-Record Data Tables in `ETC/` (verified: binary layout + loader xrefs)
 | File | Size | Record Size × Count | Name Field | Encoding |
 |---|---:|---|---|---|
-| `ETC/MACH.BIN` | 4,092 B | 44 B × 93 (92 active; rec 0 dummy) | `rec[0x00..0x11]` (18 B, NUL-padded) | Shift-JIS |
-| `ETC/PILOT.BIN` | 1,536 B | 32 B × 48 (46 active; rec 0 dummy) | `rec[0x00..0x11]` (18 B, NUL-padded) | Shift-JIS |
-| `ETC/WEAPON.BIN` | 3,196 B | 34 B × 94 (93 active; rec 0 dummy) | `rec[0x00..0x11]` (18 B, NUL-padded) | **Half-width katakana (JIS X 0201) + ASCII** (except rec 90 & 93: Shift-JIS `時空砲`) |
+| `ETC/MACH.BIN` | 4,092 B | 44 B × 93 (84 active; 9 dummy `'_'` slots) | `rec[0x00..0x11]` (18 B, NUL-padded) | Shift-JIS |
+| `ETC/PILOT.BIN` | 1,536 B | 32 B × 48 (46 active; rec 0 & 47 empty) | `rec[0x00..0x11]` (18 B, NUL-padded) | Shift-JIS |
+| `ETC/WEAPON.BIN` | 3,196 B | 34 B × 94 (93 active; rec 0 dummy `'_'`) | `rec[0x00..0x11]` (18 B, NUL-padded) | **Half-width katakana (JIS X 0201) + ASCII** (except rec 90 & 93: Shift-JIS `時空砲`) |
 
 **Note:** Never zero past byte `0x11` in any record — bytes `0x12+` hold unit/pilot/weapon stats and flags. All three files contain 0 unexplained text outside `rec[0x00..0x11]`, and no text exists in `MAP/*.QMP`, `BGM/*.PAC`, or `ZMOV/*.BIN`.

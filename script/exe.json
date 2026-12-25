@@ -1,0 +1,7930 @@
+{
+ "source": "SLPS_005.78",
+ "entries": [
+  {
+   "id": "exe_80010000",
+   "addr": "0x80010000",
+   "section": "rdata",
+   "orig_len": 13,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80013760",
+      "use": "0x80013764",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ETC\\PARTS.DAT",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_80010010",
+   "addr": "0x80010010",
+   "section": "rdata",
+   "orig_len": 13,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80013778",
+      "use": "0x8001377C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ETC\\FONT8.DAT",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_80010020",
+   "addr": "0x80010020",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80013790",
+      "use": "0x80013794",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ETC\\FONT12.DAT",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_80010030",
+   "addr": "0x80010030",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800137A8",
+      "use": "0x800137AC",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ETC\\STS{wait}BG.BPE",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_80010040",
+   "addr": "0x80010040",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800137C0",
+      "use": "0x800137C4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ETC\\MACH.BIN",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_80010050",
+   "addr": "0x80010050",
+   "section": "rdata",
+   "orig_len": 13,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8001387C",
+      "use": "0x80013880",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ETC\\PILOT.BIN",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_80010060",
+   "addr": "0x80010060",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80013894",
+      "use": "0x80013898",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ETC\\WEAPON.BIN",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_80010070",
+   "addr": "0x80010070",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800138AC",
+      "use": "0x800138B0",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ETC\\FACE.BPE",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_80010080",
+   "addr": "0x80010080",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800138C8",
+      "use": "0x800138CC",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ETC\\UNIT.BPE",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_80010090",
+   "addr": "0x80010090",
+   "section": "rdata",
+   "orig_len": 13,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800138E0",
+      "use": "0x800138E4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "WALL\\WALL.BPE",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_800100A0",
+   "addr": "0x800100A0",
+   "section": "rdata",
+   "orig_len": 13,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800138FC",
+      "use": "0x80013900",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "TALK\\TALK.BPE",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_800100B0",
+   "addr": "0x800100B0",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80013918",
+      "use": "0x8001391C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ETC\\WEAPON.BPE",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_800100C0",
+   "addr": "0x800100C0",
+   "section": "rdata",
+   "orig_len": 18,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80014EF0",
+      "use": "0x80014EF4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "MAP\\VF{wait}ST%2.2d.QMP",
+   "en": "",
+   "status": "data",
+   "notes": "asset path format"
+  },
+  {
+   "id": "exe_800100D4",
+   "addr": "0x800100D4",
+   "section": "rdata",
+   "orig_len": 15,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800152D0",
+      "use": "0x800152D4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "MAP\\MAP{wait}ETC.CIP",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_800100E4",
+   "addr": "0x800100E4",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80017344",
+      "use": "0x80017348",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "WALL\\WALL2.BPE",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_800100F4",
+   "addr": "0x800100F4",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80017CF0",
+      "use": "0x80017CF4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "SPR\\SPR%2.2d.DAT",
+   "en": "",
+   "status": "data",
+   "notes": "asset path format"
+  },
+  {
+   "id": "exe_8001018C",
+   "addr": "0x8001018C",
+   "section": "rdata",
+   "orig_len": 13,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800191F4",
+      "use": "0x800191F8",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80019704",
+      "use": "0x80019708",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ZMOV\\AMOV.BIN",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_8001019C",
+   "addr": "0x8001019C",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80019210",
+      "use": "0x80019214",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80019724",
+      "use": "0x80019728",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ZMOV\\BTL.BIN",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_800101AC",
+   "addr": "0x800101AC",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80019228",
+      "use": "0x8001922C",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8001973C",
+      "use": "0x80019740",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ZMOV\\BTL.STR",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_800101BC",
+   "addr": "0x800101BC",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80019584",
+      "use": "0x80019588",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_cd_prompt",
+   "max": 0,
+   "jp": "ＣＤが違います",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800101CC",
+   "addr": "0x800101CC",
+   "section": "rdata",
+   "orig_len": 25,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800195F4",
+      "use": "0x800195F8",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "はるかぜ戦隊Ｖフォース CD",
+   "en": "",
+   "status": "data",
+   "notes": "magic DISK.ID strcmp signature - DO NOT TRANSLATE"
+  },
+  {
+   "id": "exe_800101E8",
+   "addr": "0x800101E8",
+   "section": "rdata",
+   "orig_len": 30,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8001962C",
+      "use": "0x80019630",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_cd_prompt",
+   "max": 0,
+   "jp": "ＶフォースのＣＤではありません",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010208",
+   "addr": "0x80010208",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800192D0",
+      "use": "0x800192D4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_cd_prompt",
+   "max": 0,
+   "jp": "{clr}ＣＤをチェックしています",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010224",
+   "addr": "0x80010224",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80019380",
+      "use": "0x80019384",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_cd_prompt",
+   "max": 0,
+   "jp": "{clr}ＰＳ用のＣＤではありません",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010244",
+   "addr": "0x80010244",
+   "section": "rdata",
+   "orig_len": 22,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80019390",
+      "use": "0x80019394",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_cd_prompt",
+   "max": 0,
+   "jp": "{clr}ＣＤが入っていません",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001025C",
+   "addr": "0x8001025C",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800193A0",
+      "use": "0x800193A4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_cd_prompt",
+   "max": 0,
+   "jp": "{clr}ＣＤドライブが開いています",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001027C",
+   "addr": "0x8001027C",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800194C0",
+      "use": "0x800194C4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_cd_prompt",
+   "max": 0,
+   "jp": "{clr}ＣＤが異常です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010290",
+   "addr": "0x80010290",
+   "section": "rdata",
+   "orig_len": 25,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8001951C",
+      "use": "0x80019520",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_cd_prompt",
+   "max": 0,
+   "jp": "{nl}ＣＤを入れ直してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800102AC",
+   "addr": "0x800102AC",
+   "section": "rdata",
+   "orig_len": 54,
+   "slot_cap": 56,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8001980C",
+      "use": "0x80019810",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_cd_prompt",
+   "max": 0,
+   "jp": "{clr}ＣＤをＶフォースのＤＩＳＣ{sp8} {sp8_off}{fw}%d{fw_off}に{nl}交換してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800102E4",
+   "addr": "0x800102E4",
+   "section": "rdata",
+   "orig_len": 46,
+   "slot_cap": 48,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800198E8",
+      "use": "0x800198EC",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_cd_prompt",
+   "max": 0,
+   "jp": "{clr}ＣＤが違います{nl}このＣＤはＤＩＳＣ{sp8} {sp8_off}{fw}%d{fw_off}です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010314",
+   "addr": "0x80010314",
+   "section": "rdata",
+   "orig_len": 57,
+   "slot_cap": 60,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800199AC",
+      "use": "0x800199B0",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_cd_prompt",
+   "max": 0,
+   "jp": "{clr}ＣＤ交換はキャンセルされました{nl}ＣＤをチェックしています",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010350",
+   "addr": "0x80010350",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8001A94C",
+      "use": "0x8001A950",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "CD XA FILE %s open error![0A]",
+   "en": "",
+   "status": "data",
+   "notes": "debug printf"
+  },
+  {
+   "id": "exe_8001036C",
+   "addr": "0x8001036C",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x800539C8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "最後の戦い",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010378",
+   "addr": "0x80010378",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x800539C4"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "帝聖モラレイ・オイスター",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010394",
+   "addr": "0x80010394",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x800539BC"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "シアゾの脅威",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800103A4",
+   "addr": "0x800103A4",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x800539B8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "ギモス再び",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800103B0",
+   "addr": "0x800103B0",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x800539B4"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "アルタミラ発進",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800103C0",
+   "addr": "0x800103C0",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x800539B0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "レグルス破壊",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800103D0",
+   "addr": "0x800103D0",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x800539AC"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "ダインの宙域",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800103E0",
+   "addr": "0x800103E0",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x800539A4"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "武将ギモス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800103EC",
+   "addr": "0x800103EC",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x800539A0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "無重力の戦い",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800103FC",
+   "addr": "0x800103FC",
+   "section": "rdata",
+   "orig_len": 22,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [
+     "0x8005399C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "変形！　デルタライバー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010414",
+   "addr": "0x80010414",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80053998"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "海上の攻防",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010420",
+   "addr": "0x80010420",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x80053994"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "レグルス発進",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010430",
+   "addr": "0x80010430",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80053990"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "来襲！　バスクキール帝国",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001044C",
+   "addr": "0x8001044C",
+   "section": "rdata",
+   "orig_len": 36,
+   "slot_cap": 40,
+   "refs": {
+    "ptr": [
+     "0x80053AC8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_desc",
+   "max": 0,
+   "jp": "隣接するユニット１体の弾薬補給をする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010474",
+   "addr": "0x80010474",
+   "section": "rdata",
+   "orig_len": 9,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80053ABC"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_name",
+   "max": 0,
+   "jp": "ｳｪﾎﾟﾝｺﾝﾃﾅ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010480",
+   "addr": "0x80010480",
+   "section": "rdata",
+   "orig_len": 38,
+   "slot_cap": 40,
+   "refs": {
+    "ptr": [
+     "0x80053AA8",
+     "0x80053AB8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_desc",
+   "max": 0,
+   "jp": "隣接するユニット１体の補給と修理をする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800104A8",
+   "addr": "0x800104A8",
+   "section": "rdata",
+   "orig_len": 8,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80053A9C",
+     "0x80053AAC"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_name",
+   "max": 0,
+   "jp": "補給装置",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800104B4",
+   "addr": "0x800104B4",
+   "section": "rdata",
+   "orig_len": 32,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [
+     "0x80053A98"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_desc",
+   "max": 0,
+   "jp": "隣接するユニット１体の修理をする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800104D8",
+   "addr": "0x800104D8",
+   "section": "rdata",
+   "orig_len": 22,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [
+     "0x80053A88"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_desc",
+   "max": 0,
+   "jp": "自機の耐久値を回復する",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800104F0",
+   "addr": "0x800104F0",
+   "section": "rdata",
+   "orig_len": 8,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80053A7C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_name",
+   "max": 0,
+   "jp": "ﾘﾍﾟｱﾕﾆｯﾄ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800104FC",
+   "addr": "0x800104FC",
+   "section": "rdata",
+   "orig_len": 46,
+   "slot_cap": 48,
+   "refs": {
+    "ptr": [
+     "0x80053A78"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_desc",
+   "max": 0,
+   "jp": "追尾マーカーを発射し、次の攻撃を必ず命中させる",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001052C",
+   "addr": "0x8001052C",
+   "section": "rdata",
+   "orig_len": 38,
+   "slot_cap": 40,
+   "refs": {
+    "ptr": [
+     "0x80053A68"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_desc",
+   "max": 0,
+   "jp": "１ターンの間ビームのダメージが半減する",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010554",
+   "addr": "0x80010554",
+   "section": "rdata",
+   "orig_len": 46,
+   "slot_cap": 48,
+   "refs": {
+    "ptr": [
+     "0x80053A58"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_desc",
+   "max": 0,
+   "jp": "１ターンの間すべての攻撃回避率が５０％ＵＰする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010584",
+   "addr": "0x80010584",
+   "section": "rdata",
+   "orig_len": 42,
+   "slot_cap": 44,
+   "refs": {
+    "ptr": [
+     "0x80053A48"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_desc",
+   "max": 0,
+   "jp": "１ターンの間ミサイル回避率が９０％ＵＰする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800105B0",
+   "addr": "0x800105B0",
+   "section": "rdata",
+   "orig_len": 40,
+   "slot_cap": 44,
+   "refs": {
+    "ptr": [
+     "0x80053A38"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_desc",
+   "max": 0,
+   "jp": "装備中のビーム兵器のエネルギーが回復する",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800105DC",
+   "addr": "0x800105DC",
+   "section": "rdata",
+   "orig_len": 9,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80053A2C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_name",
+   "max": 0,
+   "jp": "ｴﾈﾙｷﾞｰﾀﾝｸ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800105E8",
+   "addr": "0x800105E8",
+   "section": "rdata",
+   "orig_len": 17,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8001BEE8",
+      "use": "0x8001BEEC",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8001C168",
+      "use": "0x8001C16C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ERROR : SCROLL!![0A]",
+   "en": "",
+   "status": "data",
+   "notes": "debug printf"
+  },
+  {
+   "id": "exe_800105FC",
+   "addr": "0x800105FC",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8001C5E8",
+      "use": "0x8001C5EC",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ERROR :'%c' is unknown.[0A]",
+   "en": "",
+   "status": "data",
+   "notes": "debug printf"
+  },
+  {
+   "id": "exe_800107DC",
+   "addr": "0x800107DC",
+   "section": "rdata",
+   "orig_len": 17,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8001DB78",
+      "use": "0x8001DB7C",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8001DCD0",
+      "use": "0x8001DCD4",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8001DE90",
+      "use": "0x8001DE94",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8001E1A8",
+      "use": "0x8001E1AC",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8001E660",
+      "use": "0x8001E664",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8001E844",
+      "use": "0x8001E848",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8001E9E8",
+      "use": "0x8001E9EC",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "TALK\\TALK%3.3d.TP",
+   "en": "",
+   "status": "data",
+   "notes": "dev asset path format (TALK.TP)"
+  },
+  {
+   "id": "exe_800107F0",
+   "addr": "0x800107F0",
+   "section": "rdata",
+   "orig_len": 9,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8001F6DC",
+      "use": "0x8001F6E0",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "DIV by 0[0A]",
+   "en": "",
+   "status": "data",
+   "notes": "debug printf"
+  },
+  {
+   "id": "exe_800107FC",
+   "addr": "0x800107FC",
+   "section": "rdata",
+   "orig_len": 17,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80020B24",
+      "use": "0x80020B28",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "\\ZMOV\\CVOICE.XA;1",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_80010828",
+   "addr": "0x80010828",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002389C",
+      "use": "0x800238A0",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ZMOV\\VF%3.3d.STR",
+   "en": "",
+   "status": "data",
+   "notes": "asset path format"
+  },
+  {
+   "id": "exe_8001083C",
+   "addr": "0x8001083C",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800249B4",
+      "use": "0x800249B8",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "ETC\\EFFECT.PAC",
+   "en": "",
+   "status": "data",
+   "notes": "asset path"
+  },
+  {
+   "id": "exe_8001084C",
+   "addr": "0x8001084C",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80025170",
+      "use": "0x80025174",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "BGM\\BGM%3.3d.PAC",
+   "en": "",
+   "status": "data",
+   "notes": "asset path format"
+  },
+  {
+   "id": "exe_80010860",
+   "addr": "0x80010860",
+   "section": "rdata",
+   "orig_len": 15,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800253E0",
+      "use": "0x800253E4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "BGM\\BGM%3.3d.VH",
+   "en": "",
+   "status": "data",
+   "notes": "asset path format"
+  },
+  {
+   "id": "exe_80010870",
+   "addr": "0x80010870",
+   "section": "rdata",
+   "orig_len": 15,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80025438",
+      "use": "0x8002543C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "BGM\\BGM%3.3d.VB",
+   "en": "",
+   "status": "data",
+   "notes": "asset path format"
+  },
+  {
+   "id": "exe_80010880",
+   "addr": "0x80010880",
+   "section": "rdata",
+   "orig_len": 15,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80026918",
+      "use": "0x8002691C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_equip_ui",
+   "max": 0,
+   "jp": "{c6}移動力{cF}{fw}%2d{fw_off}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010890",
+   "addr": "0x80010890",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80026950",
+      "use": "0x80026954",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_equip_ui",
+   "max": 0,
+   "jp": "{c6}攻撃*{cF}{fw}%d",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800108B4",
+   "addr": "0x800108B4",
+   "section": "rdata",
+   "orig_len": 77,
+   "slot_cap": 80,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80027938",
+      "use": "0x8002793C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "{clr}このままではゲーム中にセーブができません{nl}セーブなしでゲームを始めますか？  ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010904",
+   "addr": "0x80010904",
+   "section": "rdata",
+   "orig_len": 11,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80027954",
+      "use": "0x80027958",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "はい{nl}いいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010910",
+   "addr": "0x80010910",
+   "section": "rdata",
+   "orig_len": 36,
+   "slot_cap": 40,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002797C",
+      "use": "0x80027980",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "{clr}メモリーカードをチェックしています",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010938",
+   "addr": "0x80010938",
+   "section": "rdata",
+   "orig_len": 34,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80027A08",
+      "use": "0x80027A0C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "メモリーカードをチェックしています",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001095C",
+   "addr": "0x8001095C",
+   "section": "rdata",
+   "orig_len": 27,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80027A4C",
+      "use": "0x80027A50",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "{clr}中断データを再開します{nl}　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010978",
+   "addr": "0x80010978",
+   "section": "rdata",
+   "orig_len": 23,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80027A60",
+      "use": "0x80027A64",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "はい（再開する）{nl}いいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010990",
+   "addr": "0x80010990",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80027AB0",
+      "use": "0x80027AB4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "{clr}中断データはありません",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800109AC",
+   "addr": "0x800109AC",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80027B90",
+      "use": "0x80027B94",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "オプション",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800109B8",
+   "addr": "0x800109B8",
+   "section": "rdata",
+   "orig_len": 30,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80027BD4",
+      "use": "0x80027BD8",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "メモリーカードをチェック中です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800109D8",
+   "addr": "0x800109D8",
+   "section": "rdata",
+   "orig_len": 49,
+   "slot_cap": 52,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80027C08",
+      "use": "0x80027C0C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "ムービー再生{nl}ＢＧＭ再生{nl}キャラクター紹介{nl}用語解説",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010A0C",
+   "addr": "0x80010A0C",
+   "section": "rdata",
+   "orig_len": 66,
+   "slot_cap": 68,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80027D1C",
+      "use": "0x80027D20",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "はじめから{nl}プロローグ{fw}%d{fw_off}{nl}データロード{nl}中断データの再開{nl}オプション",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010A50",
+   "addr": "0x80010A50",
+   "section": "rdata",
+   "orig_len": 20,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80027F68",
+      "use": "0x80027F6C",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80028184",
+      "use": "0x80028188",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "ＰＵＳＨ　ＳＴＡＲＴ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010A68",
+   "addr": "0x80010A68",
+   "section": "rdata",
+   "orig_len": 13,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80028290",
+      "use": "0x80028294",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "{sp8} %d/%d{sp8_off}ﾍﾟｰｼﾞ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010A78",
+   "addr": "0x80010A78",
+   "section": "rdata",
+   "orig_len": 20,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [
+     "0x80054290"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "どれを解説しますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010A90",
+   "addr": "0x80010A90",
+   "section": "rdata",
+   "orig_len": 20,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [
+     "0x8005428C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "どの人物にしますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010AA8",
+   "addr": "0x80010AA8",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054288"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "どのＢＧＭを再生しますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010AC4",
+   "addr": "0x80010AC4",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054284"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_title_menu",
+   "max": 0,
+   "jp": "どのムービーを再生しますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010AE4",
+   "addr": "0x80010AE4",
+   "section": "rdata",
+   "orig_len": 45,
+   "slot_cap": 48,
+   "refs": {
+    "ptr": [
+     "0x80054458"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "ｴﾝﾃﾞｨﾝｸﾞﾃｰﾏ「Ｓｏｎｎａ　Ｋｉｇａｓｈｉｔｅ」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010B14",
+   "addr": "0x80010B14",
+   "section": "rdata",
+   "orig_len": 29,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054450"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "ｴﾋﾟﾛｰｸﾞ{sp8}    {sp8_off}「はるかぜ戦隊」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010B34",
+   "addr": "0x80010B34",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054448"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 15  「最期の警告」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010B50",
+   "addr": "0x80010B50",
+   "section": "rdata",
+   "orig_len": 30,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054440"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 15  「ガイチとモラレイ」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010B70",
+   "addr": "0x80010B70",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054438"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 15  「イクト死す」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010B8C",
+   "addr": "0x80010B8C",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054430"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 15  「雪菜の決意」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010BA8",
+   "addr": "0x80010BA8",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054428"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 15  「モラレイの策略」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010BC8",
+   "addr": "0x80010BC8",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054420"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 15  「モラレイ健在」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010BE4",
+   "addr": "0x80010BE4",
+   "section": "rdata",
+   "orig_len": 30,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054418"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 14  「ズートニック轟沈」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010C04",
+   "addr": "0x80010C04",
+   "section": "rdata",
+   "orig_len": 30,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054410"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 14  「フォッカスの敗北」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010C24",
+   "addr": "0x80010C24",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054408"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 14  「イクトの異変」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010C40",
+   "addr": "0x80010C40",
+   "section": "rdata",
+   "orig_len": 32,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [
+     "0x80054400"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 14  「Ｖフォース艦隊登場」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010C64",
+   "addr": "0x80010C64",
+   "section": "rdata",
+   "orig_len": 30,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x800543F8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 14  「雪菜・出生の秘密」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010C84",
+   "addr": "0x80010C84",
+   "section": "rdata",
+   "orig_len": 34,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [
+     "0x800543F0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 13  「機動要塞ガスクの崩壊」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010CA8",
+   "addr": "0x80010CA8",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x800543E8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 13  「葵家の血統」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010CC4",
+   "addr": "0x80010CC4",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x800543E0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 12  「ゲルーヌ撤退」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010CE0",
+   "addr": "0x80010CE0",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x800543D8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 12  「機動衛星シアゾ」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010D00",
+   "addr": "0x80010D00",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x800543D0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 11  「ガイチの亡命」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010D1C",
+   "addr": "0x80010D1C",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x800543C8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 11  「イクト目覚める」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010D3C",
+   "addr": "0x80010D3C",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x800543C0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 11  「古代遺跡の異変」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010D5C",
+   "addr": "0x80010D5C",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x800543B8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 11  「ジャライア増援」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010D7C",
+   "addr": "0x80010D7C",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x800543B0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 11  「ギモスの決意」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010D98",
+   "addr": "0x80010D98",
+   "section": "rdata",
+   "orig_len": 40,
+   "slot_cap": 44,
+   "refs": {
+    "ptr": [
+     "0x800543A8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "ﾌﾟﾛﾛｰｸﾞ  3  「ヴィーナス・２０００年前」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010DC4",
+   "addr": "0x80010DC4",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x800543A0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 10  「ライザーの敗北」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010DE4",
+   "addr": "0x80010DE4",
+   "section": "rdata",
+   "orig_len": 32,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [
+     "0x80054398"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 10  「最新鋭機アルタミラ」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010E08",
+   "addr": "0x80010E08",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054390"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE 10  「襲撃ＶＲＳ基地」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010E28",
+   "addr": "0x80010E28",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054388"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  9  「ガイチの思惑」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010E44",
+   "addr": "0x80010E44",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054380"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  9  「ＶＲＳ陸戦隊」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010E60",
+   "addr": "0x80010E60",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054378"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  9  「ＶＲＳ航空師団」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010E80",
+   "addr": "0x80010E80",
+   "section": "rdata",
+   "orig_len": 30,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054370"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  9  「イクトのプレート」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010EA0",
+   "addr": "0x80010EA0",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054368"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  8  「ダインの敗北」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010EBC",
+   "addr": "0x80010EBC",
+   "section": "rdata",
+   "orig_len": 34,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [
+     "0x80054360"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  8  「ガイチと奈月の出会い」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010EE0",
+   "addr": "0x80010EE0",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054358"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  7  「ツルギの敗北」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010EFC",
+   "addr": "0x80010EFC",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054350"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  7  「遅れてきた雪菜」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010F1C",
+   "addr": "0x80010F1C",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054348"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  7  「金星の惨状」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010F38",
+   "addr": "0x80010F38",
+   "section": "rdata",
+   "orig_len": 22,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [
+     "0x80054340"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  6  「月面基地」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010F50",
+   "addr": "0x80010F50",
+   "section": "rdata",
+   "orig_len": 38,
+   "slot_cap": 40,
+   "refs": {
+    "ptr": [
+     "0x80054338"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  6  「エチュード２・月面基地へ」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010F78",
+   "addr": "0x80010F78",
+   "section": "rdata",
+   "orig_len": 36,
+   "slot_cap": 40,
+   "refs": {
+    "ptr": [
+     "0x80054330"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "ﾌﾟﾛﾛｰｸﾞ  2  「軍事帝国バスクキール」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010FA0",
+   "addr": "0x80010FA0",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054328"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  5  「宇宙戦・初勝利」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010FC0",
+   "addr": "0x80010FC0",
+   "section": "rdata",
+   "orig_len": 42,
+   "slot_cap": 44,
+   "refs": {
+    "ptr": [
+     "0x80054320"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  5  「イクトの夢～レグルス・宇宙へ」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80010FEC",
+   "addr": "0x80010FEC",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054318"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  4  「地上戦での勝利」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001100C",
+   "addr": "0x8001100C",
+   "section": "rdata",
+   "orig_len": 32,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [
+     "0x80054310"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  4  「変形デルタライバー」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011030",
+   "addr": "0x80011030",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054308"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  3  「ステラ撤退」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001104C",
+   "addr": "0x8001104C",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054300"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  3  「奈月・幼少の夢」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001106C",
+   "addr": "0x8001106C",
+   "section": "rdata",
+   "orig_len": 34,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [
+     "0x800542F8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  3  「バスクキールの四元帥」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011090",
+   "addr": "0x80011090",
+   "section": "rdata",
+   "orig_len": 30,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x800542F0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  2  「レグルスの初勝利」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800110B0",
+   "addr": "0x800110B0",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x800542E8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  2  「レグルス発進」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800110CC",
+   "addr": "0x800110CC",
+   "section": "rdata",
+   "orig_len": 32,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [
+     "0x800542E0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  2  「第５８飛行隊の危機」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800110F0",
+   "addr": "0x800110F0",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x800542D8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  1  「レグルス到着」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001110C",
+   "addr": "0x8001110C",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x800542D0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  1  「雪菜隊増援」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011128",
+   "addr": "0x80011128",
+   "section": "rdata",
+   "orig_len": 30,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x800542C8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  1  「奈月・敵との遭遇」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011148",
+   "addr": "0x80011148",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x800542C0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  1  「レグルスの開発」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011168",
+   "addr": "0x80011168",
+   "section": "rdata",
+   "orig_len": 36,
+   "slot_cap": 40,
+   "refs": {
+    "ptr": [
+     "0x800542B8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "STAGE  1  「バスクキール帝国の出現」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011190",
+   "addr": "0x80011190",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x800542B0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "ﾌﾟﾛﾛｰｸﾞ  1  「未知の敵」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800111AC",
+   "addr": "0x800111AC",
+   "section": "rdata",
+   "orig_len": 23,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [
+     "0x800542A8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_movie_list",
+   "max": 0,
+   "jp": "ｵｰﾌﾟﾆﾝｸﾞﾃｰﾏ「Ｗｉｎｄ」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800111C4",
+   "addr": "0x800111C4",
+   "section": "rdata",
+   "orig_len": 18,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x800544D0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM15 「タイトル」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800111D8",
+   "addr": "0x800111D8",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x800544C8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM14 「ＧＡＭＥ　ＯＶＥＲ」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800111F8",
+   "addr": "0x800111F8",
+   "section": "rdata",
+   "orig_len": 32,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [
+     "0x800544C0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM13 「ＳＴＡＧＥ　ＣＬＥＡＲ」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001121C",
+   "addr": "0x8001121C",
+   "section": "rdata",
+   "orig_len": 32,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [
+     "0x800544B8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM12 「ＳＴＡＧＥ　ＳＴＡＲＴ」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011240",
+   "addr": "0x80011240",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x800544B0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM11 「最終戦」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011254",
+   "addr": "0x80011254",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x800544A8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM10 「要塞戦」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011268",
+   "addr": "0x80011268",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x800544A0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM09 「金星戦」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001127C",
+   "addr": "0x8001127C",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054498"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM08 「宇宙戦」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011290",
+   "addr": "0x80011290",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054490"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM07 「地球戦」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800112A4",
+   "addr": "0x800112A4",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054488"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM06 「ウェポンセレクト」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800112C0",
+   "addr": "0x800112C0",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054480"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM05 「ピンチ」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800112D4",
+   "addr": "0x800112D4",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x80054478"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM04 「悲哀」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800112E4",
+   "addr": "0x800112E4",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x80054470"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM03 「勝利」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800112F4",
+   "addr": "0x800112F4",
+   "section": "rdata",
+   "orig_len": 18,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054468"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM02 「作戦説明」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011308",
+   "addr": "0x80011308",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054460"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bgm_list",
+   "max": 0,
+   "jp": "BGM01 「インフォメーション」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011328",
+   "addr": "0x80011328",
+   "section": "rdata",
+   "orig_len": 22,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [
+     "0x800545B0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "リダイア・ドゥイトナー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011340",
+   "addr": "0x80011340",
+   "section": "rdata",
+   "orig_len": 18,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x800545A8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "ライザー・ハザート",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011354",
+   "addr": "0x80011354",
+   "section": "rdata",
+   "orig_len": 32,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [
+     "0x800545A0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "吉崎　えり子（よしざき　えりこ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011378",
+   "addr": "0x80011378",
+   "section": "rdata",
+   "orig_len": 20,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [
+     "0x80054598"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "モラレイ・オイスター",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011390",
+   "addr": "0x80011390",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x80054590"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "ミブ・ベレット",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800113A0",
+   "addr": "0x800113A0",
+   "section": "rdata",
+   "orig_len": 8,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80054588"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "フレイア",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800113AC",
+   "addr": "0x800113AC",
+   "section": "rdata",
+   "orig_len": 18,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054580"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "フォッカス・トリノ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800113C0",
+   "addr": "0x800113C0",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054578"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "日咲　和泉（ひざき　いずみ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800113E0",
+   "addr": "0x800113E0",
+   "section": "rdata",
+   "orig_len": 30,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054570"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "中本　数魔（なかもと　かずま）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011400",
+   "addr": "0x80011400",
+   "section": "rdata",
+   "orig_len": 18,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054568"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "ティーニー・キシン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011414",
+   "addr": "0x80011414",
+   "section": "rdata",
+   "orig_len": 18,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054560"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "ツルギ・ドッグレス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011428",
+   "addr": "0x80011428",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054558"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "ダイン・アンザス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001143C",
+   "addr": "0x8001143C",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x80054550"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "ステラ・グラス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001144C",
+   "addr": "0x8001144C",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054548"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "柴　英二（しば　えいじ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011468",
+   "addr": "0x80011468",
+   "section": "rdata",
+   "orig_len": 30,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054540"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "佐々木　芳樹（ささき　よしき）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011488",
+   "addr": "0x80011488",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054538"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "ザイ・セミックス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001149C",
+   "addr": "0x8001149C",
+   "section": "rdata",
+   "orig_len": 18,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054530"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "ゲルーヌ・ヘレンズ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800114B0",
+   "addr": "0x800114B0",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054528"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "ゲイブ・ルーマン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800114C4",
+   "addr": "0x800114C4",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054520"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "ギモス・フォルン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800114D8",
+   "addr": "0x800114D8",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x80054518"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "ガイチ・カスバ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800114E8",
+   "addr": "0x800114E8",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x80054510"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "織田　雪菜（おだ　ゆきな）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011504",
+   "addr": "0x80011504",
+   "section": "rdata",
+   "orig_len": 30,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054508"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "板橋　和己（いたばし　かずみ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011524",
+   "addr": "0x80011524",
+   "section": "rdata",
+   "orig_len": 32,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [
+     "0x800544F8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "芦川　優一（あしかわ　ゆういち）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011548",
+   "addr": "0x80011548",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x800544F0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "葵　美月（あおい　みづき）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011564",
+   "addr": "0x80011564",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x800544E8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "葵　奈月（あおい　なつき）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011580",
+   "addr": "0x80011580",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x800544E0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "葵　月影（あおい　げつえい）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800115A0",
+   "addr": "0x800115A0",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [
+     "0x800544D8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "葵　華月（あおい　かげつ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800115BC",
+   "addr": "0x800115BC",
+   "section": "rdata",
+   "orig_len": 8,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x800546D0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "レグルス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800115C8",
+   "addr": "0x800115C8",
+   "section": "rdata",
+   "orig_len": 8,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x800546C0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "プレート",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800115D4",
+   "addr": "0x800115D4",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x800546B8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ブルーマリンズ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800115E4",
+   "addr": "0x800115E4",
+   "section": "rdata",
+   "orig_len": 8,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x800546B0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ファージ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800115F0",
+   "addr": "0x800115F0",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x800546A8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "バスクキール",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011600",
+   "addr": "0x80011600",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x800546A0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ハイパーホール",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011610",
+   "addr": "0x80011610",
+   "section": "rdata",
+   "orig_len": 16,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054698"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ハイパードライブ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011624",
+   "addr": "0x80011624",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80054690"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ナイローゼ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011630",
+   "addr": "0x80011630",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x80054688"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "デルタライバー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011640",
+   "addr": "0x80011640",
+   "section": "rdata",
+   "orig_len": 8,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80054680"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ゼニウス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001164C",
+   "addr": "0x8001164C",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80054678"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ゼイドック",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011658",
+   "addr": "0x80011658",
+   "section": "rdata",
+   "orig_len": 22,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [
+     "0x80054670"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ズートニック・モラレイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011670",
+   "addr": "0x80011670",
+   "section": "rdata",
+   "orig_len": 8,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80054668"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "シリウス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001167C",
+   "addr": "0x8001167C",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80054660"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ジャライア",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011688",
+   "addr": "0x80011688",
+   "section": "rdata",
+   "orig_len": 8,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80054650"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ザックス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011694",
+   "addr": "0x80011694",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80054648"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ゴア・デル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800116A0",
+   "addr": "0x800116A0",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x80054640"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "グラスターズ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800116B0",
+   "addr": "0x800116B0",
+   "section": "rdata",
+   "orig_len": 21,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [
+     "0x80054630"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ｵﾌﾟｼｮﾝ:リペアユニット",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800116C8",
+   "addr": "0x800116C8",
+   "section": "rdata",
+   "orig_len": 19,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054628"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ｵﾌﾟｼｮﾝ:リペアアーム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800116DC",
+   "addr": "0x800116DC",
+   "section": "rdata",
+   "orig_len": 15,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x80054620"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ｵﾌﾟｼｮﾝ:補給装置",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800116EC",
+   "addr": "0x800116EC",
+   "section": "rdata",
+   "orig_len": 13,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x80054618"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ｵﾌﾟｼｮﾝ:バリア",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800116FC",
+   "addr": "0x800116FC",
+   "section": "rdata",
+   "orig_len": 13,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x80054610"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ｵﾌﾟｼｮﾝ:デコイ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001170C",
+   "addr": "0x8001170C",
+   "section": "rdata",
+   "orig_len": 17,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054608"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ｵﾌﾟｼｮﾝ:チェイサー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011720",
+   "addr": "0x80011720",
+   "section": "rdata",
+   "orig_len": 23,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [
+     "0x80054600"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ｵﾌﾟｼｮﾝ:エネルギータンク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011738",
+   "addr": "0x80011738",
+   "section": "rdata",
+   "orig_len": 23,
+   "slot_cap": 24,
+   "refs": {
+    "ptr": [
+     "0x800545F8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ｵﾌﾟｼｮﾝ:ウェポンコンテナ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011750",
+   "addr": "0x80011750",
+   "section": "rdata",
+   "orig_len": 13,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x800545F0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ｵﾌﾟｼｮﾝ:ＥＣＭ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011760",
+   "addr": "0x80011760",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x800545E8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "織田電器産業",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011770",
+   "addr": "0x80011770",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x800545E0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ＨＮ－０１",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001177C",
+   "addr": "0x8001177C",
+   "section": "rdata",
+   "orig_len": 12,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x800545D0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "エル・ドラル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_8001178C",
+   "addr": "0x8001178C",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x800545C8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "アクレイト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011798",
+   "addr": "0x80011798",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [
+     "0x800545C0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "アクアプルーブ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800117A8",
+   "addr": "0x800117A8",
+   "section": "rdata",
+   "orig_len": 19,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800291CC",
+      "use": "0x800291D0",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80029378",
+      "use": "0x8002937C",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x800299C8",
+      "use": "0x800299CC",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_equip_ui",
+   "max": 0,
+   "jp": "使用回数{sp8} (%2d/%2d)",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800117BC",
+   "addr": "0x800117BC",
+   "section": "rdata",
+   "orig_len": 30,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002A458",
+      "use": "0x8002A45C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_equip_ui",
+   "max": 0,
+   "jp": "ＳＴＡＲＴボタンで装備選択終了",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800117DC",
+   "addr": "0x800117DC",
+   "section": "rdata",
+   "orig_len": 11,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002A484",
+      "use": "0x8002A488",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_equip_ui",
+   "max": 0,
+   "jp": "装備{sp8} %d/%d",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800117E8",
+   "addr": "0x800117E8",
+   "section": "rdata",
+   "orig_len": 13,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002B05C",
+      "use": "0x8002B060",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_equip_ui",
+   "max": 0,
+   "jp": "命中率{fw}%4d{fw_off}％",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800117F8",
+   "addr": "0x800117F8",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002C2E0",
+      "use": "0x8002C2E4",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002C310",
+      "use": "0x8002C314",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_save_title",
+   "max": 0,
+   "jp": "はるかぜ戦隊　Ｖフォース",
+   "en": "",
+   "status": "todo",
+   "notes": "PS1 memory card icon header title (Shift-JIS)"
+  },
+  {
+   "id": "exe_80011814",
+   "addr": "0x80011814",
+   "section": "rdata",
+   "orig_len": 19,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002BF2C",
+      "use": "0x8002BF30",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002C528",
+      "use": "0x8002C52C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "BISLPS-00578V-FORCE",
+   "en": "",
+   "status": "data",
+   "notes": "PS1 memory card product ID (BISLPS-00578V-FORCE) - DO NOT TRANSLATE"
+  },
+  {
+   "id": "exe_80011828",
+   "addr": "0x80011828",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002BF50",
+      "use": "0x8002BF54",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "ロードしました",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011838",
+   "addr": "0x80011838",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002BFA8",
+      "use": "0x8002BFAC",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "セーブデータはありません",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011854",
+   "addr": "0x80011854",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002C024",
+      "use": "0x8002C028",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002C654",
+      "use": "0x8002C658",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "メモリーカードが壊れています",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011874",
+   "addr": "0x80011874",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002C0AC",
+      "use": "0x8002C0B0",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002C6DC",
+      "use": "0x8002C6E0",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "メモリーカードがありません",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011890",
+   "addr": "0x80011890",
+   "section": "rdata",
+   "orig_len": 42,
+   "slot_cap": 44,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002C138",
+      "use": "0x8002C13C",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002C768",
+      "use": "0x8002C76C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "メモリーカードはフォーマットされていません",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800118BC",
+   "addr": "0x800118BC",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002C20C",
+      "use": "0x8002C210",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002C83C",
+      "use": "0x8002C840",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "メモリーカードが異常です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800118D8",
+   "addr": "0x800118D8",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002C4FC",
+      "use": "0x8002C500",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "{clr}データを書き込んでいます",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800118F4",
+   "addr": "0x800118F4",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002C54C",
+      "use": "0x8002C550",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "セーブしました",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011904",
+   "addr": "0x80011904",
+   "section": "rdata",
+   "orig_len": 81,
+   "slot_cap": 84,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002C5A8",
+      "use": "0x8002C5AC",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "空きブロックが足りないのでセーブできません{nl}新しいメモリーカードと交換してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011958",
+   "addr": "0x80011958",
+   "section": "rdata",
+   "orig_len": 45,
+   "slot_cap": 48,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002C8E0",
+      "use": "0x8002C8E4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "{clr}メモリーカードはフォーマットされていません{nl}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011988",
+   "addr": "0x80011988",
+   "section": "rdata",
+   "orig_len": 24,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002C8FC",
+      "use": "0x8002C900",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "フォーマットしますか？　",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800119A4",
+   "addr": "0x800119A4",
+   "section": "rdata",
+   "orig_len": 11,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002C910",
+      "use": "0x8002C914",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "はい{nl}いいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800119B0",
+   "addr": "0x800119B0",
+   "section": "rdata",
+   "orig_len": 42,
+   "slot_cap": 44,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002C9D0",
+      "use": "0x8002C9D4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "{clr}このメモリーカードはフォーマット済みです",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_800119DC",
+   "addr": "0x800119DC",
+   "section": "rdata",
+   "orig_len": 40,
+   "slot_cap": 44,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002C9E0",
+      "use": "0x8002C9E4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "{clr}メモリーカードをフォーマットしています",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011A08",
+   "addr": "0x80011A08",
+   "section": "rdata",
+   "orig_len": 38,
+   "slot_cap": 40,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002CA20",
+      "use": "0x8002CA24",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "{clr}メモリーカードをフォーマットしました",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011A30",
+   "addr": "0x80011A30",
+   "section": "rdata",
+   "orig_len": 44,
+   "slot_cap": 48,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002CA38",
+      "use": "0x8002CA3C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "{clr}このメモリーカードはフォーマットできません",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011A60",
+   "addr": "0x80011A60",
+   "section": "rdata",
+   "orig_len": 30,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002CA48",
+      "use": "0x8002CA4C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "{clr}メモリーカードが壊れています",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011A80",
+   "addr": "0x80011A80",
+   "section": "rdata",
+   "orig_len": 28,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002CA58",
+      "use": "0x8002CA5C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "{clr}メモリーカードがありません",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011AA0",
+   "addr": "0x80011AA0",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002CA68",
+      "use": "0x8002CA6C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "{clr}メモリーカードが異常です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011ABC",
+   "addr": "0x80011ABC",
+   "section": "rdata",
+   "orig_len": 44,
+   "slot_cap": 48,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002CA88",
+      "use": "0x8002CA8C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "{clr}メモリーカードはフォーマットされていません",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011AEC",
+   "addr": "0x80011AEC",
+   "section": "rdata",
+   "orig_len": 29,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002D238",
+      "use": "0x8002D23C",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002DB80",
+      "use": "0x8002DB84",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002DD10",
+      "use": "0x8002DD14",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "データセーブ{nl}メモリーカード１",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011B0C",
+   "addr": "0x80011B0C",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002D2BC",
+      "use": "0x8002D2C0",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "{sp8}%d/3ﾍﾟｰｼﾞ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011B18",
+   "addr": "0x80011B18",
+   "section": "rdata",
+   "orig_len": 34,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002D364",
+      "use": "0x8002D368",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "ＦＩＬＥ{fw}%d{fw_off}{sp8} {sp8_off}ステージ{fw}%-2d{fw_off}%s{nl}%s",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011B3C",
+   "addr": "0x80011B3C",
+   "section": "rdata",
+   "orig_len": 31,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002D3B8",
+      "use": "0x8002D3BC",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "ＦＩＬＥ{fw}%d{fw_off}{nl}データがありません",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011B5C",
+   "addr": "0x80011B5C",
+   "section": "rdata",
+   "orig_len": 34,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002D490",
+      "use": "0x8002D494",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002DB98",
+      "use": "0x8002DB9C",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002DD28",
+      "use": "0x8002DD2C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "メモリーカードをチェックしています",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011B80",
+   "addr": "0x80011B80",
+   "section": "rdata",
+   "orig_len": 32,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002D5B0",
+      "use": "0x8002D5B4",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002D768",
+      "use": "0x8002D76C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "データファイルを選択してください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011BA4",
+   "addr": "0x80011BA4",
+   "section": "rdata",
+   "orig_len": 26,
+   "slot_cap": 28,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002DE88",
+      "use": "0x8002DE8C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_memcard",
+   "max": 0,
+   "jp": "ＦＩＬＥ{fw}%d{fw_off}をロードします",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011C04",
+   "addr": "0x80011C04",
+   "section": "rdata",
+   "orig_len": 37,
+   "slot_cap": 40,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002E34C",
+      "use": "0x8002E350",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "ステージの始めからやり直しますか？{nl}  ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011C2C",
+   "addr": "0x80011C2C",
+   "section": "rdata",
+   "orig_len": 33,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002E360",
+      "use": "0x8002E364",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "はい{nl}いいえ（タイトル画面に戻る）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011C50",
+   "addr": "0x80011C50",
+   "section": "rdata",
+   "orig_len": 35,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002E624",
+      "use": "0x8002E628",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "ここまでのゲームを記録しますか？{nl}  ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011C74",
+   "addr": "0x80011C74",
+   "section": "rdata",
+   "orig_len": 19,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002E638",
+      "use": "0x8002E63C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "記録する{nl}記録しない",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011C88",
+   "addr": "0x80011C88",
+   "section": "rdata",
+   "orig_len": 8,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002F8E4",
+      "use": "0x8002F8E8",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "{cA}攻撃{cF}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011C94",
+   "addr": "0x80011C94",
+   "section": "rdata",
+   "orig_len": 34,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002F790",
+      "use": "0x8002F794",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "#%c移動{cF}{nl}%s{nl}性能{nl}#%cｵﾌﾟｼｮﾝ{cF}{nl}待機",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011CCC",
+   "addr": "0x80011CCC",
+   "section": "rdata",
+   "orig_len": 11,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002FB5C",
+      "use": "0x8002FB60",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "地形効果{nl}%s",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011CD8",
+   "addr": "0x80011CD8",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002FB84",
+      "use": "0x8002FB88",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "{nl}地上　{fw}%2d{fw_off}％",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011CE8",
+   "addr": "0x80011CE8",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002FBB0",
+      "use": "0x8002FBB4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "{nl}空中　{fw}%2d{fw_off}％",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011CF8",
+   "addr": "0x80011CF8",
+   "section": "rdata",
+   "orig_len": 37,
+   "slot_cap": 40,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002FE18",
+      "use": "0x8002FE1C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "ここまでのゲームをセーブしますか？{nl}  ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011D20",
+   "addr": "0x80011D20",
+   "section": "rdata",
+   "orig_len": 11,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002FE2C",
+      "use": "0x8002FE30",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "はい{nl}いいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011D2C",
+   "addr": "0x80011D2C",
+   "section": "rdata",
+   "orig_len": 36,
+   "slot_cap": 40,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002FE54",
+      "use": "0x8002FE58",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "{clr}メモリーカードをチェックしています",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011D54",
+   "addr": "0x80011D54",
+   "section": "rdata",
+   "orig_len": 47,
+   "slot_cap": 48,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002FE7C",
+      "use": "0x8002FE80",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "{clr}ゲームを中断してタイトル画面に戻りますか？{nl}  ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011D84",
+   "addr": "0x80011D84",
+   "section": "rdata",
+   "orig_len": 53,
+   "slot_cap": 56,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002FE94",
+      "use": "0x8002FE98",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "はい（タイトル画面に戻る）{nl}いいえ（ゲームを続行する）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011DBC",
+   "addr": "0x80011DBC",
+   "section": "rdata",
+   "orig_len": 43,
+   "slot_cap": 44,
+   "refs": {
+    "ptr": [
+     "0x8005487C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_config_menu",
+   "max": 0,
+   "jp": "グリッド表示のＯＮ／ＯＦＦを切り換えます{nl}  ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011DE8",
+   "addr": "0x80011DE8",
+   "section": "rdata",
+   "orig_len": 45,
+   "slot_cap": 48,
+   "refs": {
+    "ptr": [
+     "0x80054878"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_config_menu",
+   "max": 0,
+   "jp": "戦闘アニメ表示のＯＮ／ＯＦＦを切り換えます{nl}  ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011E18",
+   "addr": "0x80011E18",
+   "section": "rdata",
+   "orig_len": 45,
+   "slot_cap": 48,
+   "refs": {
+    "ptr": [
+     "0x80054874"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_config_menu",
+   "max": 0,
+   "jp": "サウンドのステレオとモノラルを切り換えます{nl}  ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011E48",
+   "addr": "0x80011E48",
+   "section": "rdata",
+   "orig_len": 35,
+   "slot_cap": 36,
+   "refs": {
+    "ptr": [
+     "0x80054888"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_config_menu",
+   "max": 0,
+   "jp": "グリッド表示ＯＮ{nl}グリッド表示ＯＦＦ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011E6C",
+   "addr": "0x80011E6C",
+   "section": "rdata",
+   "orig_len": 31,
+   "slot_cap": 32,
+   "refs": {
+    "ptr": [
+     "0x80054884"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_config_menu",
+   "max": 0,
+   "jp": "戦闘アニメＯＮ{nl}戦闘アニメＯＦＦ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011E8C",
+   "addr": "0x80011E8C",
+   "section": "rdata",
+   "orig_len": 17,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [
+     "0x80054880"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_config_menu",
+   "max": 0,
+   "jp": "ステレオ{nl}モノラル",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011EA0",
+   "addr": "0x80011EA0",
+   "section": "rdata",
+   "orig_len": 40,
+   "slot_cap": 44,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002FC18",
+      "use": "0x8002FC1C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "サウンド設定{nl}戦闘アニメ設定{nl}グリッド設定",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011ECC",
+   "addr": "0x80011ECC",
+   "section": "rdata",
+   "orig_len": 19,
+   "slot_cap": 20,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002FD94",
+      "use": "0x8002FD98",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_menu",
+   "max": 0,
+   "jp": "一覧{nl}状況{nl}中断{nl}設定",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011EE0",
+   "addr": "0x80011EE0",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8003371C",
+      "use": "0x80033720",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80033DC0",
+      "use": "0x80033DC4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_popup",
+   "max": 0,
+   "jp": "{clr}ﾚﾍﾞﾙｱｯﾌﾟ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011EEC",
+   "addr": "0x80011EEC",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800340A0",
+      "use": "0x800340A4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_popup",
+   "max": 0,
+   "jp": "{clr}損傷修復",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011EF8",
+   "addr": "0x80011EF8",
+   "section": "rdata",
+   "orig_len": 14,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800340B8",
+      "use": "0x800340BC",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_popup",
+   "max": 0,
+   "jp": "{clr}耐久値＋{fw}%d{fw_off}",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011F08",
+   "addr": "0x80011F08",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80034154",
+      "use": "0x80034158",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_popup",
+   "max": 0,
+   "jp": "{clr}弾薬補給",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011F14",
+   "addr": "0x80011F14",
+   "section": "rdata",
+   "orig_len": 8,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800345DC",
+      "use": "0x800345E0",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x800346F0",
+      "use": "0x800346F4",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x800348C4",
+      "use": "0x800348C8",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8003499C",
+      "use": "0x800349A0",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_popup",
+   "max": 0,
+   "jp": "効果なし",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011F20",
+   "addr": "0x80011F20",
+   "section": "rdata",
+   "orig_len": 9,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80034484",
+      "use": "0x80034488",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_popup",
+   "max": 0,
+   "jp": "ﾋﾞｰﾑﾁｬｰｼﾞ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011F2C",
+   "addr": "0x80011F2C",
+   "section": "rdata",
+   "orig_len": 8,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80067F4C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_faction",
+   "max": 0,
+   "jp": "バスク軍",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011F38",
+   "addr": "0x80011F38",
+   "section": "rdata",
+   "orig_len": 10,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [
+     "0x80067F48"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_faction",
+   "max": 0,
+   "jp": "地球連邦軍",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011F44",
+   "addr": "0x80011F44",
+   "section": "rdata",
+   "orig_len": 11,
+   "slot_cap": 12,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80038128",
+      "use": "0x8003812C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_popup",
+   "max": 0,
+   "jp": "{clr}{cF}ｸﾘﾃｨｶﾙ!",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80011F50",
+   "addr": "0x80011F50",
+   "section": "rdata",
+   "orig_len": 15,
+   "slot_cap": 16,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800381BC",
+      "use": "0x800381C0",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_popup",
+   "max": 0,
+   "jp": "{clr}{cA}ﾀﾞﾒｰｼﾞ{cF}%3d",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067CC0",
+   "addr": "0x80067CC0",
+   "section": "sdata",
+   "orig_len": 2,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [
+     "0x80053978"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "山",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067CC4",
+   "addr": "0x80067CC4",
+   "section": "sdata",
+   "orig_len": 2,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [
+     "0x80053970"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "湖",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067CC8",
+   "addr": "0x80067CC8",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x8005396C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "遺跡",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067CD0",
+   "addr": "0x80067CD0",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053968"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "水路",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067CD8",
+   "addr": "0x80067CD8",
+   "section": "sdata",
+   "orig_len": 2,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [
+     "0x80053964"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "海",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067CDC",
+   "addr": "0x80067CDC",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053960"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "浅瀬",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067CE4",
+   "addr": "0x80067CE4",
+   "section": "sdata",
+   "orig_len": 2,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [
+     "0x80053958",
+     "0x8005395C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "森",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067CE8",
+   "addr": "0x80067CE8",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053954"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "平地",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067CF0",
+   "addr": "0x80067CF0",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053950"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "道路",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067CF8",
+   "addr": "0x80067CF8",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x8005393C",
+     "0x8005397C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "基地",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D00",
+   "addr": "0x80067D00",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053938"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "外殻",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D08",
+   "addr": "0x80067D08",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053934",
+     "0x80053974"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "建造物",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D10",
+   "addr": "0x80067D10",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053930"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "移送路",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D18",
+   "addr": "0x80067D18",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053924"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "内壁",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D20",
+   "addr": "0x80067D20",
+   "section": "sdata",
+   "orig_len": 7,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053920"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "ｱｽﾃﾛｲﾄﾞ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D28",
+   "addr": "0x80067D28",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x8005391C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "発着口",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D30",
+   "addr": "0x80067D30",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053918",
+     "0x800539E0",
+     "0x800539E8",
+     "0x800539EC",
+     "0x800539F8",
+     "0x800539FC",
+     "0x80053A00",
+     "0x80053A08"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "宇宙",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D38",
+   "addr": "0x80067D38",
+   "section": "sdata",
+   "orig_len": 5,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053914"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "ｸﾚｰﾀｰ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D40",
+   "addr": "0x80067D40",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053910"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_terrain",
+   "max": 0,
+   "jp": "地表",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D4C",
+   "addr": "0x80067D4C",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x800539C0"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "大要塞",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D54",
+   "addr": "0x80067D54",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x800539A8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_title",
+   "max": 0,
+   "jp": "金星へ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D5C",
+   "addr": "0x80067D5C",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053A04"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_region",
+   "max": 0,
+   "jp": "要塞",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D64",
+   "addr": "0x80067D64",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x800539F0",
+     "0x800539F4"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_region",
+   "max": 0,
+   "jp": "金星",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D6C",
+   "addr": "0x80067D6C",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x800539E4"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_region",
+   "max": 0,
+   "jp": "月面",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D74",
+   "addr": "0x80067D74",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x800539D0",
+     "0x800539D4",
+     "0x800539D8",
+     "0x800539DC"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_stage_region",
+   "max": 0,
+   "jp": "地球",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D7C",
+   "addr": "0x80067D7C",
+   "section": "sdata",
+   "orig_len": 7,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053A8C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_name",
+   "max": 0,
+   "jp": "ﾘﾍﾟｱｱｰﾑ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D84",
+   "addr": "0x80067D84",
+   "section": "sdata",
+   "orig_len": 5,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053A6C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_name",
+   "max": 0,
+   "jp": "ﾁｪｲｻｰ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D8C",
+   "addr": "0x80067D8C",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053A5C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_name",
+   "max": 0,
+   "jp": "ﾊﾞﾘｱ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D94",
+   "addr": "0x80067D94",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80053A4C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_name",
+   "max": 0,
+   "jp": "ﾃﾞｺｲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067D9C",
+   "addr": "0x80067D9C",
+   "section": "sdata",
+   "orig_len": 3,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [
+     "0x80053A3C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_option_name",
+   "max": 0,
+   "jp": "ECM",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067DB0",
+   "addr": "0x80067DB0",
+   "section": "sdata",
+   "orig_len": 7,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8001C678",
+      "use": "0x8001C67C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "{sp8}%%%dd{sp8_off}",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067DDC",
+   "addr": "0x80067DDC",
+   "section": "sdata",
+   "orig_len": 1,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [],
+    "lui": [],
+    "gp": [
+     {
+      "pc": "0x80023508",
+      "op": "lhu"
+     },
+     {
+      "pc": "0x800236F0",
+      "op": "lhu"
+     },
+     {
+      "pc": "0x80023930",
+      "op": "lhu"
+     }
+    ]
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "\\",
+   "en": "",
+   "status": "data",
+   "notes": "CD path backslash"
+  },
+  {
+   "id": "exe_80067DE0",
+   "addr": "0x80067DE0",
+   "section": "sdata",
+   "orig_len": 2,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80023514",
+      "use": "0x80023518",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x800236FC",
+      "use": "0x80023700",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002393C",
+      "use": "0x80023940",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": ";1",
+   "en": "",
+   "status": "data",
+   "notes": "ISO9660 version suffix"
+  },
+  {
+   "id": "exe_80067DF4",
+   "addr": "0x80067DF4",
+   "section": "sdata",
+   "orig_len": 2,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [
+     "0x80053E9C"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_altitude",
+   "max": 0,
+   "jp": "海",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067DF8",
+   "addr": "0x80067DF8",
+   "section": "sdata",
+   "orig_len": 2,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [
+     "0x80053E98"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_altitude",
+   "max": 0,
+   "jp": "空",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067DFC",
+   "addr": "0x80067DFC",
+   "section": "sdata",
+   "orig_len": 2,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [
+     "0x80053E94"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_altitude",
+   "max": 0,
+   "jp": "地",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067E00",
+   "addr": "0x80067E00",
+   "section": "sdata",
+   "orig_len": 7,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80025B00",
+      "use": "0x80025B04",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x800269D4",
+      "use": "0x800269D8",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80027088",
+      "use": "0x8002708C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%3d/%3d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067E08",
+   "addr": "0x80067E08",
+   "section": "sdata",
+   "orig_len": 3,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80025B74",
+      "use": "0x80025B78",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80025DC8",
+      "use": "0x80025DCC",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80025F50",
+      "use": "0x80025F54",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002655C",
+      "use": "0x80026560",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80026584",
+      "use": "0x80026588",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80026A68",
+      "use": "0x80026A6C",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80026B20",
+      "use": "0x80026B24",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80026B48",
+      "use": "0x80026B4C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%2d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067E0C",
+   "addr": "0x80067E0C",
+   "section": "sdata",
+   "orig_len": 2,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80025BEC",
+      "use": "0x80025BF0",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067E10",
+   "addr": "0x80067E10",
+   "section": "sdata",
+   "orig_len": 7,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80025C40",
+      "use": "0x80025C44",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80025EC0",
+      "use": "0x80025EC4",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002639C",
+      "use": "0x800263A0",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80027188",
+      "use": "0x8002718C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%2d{nl}%2d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067E18",
+   "addr": "0x80067E18",
+   "section": "sdata",
+   "orig_len": 7,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800260BC",
+      "use": "0x800260C0",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x800262CC",
+      "use": "0x800262D0",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%2d/%2d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067E20",
+   "addr": "0x80067E20",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800260E0",
+      "use": "0x800260E4",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x800262F0",
+      "use": "0x800262F4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "(%d)",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067E28",
+   "addr": "0x80067E28",
+   "section": "sdata",
+   "orig_len": 5,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800262A0",
+      "use": "0x800262A4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%d~%d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067E30",
+   "addr": "0x80067E30",
+   "section": "sdata",
+   "orig_len": 5,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80026840",
+      "use": "0x80026844",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%s{nl}%s",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067E38",
+   "addr": "0x80067E38",
+   "section": "sdata",
+   "orig_len": 5,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80026888",
+      "use": "0x8002688C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_option_name",
+   "max": 0,
+   "jp": "{cC}ECM",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067E40",
+   "addr": "0x80067E40",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800268A4",
+      "use": "0x800268A8",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_option_name",
+   "max": 0,
+   "jp": "{cC}ﾃﾞｺｲ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067E48",
+   "addr": "0x80067E48",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800268BC",
+      "use": "0x800268C0",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_option_name",
+   "max": 0,
+   "jp": "{cC}ﾊﾞﾘｱ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067E50",
+   "addr": "0x80067E50",
+   "section": "sdata",
+   "orig_len": 7,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800268D4",
+      "use": "0x800268D8",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_option_name",
+   "max": 0,
+   "jp": "{cA}ﾁｪｲｻｰ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067E58",
+   "addr": "0x80067E58",
+   "section": "sdata",
+   "orig_len": 5,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80026F98",
+      "use": "0x80026F9C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%d/%d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067E60",
+   "addr": "0x80067E60",
+   "section": "sdata",
+   "orig_len": 2,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80027020",
+      "use": "0x80027024",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%s",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067E64",
+   "addr": "0x80067E64",
+   "section": "sdata",
+   "orig_len": 5,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002715C",
+      "use": "0x80027160",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%-16s",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067E8C",
+   "addr": "0x80067E8C",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80054500"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_bio_list",
+   "max": 0,
+   "jp": "イクト",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067E94",
+   "addr": "0x80067E94",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x800546C8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ラビス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067E9C",
+   "addr": "0x80067E9C",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80054658"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "シアゾ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067EA4",
+   "addr": "0x80067EA4",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x80054638"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "ガスク",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067EAC",
+   "addr": "0x80067EAC",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x800545D8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "エレン",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067EB4",
+   "addr": "0x80067EB4",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [
+     "0x800545B8"
+    ],
+    "lui": [],
+    "gp": []
+   },
+   "box": "exe_glossary_list",
+   "max": 0,
+   "jp": "葵財閥",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067EBC",
+   "addr": "0x80067EBC",
+   "section": "sdata",
+   "orig_len": 5,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80028E3C",
+      "use": "0x80028E40",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%d~%d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067EC4",
+   "addr": "0x80067EC4",
+   "section": "sdata",
+   "orig_len": 7,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80028E9C",
+      "use": "0x80028EA0",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%2d/%2d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067ECC",
+   "addr": "0x80067ECC",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80028EC4",
+      "use": "0x80028EC8",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "(%d)",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067ED4",
+   "addr": "0x80067ED4",
+   "section": "sdata",
+   "orig_len": 7,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80029038",
+      "use": "0x8002903C",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%2d{nl}%2d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067EDC",
+   "addr": "0x80067EDC",
+   "section": "sdata",
+   "orig_len": 3,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80029D74",
+      "use": "0x80029D78",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "*%d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067EE0",
+   "addr": "0x80067EE0",
+   "section": "sdata",
+   "orig_len": 2,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80029D8C",
+      "use": "0x80029D90",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "  ",
+   "en": "",
+   "status": "data",
+   "notes": "blank padding string"
+  },
+  {
+   "id": "exe_80067EE4",
+   "addr": "0x80067EE4",
+   "section": "sdata",
+   "orig_len": 7,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002AD94",
+      "use": "0x8002AD98",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%3d/%3d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067EEC",
+   "addr": "0x80067EEC",
+   "section": "sdata",
+   "orig_len": 7,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002AED4",
+      "use": "0x8002AED8",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%2d{nl}%2d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067EF4",
+   "addr": "0x80067EF4",
+   "section": "sdata",
+   "orig_len": 5,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002B918",
+      "use": "0x8002B91C",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002B9B4",
+      "use": "0x8002B9B8",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002BA14",
+      "use": "0x8002BA18",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002BB60",
+      "use": "0x8002BB64",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x8002BC8C",
+      "use": "0x8002BC90",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "bu00:",
+   "en": "",
+   "status": "data",
+   "notes": "PS1 memory card device prefix (bu00:)"
+  },
+  {
+   "id": "exe_80067F04",
+   "addr": "0x80067F04",
+   "section": "sdata",
+   "orig_len": 4,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002CFD0",
+      "use": "0x8002CFD4",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "{clr}%s",
+   "en": "",
+   "status": "data",
+   "notes": "control-code format string"
+  },
+  {
+   "id": "exe_80067F0C",
+   "addr": "0x80067F0C",
+   "section": "sdata",
+   "orig_len": 2,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002D0D4",
+      "use": "0x8002D0D8",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "{clr}",
+   "en": "",
+   "status": "data",
+   "notes": "control-code string ($C)"
+  },
+  {
+   "id": "exe_80067F10",
+   "addr": "0x80067F10",
+   "section": "sdata",
+   "orig_len": 7,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x8002F8CC",
+      "use": "0x8002F8D0",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_equip_ui",
+   "max": 0,
+   "jp": "攻撃*%d",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067F30",
+   "addr": "0x80067F30",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800336DC",
+      "use": "0x800336E0",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80033D80",
+      "use": "0x80033D84",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_popup",
+   "max": 0,
+   "jp": "EXP+%d",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe_80067F3C",
+   "addr": "0x80067F3C",
+   "section": "sdata",
+   "orig_len": 7,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800370EC",
+      "use": "0x800370F0",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%3d/%3d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067F50",
+   "addr": "0x80067F50",
+   "section": "sdata",
+   "orig_len": 3,
+   "slot_cap": 4,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x80037708",
+      "use": "0x8003770C",
+      "op": "addiu"
+     },
+     {
+      "lui": "0x80037860",
+      "use": "0x80037864",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "data",
+   "max": 0,
+   "jp": "%3d",
+   "en": "",
+   "status": "data",
+   "notes": "sprintf format string"
+  },
+  {
+   "id": "exe_80067F5C",
+   "addr": "0x80067F5C",
+   "section": "sdata",
+   "orig_len": 6,
+   "slot_cap": 8,
+   "refs": {
+    "ptr": [],
+    "lui": [
+     {
+      "lui": "0x800382D4",
+      "use": "0x800382D8",
+      "op": "addiu"
+     }
+    ],
+    "gp": []
+   },
+   "box": "exe_battle_popup",
+   "max": 0,
+   "jp": " MISS!",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}
