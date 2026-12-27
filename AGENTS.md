@@ -7,7 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/run_skill.py emu.py build/vforce_en_disc1.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (ends on the title menu)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Warp:     `python -X utf8 tools/run_skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/vforce_en_disc1.cue --warp tools/debug/warp.lua --out work/states --jobs 4` (53 scenes; `--var GOD=1` / `FAST=1` / `NOENC=1`; never ask the user to play to a scene)
 - Saves:    `python -X utf8 tools/debug/save.py --make-cases work/saves` (edits from `work/saves/base.mcd`, auto-captured in-game if absent; layout in `tools/debug/save_layout.md`)
 - Viewer:   `python -X utf8 tools/debug/viewer.py --ids 000:0,024:0 --box dialogue|glossary --out work/qa/viewer` (renders any TAK string ID in-game, logs `TEXT <id>`)
